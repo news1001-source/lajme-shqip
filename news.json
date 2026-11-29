@@ -1,40 +1,117 @@
 {
-  "lastUpdated": "2026-11-28T23:16:20.288085+00:00",
+  "lastUpdated": "2026-11-29T05:16:41.540461+00:00",
   "totalSources": 4,
   "totalNews": 40,
   "news": [
     {
-      "title": "ThuLa është rikthyer, Interi i përgjigjet Lazios",
-      "link": "https://24-ore.com/thula-eshte-rikthyer-interi-i-pergjigjet-lazios/",
-      "description": "Java e 13-të e Srisë A, solli një tjetër fitore dhe një tjetër portë të pastër për Interin, i cili e mposhti Genoan me rezultatin 4-0. Zikaltërit e mbyllën ndeshjen në më pak se gjysmë ore (nga minuta e 29-të deri në të 54-tën), duke rizbuluar efektivitetin e Thu-La: dy gola nga Thuram dhe një [&#82",
+      "title": "Samsung përgatit debutimin e robotit të parë humanoid, prezantimi publik pritet në janar",
+      "link": "https://24-ore.com/samsung-pergatit-debutimin-e-robotit-te-pare-humanoid-prezantimi-publik-pritet-ne-janar/",
+      "description": "Prototipi iu prezantua bordit javën e kaluar në Seul; gjiganti koreano-jugor synon ta shfaqë robotin në panairin CES në Las Vegas dhe ta fusë në fabrikat e tij.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-11-28T23:13:16+00:00",
-      "dateStr": "28 Nov, 23:13",
+      "date": "2026-11-29T04:35:55+00:00",
+      "dateStr": "29 Nov, 04:35",
       "isNew": true,
-      "id": "24 01795907596"
+      "id": "24 01795926955"
     },
     {
-      "title": "Reali shembet mes polemikave në Bernabeu, Bellingham përjashtohet",
-      "link": "https://24-ore.com/reali-shembet-mes-polemikave-ne-bernabeu-bellingham-perjashtohet/",
-      "description": "Real Madridi pësoi një humbje tronditëse në ndeshjen e raundit të 14-të të sezonit të ligës. Ekipi i Mourinhos humbi 1-2 në Bernabeu ndaj Alaves falë golave ​​të Martinez në minutën e 22-të dhe Perez, i cili shënoi nga afër në minutën e 61-të. Goli i Mbappé në minutën e 69-të nuk ishte i mjaftueshëm",
+      "title": "Nata e NHL-së: Robertson dhe Rantanen shënojnë nga dy herë në fitoren 7-4 të Stars, Lightning fitojnë derbin e Floridës 2-1",
+      "link": "https://24-ore.com/nata-e-nhl-se-robertson-dhe-rantanen-shenojne-nga-dy-here-ne-fitoren-7-4-te-stars-lightning-fitojne-derbin-e-florides-2-1/",
+      "description": "Heiskanen mbyll mbrëmjen me pesë pikë për Dallas, Hellebuyck bën 30 pritje kundër ish-ekipit të tij dhe Rangers fitojnë 1-0 me golin e parë në karrierë të Laba",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-11-28T23:13:09+00:00",
-      "dateStr": "28 Nov, 23:13",
+      "date": "2026-11-29T04:35:11+00:00",
+      "dateStr": "29 Nov, 04:35",
       "isNew": true,
-      "id": "24 11795907589"
+      "id": "24 11795926911"
     },
     {
-      "title": "Nelson Hysa nuk ia del, dorëzohet në raundin e dytë përballë Kabayel",
-      "link": "https://24-ore.com/nelson-hysa-nuk-ia-del-dorezohet-ne-raundin-e-dyte-perballe-kabayel/",
-      "description": "Nelson Hysa është dorëzuar në raundin e dytë përballë boksierit gjerman, Agit Kabayel për peshat e rënda në WBC. Një dëmtim në krahun e djathtë ka bërë që boksieri shqiptar ta kishte të pamundur të vazhdonte më tej në “Merkur Spiel-Arena” në Duseldorf. Në një moment Hysa eci drejt qoshes me atë që d",
+      "title": "Spanja voton sot, e djathta ekstreme në prag të pushtetit për herë të parë që nga Franko",
+      "link": "https://24-ore.com/spanja-voton-sot-e-djathta-ekstreme-ne-prag-te-pushtetit-per-here-te-pare-qe-nga-franko/",
+      "description": "Spanjollët vendosin të dielën nëse do t'i japin një mandat tjetër kryeministrit socialist Pedro Sánchez apo do t'ia dorëzojnë pushtetin konservatorëve, të cilët mund të kenë nevojë për një koalicion me partinë e ekstremit të djathtë Vox për të qeverisur.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-11-28T23:12:54+00:00",
-      "dateStr": "28 Nov, 23:12",
+      "date": "2026-11-29T04:34:12+00:00",
+      "dateStr": "29 Nov, 04:34",
       "isNew": true,
-      "id": "24 21795907574"
+      "id": "24 21795926852"
+    },
+    {
+      "title": "Red Wings humbasin 3-2 ndaj Predators, Forsberg vendos ndeshjen në periodën e dytë",
+      "link": "https://24-ore.com/red-wings-humbasin-3-2-ndaj-predators-forsberg-vendos-ndeshjen-ne-perioden-e-dyte/",
+      "description": "Nashville shënon dy herë në katër minutat e para dhe reziston deri në fund, Detroit afrohet vetëm në 3-2 me golin e vonë të Copp",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-29T04:32:39+00:00",
+      "dateStr": "29 Nov, 04:32",
+      "isNew": true,
+      "id": "24 31795926759"
+    },
+    {
+      "title": "Karlsson bën hat trick dhe ngjitet i dyti në historinë e Vegasit, Golden Knights mundin Canadiens 6-2",
+      "link": "https://24-ore.com/karlsson-ben-hat-trick-dhe-ngjitet-i-dyti-ne-historine-e-vegasit-golden-knights-mundin-canadiens-6-2/",
+      "description": "Tre golat e William Karlsson e çojnë atë në vendin e dytë të listës së pikëve në historinë e Golden Knights, Eichel mbyll mbrëmjen me tri asistime",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-29T04:32:32+00:00",
+      "dateStr": "29 Nov, 04:32",
+      "isNew": true,
+      "id": "24 41795926752"
+    },
+    {
+      "title": "Irani përdori Starlink-un e Musk-ut në sulmet ndaj forcave amerikane, zbulon Washington Post",
+      "link": "https://24-ore.com/irani-perdori-starlink-un-e-musk-ut-ne-sulmet-ndaj-forcave-amerikane-zbulon-washington-post/",
+      "description": "Një raport i klasifikuar i paraqitur sekretarit të Mbrojtjes Pete Hegseth përshkruante se si ushtria iraniane e përdori internetin satelitor të SpaceX-it si komunikim alternativ dhe për të mbikëqyrur operacionet me dronë sulmues, ndërsa Pentagoni thotë se nuk është në dijeni të raportit.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-29T04:25:43+00:00",
+      "dateStr": "29 Nov, 04:25",
+      "isNew": true,
+      "id": "24 51795926343"
+    },
+    {
+      "title": "Forcat ruse vrasin banorin e fundit të fshatit Tiahynka në rajonin e Khersonit",
+      "link": "https://24-ore.com/forcat-ruse-vrasin-banorin-e-fundit-te-fshatit-tiahynka-ne-rajonin-e-khersonit/",
+      "description": "Forcat ruse vranë banorin e fundit të mbetur të fshatit të vijës së frontit Tiahynka në rajonin e Khersonit, pasi ai ishte kthyer në shtëpi megjithëse kishte marrë një kërcënim me shkrim për vdekje nga ushtarët rusë, siç njofton The Kyiv Independent. Ngjarja u raportua më 27 nëntor nga Mykola Yatsen",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-29T04:20:49+00:00",
+      "dateStr": "29 Nov, 04:20",
+      "isNew": true,
+      "id": "24 61795926049"
+    },
+    {
+      "title": "The Bloodline fiton WarGames, Penta mbetet i mbijetuari i vetëm për Team Mexico: rezultatet e plota të Survivor Series",
+      "link": "https://24-ore.com/the-bloodline-fiton-wargames-penta-mbetet-i-mbijetuari-i-vetem-per-team-mexico-rezultatet-e-plota-te-survivor-series/",
+      "description": "WWE Survivor Series: WarGames 2026 u zhvillua të shtunën, më 28 nëntor 2026, në Daikin Park në Houston, Texas, dhe u transmetua në ESPN. Sipas rezultateve të plota të publikuara nga Sports Illustrated/The Takedown, të konfirmuara edhe nga Bleacher Report dhe WrestleZone, nata u mbyll me fitoren e Th",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-29T03:55:13+00:00",
+      "dateStr": "29 Nov, 03:55",
+      "isNew": true,
+      "id": "24 71795924513"
+    },
+    {
+      "title": "White Sox firmosin me Nick Martinez për 44 milionë dollarë pas sezonit të tij All-Star me Rays",
+      "link": "https://24-ore.com/white-sox-firmosin-me-nick-martinez-per-44-milione-dollare-pas-sezonit-te-tij-all-star-me-rays/",
+      "description": "Veterani 36-vjeçar bëhet asi i rotacionit të Çikagos, në lëvizjen e tretë të madhe të dimrit për rotacionin e Sox",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-29T03:48:47+00:00",
+      "dateStr": "29 Nov, 03:48",
+      "isNew": true,
+      "id": "24 81795924127"
+    },
+    {
+      "title": "Alexa Bliss dhe Tatum Paxley rimarrin titujt Women’s Tag Team: mundin Michin dhe B-Fab në SmackDown",
+      "link": "https://24-ore.com/alexa-bliss-dhe-tatum-paxley-rimarrin-titujt-womens-tag-team-mundin-michin-dhe-b-fab-ne-smackdown/",
+      "description": "Në episodin e 27 nëntorit në Wichita, Charlotte Flair hodhi Jade Cargill mbi tavolinën e komentatorëve, ndërsa në eventin kryesor Sami Zayn dhe Gunther mundën Kevin Owens dhe Finn Balor",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-29T03:47:20+00:00",
+      "dateStr": "29 Nov, 03:47",
+      "isNew": true,
+      "id": "24 91795924040"
     },
     {
       "title": "Simeone para përballjes me Barçën: Do të vuajmë shumë në “Camp Nou”",
@@ -46,17 +123,6 @@
       "dateStr": "28 Nov, 23:00",
       "isNew": true,
       "id": "gaz01795906810"
-    },
-    {
-      "title": "Haxhiu në pritjen shtetërore të Begajt: Shqipërinë e kishim në zemër edhe kur nuk na lejohej ta kalonim kufirin",
-      "link": "https://24-ore.com/haxhiu-ne-pritjen-shteterore-te-begajt-shqiperine-e-kishim-ne-zemer-edhe-kur-nuk-na-lejohej-ta-kalonim-kufirin/",
-      "description": "Kryetarja e Kuvendit të Kosovës, Albulena Haxhiu, ka marrë pjesë në pritjen shtetërore të organizuar nga presidenti i Shqipërisë, Bajram Begaj, me rastin e 114-vjetorit të Pavarësisë së Shqipërisë. Me këtë rast, Haxhiu ka theksuar lidhjen historike ndërmjet Kosovës dhe Shqipërisë, duke vlerësuar rol",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-28T22:56:33+00:00",
-      "dateStr": "28 Nov, 22:56",
-      "isNew": true,
-      "id": "24 31795906593"
     },
     {
       "title": "Bora shkakton vështiṛësi në Rrugën e Kombit, raportohet se veturat s’po mund të qarkullojnë – reshjet me intensitet",
@@ -147,28 +213,6 @@
       "id": "gaz41795905026"
     },
     {
-      "title": "Kalendari patriotik i protestave",
-      "link": "https://24-ore.com/kalendari-patriotik-i-protestave/",
-      "description": "Më në fund u zbulua edhe shkaku i vërtetë i problemeve të Shqipërisë. Nuk është korrupsioni, nuk është padrejtësia dhe as keqqeverisja. Është mungesa e një kalendari të përshtatshëm për protestat. Viti ka 365 ditë dhe, sipas disa patriotëve, shqiptarët mund të zgjidhnin cilëndo prej tyre, përveç 28 ",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-28T22:30:17+00:00",
-      "dateStr": "28 Nov, 22:30",
-      "isNew": true,
-      "id": "24 41795905017"
-    },
-    {
-      "title": "Dosja: Si dyshohet se u organizua transporti i 136 kilogramëve marihuanë dhe si ndjekja policore përfundoi me aksident?",
-      "link": "https://24-ore.com/dosja-si-dyshohet-se-u-organizua-transporti-i-136-kilogrameve-marihuane-dhe-si-ndjekja-policore-perfundoi-me-aksident/",
-      "description": "Gjykata Themelore në Ferizaj ka caktuar nga një muaj paraburgim ndaj Avdush Nuhiji dhe Albina Cani dhe Taulant Etemit, të dyshuar në rastin e koduar “Kufiri 2”, ku u sekuestruan 136 kilogramë substancë narkotike të llojit marihuanë. Në aktvendimin e nxjerrë më 28.11.2026, të cilin e ka siguruar KALL",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-28T22:27:39+00:00",
-      "dateStr": "28 Nov, 22:27",
-      "isNew": true,
-      "id": "24 51795904859"
-    },
-    {
       "title": "Netanyahu bën lëvizjen e papritur, pranon që opozitari Eisenkot të bëhet kryeministër i pari në një qeveri me rotacion",
       "link": "https://www.gazetaexpress.com/netanyahu-ben-levizjen-e-papritur-pranon-qe-opozitari-eisenkot-te-behet-kryeminister-i-pari-ne-nje-qeveri-me-rotacion/",
       "description": "Kryeministri izraelit Benjamin Netanyahu ka deklaruar se është i gatshëm të pranojë që lideri i opozitës, Gadi Eisenkot të marrë fillimisht postin e kryeministrit, në kuadër të krijimit të një qeverie të unitetit kombëtar me rotacion.\n\n\nNë një reagim të publikuar në rrjetet sociale të shtunën, Netan",
@@ -189,17 +233,6 @@
       "dateStr": "28 Nov, 22:17",
       "isNew": true,
       "id": "abc41795904224"
-    },
-    {
-      "title": "Policia dhe AKI-ja parandalojnë një vrasje të dyshuar, sekuestrohen armë me shurdhues",
-      "link": "https://24-ore.com/policia-dhe-aki-ja-parandalojne-nje-vrasje-te-dyshuar-sekuestrohen-arme-me-shurdhues/",
-      "description": "Dy persona janë arrestuar në kuadër të hetimeve për përgatitjen e një vrasjeje të rëndë në bashkëkryerje, në një operacion të Policisë së Kosovës, në bashkëpunim me Agjencinë e Kosovës për Inteligjencë (AKI) dhe Prokurorinë Themelore në Prishtinë. Sipas njoftimit të Policisë, operacioni është zhvill",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-28T22:12:40+00:00",
-      "dateStr": "28 Nov, 22:12",
-      "isNew": true,
-      "id": "24 61795903960"
     },
     {
       "title": "Ndalet Reali pas 10 fitoreve radhazi, Alavesi e ‘shokon’ midis “Bernabeut”",
@@ -268,28 +301,6 @@
       "id": "gaz91795901971"
     },
     {
-      "title": "Shqipëri-Kosovë, nga tregtia drejt zinxhirëve të përbashkët të prodhimit dhe eksportit",
-      "link": "https://24-ore.com/shqiperi-kosove-nga-tregtia-drejt-zinxhireve-te-perbashket-te-prodhimit-dhe-eksportit/",
-      "description": "Flet Skënder Krasniqi, kryetar i Bordit të Dhomës së Tregtisë dhe Industrisë Kosovë (DHTIK) Kosova dhe Shqipëria kanë mundësi të krijojnë së bashku një platformë të përbashkët ekonomike. Kjo është veçanërisht e rëndësishme për shkak të madhësisë së kufizuar të tregjeve të tyre individuale. Vetë BE-j",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-28T21:30:44+00:00",
-      "dateStr": "28 Nov, 21:30",
-      "isNew": true,
-      "id": "24 71795901444"
-    },
-    {
-      "title": "FOKUS – Sulm ukrainas në Berdjansk, raportohet për mbi 30 të vrarë dhe 70 të plagosur rusë",
-      "link": "https://24-ore.com/fokus-sulm-ukrainas-ne-berdjansk-raportohet-per-mbi-30-te-vrare-dhe-70-te-plagosur-ruse/",
-      "description": "KIEV, 28 nëntor /ATSH -ANSA/ – Forcat ukrainase kanë ndërmarrë një sulm ndaj një strukture operative të njësisë elitare ruse të dronëve “Rubicon”, në qytetin e Berdjanskut, në rajonin e Zaporizhzhias, i cili ndodhet nën pushtimin rus. Lajmi është bërë i ditur nga Grupi i Forcave të Jugut të Ukrainës",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-28T21:30:13+00:00",
-      "dateStr": "28 Nov, 21:30",
-      "isNew": true,
-      "id": "24 81795901413"
-    },
-    {
       "title": "Dardha “vishet” e bardhë, nisin reshjet e para të dëborës në Korçë",
       "link": "https://abcnews.al/dardha-vishet-e-bardhe-nisin-reshjet-e-para-te-debores-ne-korce/",
       "description": "Reshje bore në lartësitë mbi 1 mijë metra mbi nivelin e detit, zbardhet Dardha. Ulja e temperaturave gjatë mbrëmjes u pasua nga reshje bore, në zonat malore të Korçës. Segmenti Boboshticë &#8211; Dardhë është i qarkullueshëm pa probleme, por këshillohet përdorimi i zinxhirëve nga drejtuesit e mjetev",
@@ -299,17 +310,6 @@
       "dateStr": "28 Nov, 21:23",
       "isNew": true,
       "id": "abc71795900986"
-    },
-    {
-      "title": "Bashkimi kombëtar, nga aspiratë historike në retorikë elektorale – çfarë mbështesin partitë në Kosovë?",
-      "link": "https://24-ore.com/bashkimi-kombetar-nga-aspirate-historike-ne-retorike-elektorale-cfare-mbeshtesin-partite-ne-kosove/",
-      "description": "Për shqiptarët në Kosovë, 28 Nëntori shënon përvjetorin e shpalljes së pavarësisë së Shqipërisë, por domethënia simbolike dhe emocionale që ruan kjo datë lidhet edhe me aspiratën historike për bashkimin kombëtar. “Në rrafshin simbolik, Dita e Flamurit dhe Dita e Pavarësisë shkrihen në një ndjenjë të",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-28T21:16:56+00:00",
-      "dateStr": "28 Nov, 21:16",
-      "isNew": true,
-      "id": "24 91795900616"
     },
     {
       "title": "Tërmeti 5.0 në Kaliforni, ndërpritet ulja e avionit në aeroportin e Los Angeles",
