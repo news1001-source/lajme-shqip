@@ -1,40 +1,172 @@
 {
-  "lastUpdated": "2026-11-29T22:00:47.820682+00:00",
+  "lastUpdated": "2026-11-30T03:54:17.039249+00:00",
   "totalSources": 4,
   "totalNews": 40,
   "news": [
     {
-      "title": "EMRAT/ E rëndë në Divjakë, 45-vjeçari godet me thikë bashkëshorten pas sherrit në familje! E plagosura dërgohet te Trauma, burri ndalohet",
-      "link": "https://24-ore.com/emrat-e-rende-ne-divjake-45-vjecari-godet-me-thike-bashkeshorten-pas-sherrit-ne-familje-e-plagosura-dergohet-te-trauma-burri-ndalohet/",
-      "description": "Një 45-vjeçar në Divjakë ka qëlluar me mjet prerës bashkëshorten pas një konflikti. 39-vjeçarja Manjola Vrapi është dërguar drejt Traumës për mjekim të specializuar, ndërkohë bashkëshorti Leonard Vrapi është shoqëruar në Polici. “Rreth orës 19:00, në Divjakë, shtetasi L. V., 45 vjeç, dyshohet se, pa",
+      "title": "Deçiqi i Tuzit vazhdon serinë pa humbje, barazim pa gola ndaj Sutjeskës në Tivar",
+      "link": "https://24-ore.com/deciqi-i-tuzit-vazhdon-serine-pa-humbje-barazim-pa-gola-ndaj-sutjeskes-ne-tivar/",
+      "description": "Deçiqi dhe Sutjeska u ndanë pa gola në terrenin neutral në Tivar; tuzianët regjistruan ndeshjen e katërt radhazi pa humbje dhe mbajnë vendin e dytë në tabelë.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-11-29T22:00:24+00:00",
+      "date": "2026-11-30T03:50:08+00:00",
+      "dateStr": "30 Nov, 03:50",
+      "isNew": true,
+      "id": "24 01796010608"
+    },
+    {
+      "title": "Kontrata e Morejonit bëhet zyrtare te Blue Jays, Christian Cairo caktohet për largim",
+      "link": "https://24-ore.com/kontrata-e-morejonit-behet-zyrtare-te-blue-jays-christian-cairo-caktohet-per-largim/",
+      "description": "Toronto Blue Jays e bënë zyrtare kontratën e Adrian Morejonit dhe lëvizja korresponduese preku një emër të njohur për ndjekësit e tregut të waivers. Sipas MLB Trade Rumors, klubi njoftoi se infielderi Christian Cairo është caktuar për largim (designated for assignment), për të krijuar vendin në list",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-30T03:48:03+00:00",
+      "dateStr": "30 Nov, 03:48",
+      "isNew": true,
+      "id": "24 11796010483"
+    },
+    {
+      "title": "Çdo i katërti i ri i anketuar në Beranë dëshiron të largohet nga qyteti",
+      "link": "https://24-ore.com/cdo-i-katerti-i-ri-i-anketuar-ne-berane-deshiron-te-largohet-nga-qyteti/",
+      "description": "Një e katërta e të rinjve të anketuar në Beranë duan të largohen nga qyteti, tregon hulumtimi mbi të cilin bazohet Plani Lokal i Veprimit për të Rinjtë i komunës për vitin 2027.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-30T03:44:42+00:00",
+      "dateStr": "30 Nov, 03:44",
+      "isNew": true,
+      "id": "24 21796010282"
+    },
+    {
+      "title": "Cubs dhe White Sox monitorojnë tregun e Logan Webbit, Giants hapen për oferta",
+      "link": "https://24-ore.com/cubs-dhe-white-sox-monitorojne-tregun-e-logan-webbit-giants-hapen-per-oferta/",
+      "description": "Emri i Logan Webbit po qarkullon sërish në tregun e shkëmbimeve. Sipas MLB Trade Rumors, pas raportimeve se San Francisco Giants janë hapur për të dëgjuar oferta për asin e tyre, 670 The Score (Bruce Levine) raporton se Chicago Cubs dhe Chicago White Sox e kanë monitoruar tregun e tij — dhe me sigur",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-30T03:42:50+00:00",
+      "dateStr": "30 Nov, 03:42",
+      "isNew": true,
+      "id": "24 31796010170"
+    },
+    {
+      "title": "Cardinals blindojnë Alec Burlesonin: zgjatje katërvjeçare prej 55 milionë dollarësh",
+      "link": "https://24-ore.com/cardinals-blindojne-alec-burlesonin-zgjatje-katervjecare-prej-55-milione-dollaresh/",
+      "description": "St. Louis Cardinals bënë lëvizjen e tyre të parë të madhe të dimrit duke blinduar një nga njerëzit e tyre. Sipas ESPN (Jeff Passan), basemani i parë Alec Burleson ka rënë dakord për një zgjatje kontrate katërvjeçare prej 55 milionë dollarësh të garantuar, me një opsion klubi për sezonin 2031. Burles",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-30T03:35:30+00:00",
+      "dateStr": "30 Nov, 03:35",
+      "isNew": true,
+      "id": "24 41796009730"
+    },
+    {
+      "title": "Padres shpërthejnë brenda një ore: Suzuki 110 milionë dollarë, King 108 milionë, Abreu, France dhe Bieber në San Diego",
+      "link": "https://24-ore.com/padres-shperthejne-brenda-nje-ore-suzuki-110-milione-dollare-king-108-milione-abreu-france-dhe-bieber-ne-san-diego/",
+      "description": "San Diego Padres e kthyen mbrëmjen e së dielës në një nga më të çmendurat e këtij tregu të lirë. Sipas MLB Trade Rumors, brenda harkut të një ore klubi arriti marrëveshje me pesë lojtarë: gardianin e jashtëm Seiya Suzuki, startuesit Michael King dhe Shane Bieber, relieverin Bryan Abreu dhe basemanin",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-30T03:28:34+00:00",
+      "dateStr": "30 Nov, 03:28",
+      "isNew": true,
+      "id": "24 51796009314"
+    },
+    {
+      "title": "CENTCOM: SHBA shkatërroi një dron detar iranian që po vendoste mina në Ngushticën e Hormuzit",
+      "link": "https://24-ore.com/centcom-shba-shkaterroi-nje-dron-detar-iranian-qe-po-vendoste-mina-ne-ngushticen-e-hormuzit/",
+      "description": "Forcat amerikane goditën një anije pa ekuipazh të Gardës Revolucionare iraniane që po përpiqej të vendoste mina detare në Ngushticën e Hormuzit, duke e shkatërruar para se ndonjë minë të vendosej, njoftoi Komanda Qendrore e SHBA-së.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-30T03:27:27+00:00",
+      "dateStr": "30 Nov, 03:27",
+      "isNew": true,
+      "id": "24 61796009247"
+    },
+    {
+      "title": "Vaktet e përshtatura mjekësisht ulën sheqerin dhe tensionin te njerëzit me diabet tip 2, tregon një studim",
+      "link": "https://24-ore.com/vaktet-e-pershtatura-mjekesisht-ulen-sheqerin-dhe-tensionin-te-njerezit-me-diabet-tip-2-tregon-nje-studim/",
+      "description": "Një program tetëmujor me vakte të përshtatura për nevojat mjekësore, i shoqëruar me këshillim për ushqyerjen dhe mësime gatimi, përmirësoi cilësinë e dietës, uli hemoglobinën e glikuar me rreth 0,5 pikë përqindjeje dhe tensionin me rreth 4 mmHg te të rriturit me diabet tip 2 dhe tension të lartë, si",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-30T02:33:51+00:00",
+      "dateStr": "30 Nov, 02:33",
+      "isNew": true,
+      "id": "24 71796006031"
+    },
+    {
+      "title": "Bessent zotohet për më shumë presion ndaj Iranit, ndërsa riali bie në nivelin rekord prej 3 milionësh për dollar",
+      "link": "https://24-ore.com/bessent-zotohet-per-me-shume-presion-ndaj-iranit-ndersa-riali-bie-ne-nivelin-rekord-prej-3-milionesh-per-dollar/",
+      "description": "Sekretari amerikan i Thesarit, Scott Bessent, reagoi ndaj rënies historike të monedhës iraniane duke u zotuar se Uashingtoni do të vazhdojë t'i mohojë Teheranit burimet që, sipas tij, i përdor për të kërcënuar sigurinë globale.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-30T02:30:16+00:00",
+      "dateStr": "30 Nov, 02:30",
+      "isNew": true,
+      "id": "24 81796005816"
+    },
+    {
+      "title": "Java 12 pasdite: 49ers përmbysin Seahawks, Stevenson shënon katër touchdown për Patriots dhe Commanders përfitojnë nga gjashtë humbje topi të Cardinals",
+      "link": "https://24-ore.com/java-12-pasdite-49ers-permbysin-seahawks-stevenson-shenon-kater-touchdown-per-patriots-dhe-commanders-perfitojne-nga-gjashte-humbje-topi-te-cardinals/",
+      "description": "Tre ndeshjet e pasdites të së dielës në NFL u vendosën nga përmbysja e San Franciscos, dita rekord e Rhamondre Stevenson dhe mbrojtja e Washingtonit",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-11-30T02:23:09+00:00",
+      "dateStr": "30 Nov, 02:23",
+      "isNew": true,
+      "id": "24 91796005389"
+    },
+    {
+      "title": "Kush është Alberto Feijo, “administratori” i institucioneve shtetërore që mundi Sanchez në zgjedhjet në Spanjë?",
+      "link": "https://www.gazetaexpress.com/kush-eshte-alberto-feijo-administratori-i-institucioneve-shteterore-qe-mundi-sanchez-ne-zgjedhjet-ne-spanje/",
+      "description": "Alberto Núñez Feijóo, lideri 65-vjeçar i Partisë Popullore (PP) të qendrës së djathtë, është në rrugën për t’u bërë kryeministri i ri i Spanjës, pas fitores në zgjedhjet parlamentare dhe pranimit të humbjes nga kryeministri socialist Pedro Sánchez.\n\n\nFeijóo, i cili drejton Partinë Popullore që prej ",
+      "source": "Gazeta Express",
+      "category": "politike",
+      "date": "2026-11-29T22:51:53+00:00",
+      "dateStr": "29 Nov, 22:51",
+      "isNew": true,
+      "id": "gaz01795992713"
+    },
+    {
+      "title": "Bajrami thotë se fshatrat e Hasit po mbesin deri në 24 orë pa rrymë: Po paguajnë edhe koston e importit të energjisë",
+      "link": "https://www.gazetaexpress.com/bajrami-thote-se-fshatrat-e-hasit-po-mbesin-deri-ne-24-ore-pa-rryme-po-paguajne-edhe-koston-e-importit-te-energjise/",
+      "description": "Deputetja e Lidhjes Demokratike të Kosovës, Hykmete Bajrami, ka thënë se banorët e fshatrave të Hasit po përballen me ndërprerje të rrymës deri në 24 orë.\n\n\nBajrami, në postimin e saj në Facebook, ka shtuar edhe se, banorët e këtyre fshatrave po ‘’diskriminohen dyfish’’, ku ‘’njëherë, duke i lënë pa",
+      "source": "Gazeta Express",
+      "category": "politike",
+      "date": "2026-11-29T22:34:06+00:00",
+      "dateStr": "29 Nov, 22:34",
+      "isNew": true,
+      "id": "gaz11795991646"
+    },
+    {
+      "title": "Meloni uron Partinë Popullore për fitoren në zgjedhje: Urimet më të mira, duke shpresuar në bashkëpunimin tonë",
+      "link": "https://www.gazetaexpress.com/meloni-uron-partine-popullore-per-fitoren-ne-zgjedhje-urimet-me-te-mira-duke-shpresuar-ne-bashkepunimin-tone/",
+      "description": "Kryeministrja italiane Giorgia Meloni ka uruar Partinë Popullore të Alberto Núñez Feijóo-s, pas rezultateve në zgjedhjet në Spanjë.\n\n\nMeloni, e ka vlerësuar si fitore për të gjithë Evropën pjesëmarrjen rekord në zgjedhje, shkruan BBC.\n\n\n“Pjesëmarrja rekord e sotme në zgjedhje është një shenjë e fort",
+      "source": "Gazeta Express",
+      "category": "politike",
+      "date": "2026-11-29T22:19:42+00:00",
+      "dateStr": "29 Nov, 22:19",
+      "isNew": true,
+      "id": "gaz21795990782"
+    },
+    {
+      "title": "E djathta drejt shumicës në Spanjë, Trump e quan lajm të shkëlqyeshëm humbjen e Pedro Sanchez",
+      "link": "https://www.gazetaexpress.com/e-djathta-drejt-shumices-ne-spanje-trump-e-quan-lajm-te-shkelqyeshem-humbjen-e-pedro-sanchez/",
+      "description": "Dy partitë opozitare të krahut të djathtë në Spanjë janë pranë sigurimit të shumicës parlamentare, sipas rezultateve preliminare të zgjedhjeve të parakohshme, duke vënë në rrezik vazhdimin e qeverisjes së kryeministrit socialist Pedro Sánchez.\n\n\nSipas raportimit të gazetës britanike The Guardian, me",
+      "source": "Gazeta Express",
+      "category": "politike",
+      "date": "2026-11-29T22:14:54+00:00",
+      "dateStr": "29 Nov, 22:14",
+      "isNew": true,
+      "id": "gaz31795990494"
+    },
+    {
+      "title": "Picula: 5 shtete po e mbajnë peng aplikimin për BE, por Prishtina s’duhet të fshihet tërësisht pas këtij argumenti",
+      "link": "https://www.gazetaexpress.com/picula-5-shtete-po-e-mbajne-peng-aplikimin-per-be-por-prishtina-sduhet-te-fshihet-teresisht-pas-ketij-argumenti/",
+      "description": "Aplikimi i Kosovës për anëtarësim në Bashkimin Evropian ‘‘po mbahet peng kryesisht nga pesë shtetet anëtare’’ që s’e njohin Kosovën. Kështu ka vlerësuar Eurodeputeti Tonino Picula.\n\n\nPicula ka theksuar se Komisioni tashmë ka shprehur se është i gatshëm ta përgatisë opinionin, porse, një gjë e tillë ",
+      "source": "Gazeta Express",
+      "category": "politike",
+      "date": "2026-11-29T22:00:29+00:00",
       "dateStr": "29 Nov, 22:00",
       "isNew": true,
-      "id": "24 01795989624"
-    },
-    {
-      "title": "Shpërthim në agim jashtë një restoranti në Glyfada, gjendet krater i vogël por asnjë mbetje mekanizmi shpërthyes",
-      "link": "https://24-ore.com/shperthim-ne-agim-jashte-nje-restoranti-ne-glyfada-gjendet-krater-i-vogel-por-asnje-mbetje-mekanizmi-shperthyes/",
-      "description": "Një shpërthim i fuqishëm tronditi në orën 04:20 të mëngjesit të së dielës zonën e Glyfadës në Athinë; policia dhe njësia për çmontimin e shpërthyesve gjetën një krater të vogël jashtë restorantit, por asnjë mbetje mekanizmi.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-29T21:56:34+00:00",
-      "dateStr": "29 Nov, 21:56",
-      "isNew": true,
-      "id": "24 11795989394"
-    },
-    {
-      "title": "Identifikohet dhe arrestohet i dyshuari i parë për rrahjen e punëtorëve të Higjienës Komunale në Shkup",
-      "link": "https://24-ore.com/identifikohet-dhe-arrestohet-i-dyshuari-i-pare-per-rrahjen-e-punetoreve-te-higjienes-komunale-ne-shkup/",
-      "description": "Zëvendësministri i Punëve të Brendshme, Astrit Iseni, ka njoftuar se është identifikuar dhe privuar nga liria i dyshuari i parë për sulmin ndaj dy punonjësve të Higjienës Komunale në Shkup, i ndodhur mbrëmjen e 28 nëntorit, siç njofton Alsat. Sipas njoftimit të Isenit, bëhet fjalë për një person të ",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-29T21:50:13+00:00",
-      "dateStr": "29 Nov, 21:50",
-      "isNew": true,
-      "id": "24 21795989013"
+      "id": "gaz41795989629"
     },
     {
       "title": "Como turpëron Juventusin, triumfon me tri gola dhe i shkakton humbje të rëndë",
@@ -45,18 +177,7 @@
       "date": "2026-11-29T21:46:33+00:00",
       "dateStr": "29 Nov, 21:46",
       "isNew": true,
-      "id": "gaz01795988793"
-    },
-    {
-      "title": "Petriq: Euro modeli mbyll rrugën reformuese drejt punës së sigurt dhe dinjitoze",
-      "link": "https://24-ore.com/petriq-euro-modeli-mbyll-rrugen-reformuese-drejt-punes-se-sigurt-dhe-dinjitoze/",
-      "description": "Deputeti i PES-it Dražen Petriq thotë se Euro modeli e përmbyll rrugën reformuese drejt punës së sigurt, me papunësi në minimumin historik prej 7,4 për qind.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-29T21:45:50+00:00",
-      "dateStr": "29 Nov, 21:45",
-      "isNew": true,
-      "id": "24 31795988750"
+      "id": "gaz51795988793"
     },
     {
       "title": "Zvicra vendos me referendum ndalimin e fishekzjarrëve, 60 për qind e votuesve pro",
@@ -70,28 +191,6 @@
       "id": "abc01795988676"
     },
     {
-      "title": "Edey mungon ndaj Lakers për dhimbjen në kyçin e majtë, Stewart i disponueshëm te Grizzlies",
-      "link": "https://24-ore.com/edey-mungon-ndaj-lakers-per-dhimbjen-ne-kycin-e-majte-stewart-i-disponueshem-te-grizzlies/",
-      "description": "Qendra titullare e Memphisit mbetet jashtë për kyçin e operuar më parë, ndërsa zëvendësi i tij Isaiah Stewart kthehet i disponueshëm për ndeshjen e së dielës në FedExForum",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-29T21:37:25+00:00",
-      "dateStr": "29 Nov, 21:37",
-      "isNew": true,
-      "id": "24 41795988245"
-    },
-    {
-      "title": "Koalicioni saudit thotë se rrëzoi tre raketa lundrimi dhe një dron të Huthi-ve",
-      "link": "https://24-ore.com/koalicioni-saudit-thote-se-rrezoi-tre-raketa-lundrimi-dhe-nje-dron-te-huthi-ve/",
-      "description": "Koalicioni i udhëhequr nga Arabia Saudite ka rrëzuar tre raketa lundrimi dhe një dron të lëshuar nga Huthi-t drejt mbretërisë, siç njofton Al Jazeera. Njoftimi u bë nga zëdhënësi i koalicionit, gjeneralmajor Turki al-Maliki, përmes një postimi në platformën X. Njoftimi për rrëzimin e raketave dhe dr",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-29T21:36:55+00:00",
-      "dateStr": "29 Nov, 21:36",
-      "isNew": true,
-      "id": "24 51795988215"
-    },
-    {
       "title": "Kryebashkiaku me origjinë serbe Zoran Jankoviq i humb zgjedhjet pas 20 vitesh në Lubjanë",
       "link": "https://www.gazetaexpress.com/kryebashkiaku-me-origjine-serbe-zoran-jankoviq-i-humb-zgjedhjet-pas-20-vitesh-ne-lubjane/",
       "description": "Kryetari shumëvjeçar i Lubjanës, Zoran Jankoviq, ka pranuar humbjen dhe ia ka uruar fitoren kundërshtarit të tij, Luka Mesec. Kjo shënon fundin e 20 viteve të qeverisjes së Jankoviqit në kryeqytetin e Sllovenisë.\n\n\nPas numërimit të më shumë se 80 për qind të votave, kandidati i së majtës, Luka Mesec",
@@ -100,18 +199,7 @@
       "date": "2026-11-29T21:33:32+00:00",
       "dateStr": "29 Nov, 21:33",
       "isNew": true,
-      "id": "gaz11795988012"
-    },
-    {
-      "title": "“Pa rrymë deri në 24 orë, por me fatura të plota” – Hykmete Bajrami: Banorët e Hasit po diskriminohen dyfish",
-      "link": "https://24-ore.com/pa-rryme-deri-ne-24-ore-por-me-fatura-te-plota-hykmete-bajrami-banoret-e-hasit-po-diskriminohen-dyfish/",
-      "description": "Deputetja e Lidhjes Demokratike të Kosovës (LDK), Hykmete Bajrami, ka kritikuar Qeverinë e Kosovës për ndërprerjet e gjata të energjisë elektrike në fshatrat e Hasit, duke thënë se banorët e kësaj ane po përballen me mungesë të rrymës deri në 24 orë. Në një reagim në Facebook, Bajrami ka thënë se kj",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-29T21:31:23+00:00",
-      "dateStr": "29 Nov, 21:31",
-      "isNew": true,
-      "id": "24 61795987883"
+      "id": "gaz61795988012"
     },
     {
       "title": "Bora vështirëson qarkullimin në disa rrugë që çojnë drejt pikave kufitare, QKMK jep detaje",
@@ -122,40 +210,7 @@
       "date": "2026-11-29T21:30:35+00:00",
       "dateStr": "29 Nov, 21:30",
       "isNew": true,
-      "id": "gaz21795987835"
-    },
-    {
-      "title": "Aksident në Kuçovë, makina përplas për vdekje 55-vjeçarin me biçikletë",
-      "link": "https://24-ore.com/aksident-ne-kucove-makina-perplas-per-vdekje-55-vjecarin-me-biciklete/",
-      "description": "55-vjeçari Andrea Buçka humbi jetën pasi u përplas nga një makinë teksa lëvizte me biçikletë në fshatin Perondi të Kuçovës.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-29T21:29:07+00:00",
-      "dateStr": "29 Nov, 21:29",
-      "isNew": true,
-      "id": "24 71795987747"
-    },
-    {
-      "title": "Burri plagos me thikë bashkëshorten në Divjakë, gruaja dërgohet te Trauma në Tiranë",
-      "link": "https://24-ore.com/burri-plagos-me-thike-bashkeshorten-ne-divjake-gruaja-dergohet-te-trauma-ne-tirane/",
-      "description": "Një 45-vjeçar dyshohet se plagosi me thikë bashkëshorten e tij 39-vjeçare pas një konflikti në Divjakë; gruaja u dërgua në Spitalin e Traumës në Tiranë, ndërsa burri u shoqërua në polici.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-29T21:29:00+00:00",
-      "dateStr": "29 Nov, 21:29",
-      "isNew": true,
-      "id": "24 81795987740"
-    },
-    {
-      "title": "Banchero thotë se është në orar me rikuperimin nga dëmtimi në kyç, por mungon edhe ndaj Pistons",
-      "link": "https://24-ore.com/banchero-thote-se-eshte-ne-orar-me-rikuperimin-nga-demtimi-ne-kyc-por-mungon-edhe-ndaj-pistons/",
-      "description": "Ylli i Orlando Magic ka pesë javë jashtë për ndrydhjen e lartë në kyçin e djathtë; ai ka rifilluar lëvizjet dhe gjuajtjet në fushë, ndërsa Kevin Porter Jr. mbetet gjithashtu jashtë",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-11-29T21:26:56+00:00",
-      "dateStr": "29 Nov, 21:26",
-      "isNew": true,
-      "id": "24 91795987616"
+      "id": "gaz71795987835"
     },
     {
       "title": "Irani kërkon forcimin e sigurisë kufitare, zyrtari irakian viziton Teheranin",
@@ -188,7 +243,7 @@
       "date": "2026-11-29T21:08:23+00:00",
       "dateStr": "29 Nov, 21:08",
       "isNew": true,
-      "id": "gaz31795986503"
+      "id": "gaz81795986503"
     },
     {
       "title": "Dhunë brenda familjes/ Bashkëshorti plagos me mjet prerës 39 vjeçaren, shoqërohet nga policia",
@@ -232,7 +287,7 @@
       "date": "2026-11-29T20:49:56+00:00",
       "dateStr": "29 Nov, 20:49",
       "isNew": true,
-      "id": "gaz41795985396"
+      "id": "gaz91795985396"
     },
     {
       "title": "Zgjedhjet në Spanjë/ PP kryeson kundrejt partisë së Sanchez, pjesëmarrja rekord përmbys parashikimet",
@@ -246,17 +301,6 @@
       "id": "abc61795985109"
     },
     {
-      "title": "Man City reagon ashpër pas barazimit me Arsenalin, paralajmëron ankesë zyrtare",
-      "link": "https://www.gazetaexpress.com/man-city-reagon-ashper-pas-barazimit-me-arsenalin-paralajmeron-ankese-zyrtare/",
-      "description": "Manchester City ka reaguar përmes një komunikate zyrtare pas barazimit 2-2 ndaj Arsenalit, duke shprehur pakënaqësinë me vendimet e gjyqtarëve gjatë kësaj përballjeje.\n\n\nKlubi anglez ka bërë të ditur se të hënën do t'i drejtohet zyrtarisht organit përgjegjës për gjyqtarët, Pro Ref, për të kërkuar sq",
-      "source": "Gazeta Express",
-      "category": "politike",
-      "date": "2026-11-29T20:32:53+00:00",
-      "dateStr": "29 Nov, 20:32",
-      "isNew": true,
-      "id": "gaz51795984373"
-    },
-    {
       "title": "Mijëra protestues në Stamboll sfidojnë shiun, marshojnë kundër varfërisë dhe korrupsionit",
       "link": "https://abcnews.al/mijera-protestues-ne-stamboll-sfidojne-shiun-marshojne-kunder-varferise-dhe-korrupsionit/",
       "description": "Mijëra qytetarë janë mbledhur këtë të diel në sheshin Kartal të Stambollit, në Turqi, për të protestuar kundër varfërisë, korrupsionit dhe luftërave. Pavarësisht reshjeve të dendura të shiut, protestuesit iu bashkuan marshimit të organizuar me thirrjen e sindikatave të lidhura me Konfederatën e Sind",
@@ -266,39 +310,6 @@
       "dateStr": "29 Nov, 20:22",
       "isNew": true,
       "id": "abc71795983723"
-    },
-    {
-      "title": "BE nis zbatimin e standardit të ri “Euro 7”, makinat do të kontrollohen edhe për ndotjen nga gomat dhe frenat",
-      "link": "https://www.gazetaexpress.com/be-nis-zbatimin-e-standardit-te-ri-euro-7-makinat-do-te-kontrollohen-edhe-per-ndotjen-nga-gomat-dhe-frenat/",
-      "description": "Bashkimi Evropian ka nisur zbatimin e standardit të ri të emetimeve “Euro 7”, i cili sjell kërkesa të reja për automjetet e reja, duke përfshirë jo vetëm shkarkimin e gazrave, por edhe ndotjen që shkaktohet nga konsumimi i frenave dhe gomave.\n\n\nRregullat e reja, që nisin të zbatohen që më 29 nëntor ",
-      "source": "Gazeta Express",
-      "category": "politike",
-      "date": "2026-11-29T20:17:37+00:00",
-      "dateStr": "29 Nov, 20:17",
-      "isNew": true,
-      "id": "gaz61795983457"
-    },
-    {
-      "title": "Shqipëria kthehet në mediat botërore, Reuters: Dhuna shpërthen në ditën e dytë të protestës antiqeveritare",
-      "link": "https://www.gazetaexpress.com/shqiperia-kthehet-ne-mediat-boterore-reuters-dhuna-shperthen-ne-diten-e-dyte-te-protestes-antiqeveritare/",
-      "description": "Ashtu si dje, edhe sot, në Tiranë është zhvilluar protestë, duke e kthyer kështu Shqipërinë sërish në vëmendjen e mediave botërore.\n\n\nNjë nga to është Reuters. Kjo e fundit raporton se mijëra shqiptarë dolën të dielën në rrugët e kryeqytetit, duke hedhur gurë dhe mjete piroteknike, ndërsa kërkuan do",
-      "source": "Gazeta Express",
-      "category": "politike",
-      "date": "2026-11-29T20:07:20+00:00",
-      "dateStr": "29 Nov, 20:07",
-      "isNew": true,
-      "id": "gaz71795982840"
-    },
-    {
-      "title": "Premierliga e sqaron pse Man Cityt nuk iu dha penallti ndaj Arsenalit",
-      "link": "https://www.gazetaexpress.com/premierliga-e-sqaron-pse-man-cityt-nuk-iu-dha-penallti-ndaj-arsenalit/",
-      "description": "Premierliga e ka publikuar komunikimin mes gjyqtarit kryesor John Brooks dhe sistemit VAR, duke shpjeguar arsyen pse Manchester City nuk u akordua me penallti në minutat e fundit të përballjes me Arsenalin.\n\n\nMomenti kontrovers ndodhi në minutën e 97-të, kur goditja me kokë e Josko Gvardiolit u ndal",
-      "source": "Gazeta Express",
-      "category": "politike",
-      "date": "2026-11-29T19:58:01+00:00",
-      "dateStr": "29 Nov, 19:58",
-      "isNew": true,
-      "id": "gaz81795982281"
     },
     {
       "title": "Bisedat në SKY/ Altin Hajri: Kam folur me një polic. Dritan Rexhepi: T’ua gjejmë anën me lekë",
@@ -321,17 +332,6 @@
       "dateStr": "29 Nov, 19:55",
       "isNew": true,
       "id": "abc91795982126"
-    },
-    {
-      "title": "CNN: Konservatorët fitojnë zgjedhjet në Spanjë, por u nevojitet e djathta ekstreme për të qeverisur",
-      "link": "https://www.gazetaexpress.com/cnn-konservatoret-fitojne-zgjedhjet-ne-spanje-por-u-nevojitet-e-djathta-ekstreme-per-te-qeverisur/",
-      "description": "Partia konservatore Popullore e Spanjës (PP) pritet të fitojë numrin më të madh të ulëseve në zgjedhjet e zhvilluara në një garë të ngushtë, por do të ketë nevojë për mbështetjen e partisë së ekstremit të djathtë Vox për të formuar një qeveri funksionale, sipas parashikimeve të sondazheve të opinion",
-      "source": "Gazeta Express",
-      "category": "politike",
-      "date": "2026-11-29T19:53:04+00:00",
-      "dateStr": "29 Nov, 19:53",
-      "isNew": true,
-      "id": "gaz91795981984"
     },
     {
       "title": "Në Mardin të Turqisë nis edicioni i katërt i Festivalit Ndërkombëtar të Filmit “Mardin Film Festivali Telkari Odulleri”",
