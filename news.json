@@ -1,18 +1,172 @@
 {
-  "lastUpdated": "2026-12-16T22:00:30.752775+00:00",
+  "lastUpdated": "2026-12-17T02:57:58.267951+00:00",
   "totalSources": 3,
   "totalNews": 30,
   "news": [
     {
-      "title": "Amendamenti, Shehaj propozon fond nga privatizimet për bizneset e IT-së dhe call center-at e prekur nga rënia e euros",
-      "link": "https://24-ore.com/amendamenti-shehaj-propozon-fond-nga-privatizimet-per-bizneset-e-it-se-dhe-call-center-at-e-prekur-nga-renia-e-euros/",
-      "description": "Deputeti Agron Shehaj, përmes Erald Kaprit, ka propozuar në Kuvend që të paktën gjysma e të ardhurave nga privatizimet të shkojë për një fond mbështetës për ndërmarrjet e teknologjisë së informacionit, shërbimeve dentare dhe prodhimit, të prekura nga rënia e euros ndaj lekut.",
+      "title": "Red Bull New York bën ofertë për Brian Gutiérrez, mesfushori i Meksikës pranë kthimit në MLS si lojtar i caktuar",
+      "link": "https://24-ore.com/red-bull-new-york-ben-oferte-per-brian-gutierrez-mesfushori-i-meksikes-prane-kthimit-ne-mls-si-lojtar-i-caktuar/",
+      "description": "Sipas ESPN-së, klubi njujorkez ka paraqitur ofertë te Chivas për 23-vjeçarin, i cili ka rënë dakord për kushtet personale dhe pritet të kthehet në MLS pas vetëm një viti në Meksikë.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-16T21:50:40+00:00",
-      "dateStr": "16 Dec, 21:50",
+      "date": "2026-12-17T02:56:28+00:00",
+      "dateStr": "17 Dec, 02:56",
       "isNew": true,
-      "id": "24 01797457840"
+      "id": "24 01797476188"
+    },
+    {
+      "title": "Viti 2026 pritet të jetë më i nxehti në Britani që nga fillimi i matjeve në 1884, thotë Met Office",
+      "link": "https://24-ore.com/viti-2026-pritet-te-jete-me-i-nxehti-ne-britani-qe-nga-fillimi-i-matjeve-ne-1884-thote-met-office/",
+      "description": "Temperatura mesatare e Britanisë për vitin 2026 parashikohet të arrijë 10.25 gradë Celsius, duke thyer rekordin e vitit të kaluar, ndërsa shkencëtarët flasin për një kohë të jashtëzakonshme në historinë klimatike të vendit.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-17T02:39:36+00:00",
+      "dateStr": "17 Dec, 02:39",
+      "isNew": true,
+      "id": "24 11797475176"
+    },
+    {
+      "title": "SPD-ja drejt dyshes Heil–Schwesig në krye të partisë, zgjedhja në kongresin e janarit në Bremen",
+      "link": "https://24-ore.com/spd-ja-drejt-dyshes-heil-schwesig-ne-krye-te-partise-zgjedhja-ne-kongresin-e-janarit-ne-bremen/",
+      "description": "Socialdemokratët gjermanë pritet të emërojnë Hubertus Heil-in si bashkëkryetar përkrah Manuela Schwesig-ut, ndërsa partneri i vogël i koalicionit të kancelarit Friedrich Merz kërkon të mprehet profili i tij në qeveri pas goditjeve zgjedhore.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-17T02:37:10+00:00",
+      "dateStr": "17 Dec, 02:37",
+      "isNew": true,
+      "id": "24 21797475030"
+    },
+    {
+      "title": "Goran Pandev emërohet ushtrues detyre i selektorit të Maqedonisë së Veriut",
+      "link": "https://24-ore.com/goran-pandev-emerohet-ushtrues-detyre-i-selektorit-te-maqedonise-se-veriut/",
+      "description": "Legjenda e futbollit maqedonas merr drejtimin e përfaqësueses A pas largimit të Goce Sedloskit; debutimi i tij vjen në mars kundër Qipros, në barazhin për mbetje në Ligën B të Ligës së Kombeve.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-17T02:36:12+00:00",
+      "dateStr": "17 Dec, 02:36",
+      "isNew": true,
+      "id": "24 31797474972"
+    },
+    {
+      "title": "Samiti i BE-së mbyllet pa marrëveshje për buxhetin, Costa thërret samit të jashtëzakonshëm më 21 janar",
+      "link": "https://24-ore.com/samiti-i-be-se-mbyllet-pa-marreveshje-per-buxhetin-costa-therret-samit-te-jashtezakonshem-me-21-janar/",
+      "description": "Udhëheqësit e Bashkimit Evropian e mbyllën samitin e fundit të vitit pa marrëveshje për buxhetin shtatëvjeçar 2028–2034 dhe për kredinë 45 miliardë euro për Ukrainën, duke i shtyrë të dyja vendimet për në samitin e jashtëzakonshëm të 21 janarit.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-17T02:33:20+00:00",
+      "dateStr": "17 Dec, 02:33",
+      "isNew": true,
+      "id": "24 41797474800"
+    },
+    {
+      "title": "Edhe pirja e moderuar e alkoolit lidhet me plakje të trurit dhe vdekje më të hershme, tregojnë studimet e fundit",
+      "link": "https://24-ore.com/edhe-pirja-e-moderuar-e-alkoolit-lidhet-me-plakje-te-trurit-dhe-vdekje-me-te-hershme-tregojne-studimet-e-fundit/",
+      "description": "Tre studime të fundit, të përmbledhura nga Medical News Today, lidhin konsumin kronik dhe madje edhe të ulët të alkoolit me ndryshime në tru, rrezik më të lartë për Alzheimer dhe vdekshmëri më të madhe, duke vënë në dyshim idenë se pirja e moderuar është e padëmshme.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-17T02:31:26+00:00",
+      "dateStr": "17 Dec, 02:31",
+      "isNew": true,
+      "id": "24 51797474686"
+    },
+    {
+      "title": "Lawrence nuk stërvitet të mërkurën për tronditjen, Coen thotë se po përmirësohet por protokolli vendos për ndeshjen me Texans",
+      "link": "https://24-ore.com/lawrence-nuk-stervitet-te-merkuren-per-tronditjen-coen-thote-se-po-permiresohet-por-protokolli-vendos-per-ndeshjen-me-texans/",
+      "description": "Trevor Lawrence mungoi në stërvitjen e së mërkurës të Jacksonville Jaguars, pasi hyri në protokollin e tronditjes pas fitores së të hënës me Steelers: trajneri Liam Coen tha se gjendja e tij është përmirësuar dhe se kuarterbeku mori pjesë në mbledhjet e skuadrës, por dritarja për t'u pastruar para n",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-17T02:31:26+00:00",
+      "dateStr": "17 Dec, 02:31",
+      "isNew": true,
+      "id": "24 61797474686"
+    },
+    {
+      "title": "Packers vendosin Kraft në listën e të dëmtuarve, sezoni i rregullt mbyllet për tight end-in dhe Arkin vjen nga Patriots",
+      "link": "https://24-ore.com/packers-vendosin-kraft-ne-listen-e-te-demtuarve-sezoni-i-rregullt-mbyllet-per-tight-end-in-dhe-arkin-vjen-nga-patriots/",
+      "description": "Green Bay Packers e vendosën zyrtarisht të mërkurën Tucker Kraft në listën e të dëmtuarve pas këputjes së ligamentit kolateral medial të dielën kundër Bills: rikthimi më i hershëm i mundshëm është raundi wild-card, por as ai nuk pritet; vendin e tij e zë Tanner Arkin, i marrë nga ekipi i stërvitjes ",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-17T02:30:20+00:00",
+      "dateStr": "17 Dec, 02:30",
+      "isNew": true,
+      "id": "24 71797474620"
+    },
+    {
+      "title": "Meta vendos buxhete mujore për tokenët e inteligjencës artificiale për punonjësit, për të frenuar kostot",
+      "link": "https://24-ore.com/meta-vendos-buxhete-mujore-per-tokenet-e-inteligjences-artificiale-per-punonjesit-per-te-frenuar-kostot/",
+      "description": "Nga janari, punonjësit me kohë të plotë të Meta-s do të kenë buxhete mujore për përdorimin e mjeteve të inteligjencës artificiale, sipas një memoje të brendshme që e citon The Information.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-17T02:30:16+00:00",
+      "dateStr": "17 Dec, 02:30",
+      "isNew": true,
+      "id": "24 81797474616"
+    },
+    {
+      "title": "Raportet finale për të enjten: James në dyshim te Chargers, Lenoir jashtë te 49ers dhe Evans e Samuel në dyshim",
+      "link": "https://24-ore.com/raportet-finale-per-te-enjten-james-ne-dyshim-te-chargers-lenoir-jashte-te-49ers-dhe-evans-e-samuel-ne-dyshim/",
+      "description": "Los Angeles Chargers do të vendosin të enjten pasdite nëse Derwin James aktivizohet kundër San Francisco 49ers, ndërsa Henley dhe Vidal janë jashtë; te 49ers, Deommodore Lenoir është i vetmi i përjashtuar, kurse Mike Evans, Deebo Samuel, Dre Greenlaw dhe Dominick Puni janë në dyshim.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-17T02:29:22+00:00",
+      "dateStr": "17 Dec, 02:29",
+      "isNew": true,
+      "id": "24 91797474562"
+    },
+    {
+      "title": "“Berisha, kontrata në SHBA me para të pista. Është non grata në Washington”/ Avokati: Saliu shantazhon SPAK, antishqiptar!",
+      "link": "https://abcnews.al/berisha-kontrata-ne-shba-me-para-te-pista-eshte-non-grata-ne-washington-avokati-saliu-shantazhon-spak-antishqiptar/",
+      "description": "Në “Ora e Njëmbëdhjetë” në ABC News, avokati Idajet Beqiri ka bërë akuza të forta ndaj kreut të Partisë Demokratike, Sali Berisha, lidhur me kontratat e tij në Shtetet e Bashkuara të Amerikës. Beqiri tha se kontratat e Berishës në SHBA janë financuar me para të pista, ndërsa e cilësoi atë si person ",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-16T22:38:28+00:00",
+      "dateStr": "16 Dec, 22:38",
+      "isNew": true,
+      "id": "abc01797460708"
+    },
+    {
+      "title": "“Të gjitha rrugët çojnë në Romë” nga Artur Nura, (16/12/2026)",
+      "link": "https://abcnews.al/te-gjitha-rruget-cojne-ne-rome-nga-artur-nura-16-12-2026/",
+      "description": "[...]Read More...",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-16T22:27:12+00:00",
+      "dateStr": "16 Dec, 22:27",
+      "isNew": true,
+      "id": "abc11797460032"
+    },
+    {
+      "title": "PSG fiton Kupën Ndërkontinentale, kampionia e Europës mund rivalin nga Afrika, Mamelodi",
+      "link": "https://abcnews.al/psg-fiton-kupen-nderkontinentale-kampionia-e-europes-mund-rivalin-nga-afrika-mamelodi/",
+      "description": "Pas Champions League, Paris Saint-Germain mbron edhe trofeun e Kupës Ndërkontinentale për vitin e dytë radhazi. Kampionët e Europës mundën 2-0 ata të Afrikës, Mamelodi Sundowns, në finalen e luajtur në Doha. Golat e fitores për francezët u shënuan në skajet e çdo pjese me Ferran Torres dhe Ndjetu. M",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-16T22:14:01+00:00",
+      "dateStr": "16 Dec, 22:14",
+      "isNew": true,
+      "id": "abc21797459241"
+    },
+    {
+      "title": "Sulm kibernetik ndaj institucioneve amerikane, hakerat kanë pasur si objektiv edhe NASA",
+      "link": "https://abcnews.al/sulm-kibernetik-ndaj-institucioneve-amerikane-hakerat-kane-pasur-si-objektiv-edhe-nasa/",
+      "description": "Departamenti amerikan i Drejtësisë është vënë në shënjestër të një sulmi të rëndë kibernetik, në një valë ndërhyrjesh që kanë prekur disa institucione qeveritare në Shtetet e Bashkuara. Hakerat kanë shfrytëzuar inteligjencën artificiale për të depërtuar në sistemet e cenueshme të Microsoft-it, duke ",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-16T22:09:24+00:00",
+      "dateStr": "16 Dec, 22:09",
+      "isNew": true,
+      "id": "abc31797458964"
+    },
+    {
+      "title": "Rusia, miliarda euro për propagandë/ Financim përmes kompanive fasadë, institucioneve shtetërore dhe organizatave",
+      "link": "https://abcnews.al/rusia-miliarda-euro-per-propagande-financim-permes-kompanive-fasade-institucioneve-shteterore-dhe-organizatave/",
+      "description": "Rusia ka rritur shpenzimet për propagandë dhe dezinformim, duke arritur një rekord prej rreth 7 miliardë eurosh gjatë vitit 2026. Shifra publikohet në një raport të ri 82-faqësh të Qendrës Evropiane të Ekselencës për Kundërshtimin e Kërcënimeve Hibride, një organizatë e mbështetur nga NATO dhe Bashk",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-16T22:07:35+00:00",
+      "dateStr": "16 Dec, 22:07",
+      "isNew": true,
+      "id": "abc41797458855"
     },
     {
       "title": "“War Report” me Sali Doçi, (16/12/2026)",
@@ -23,84 +177,7 @@
       "date": "2026-12-16T21:48:24+00:00",
       "dateStr": "16 Dec, 21:48",
       "isNew": true,
-      "id": "abc01797457704"
-    },
-    {
-      "title": "Mitsotakis në Bruksel: marrëveshja BE–Indi hap treg prej 1,3 miliardë njerëzish për produktet greke",
-      "link": "https://24-ore.com/mitsotakis-ne-bruksel-marreveshja-be-indi-hap-treg-prej-13-miliarde-njerezish-per-produktet-greke/",
-      "description": "Kryeministri grek shprehu kënaqësi për marrëveshjen më të madhe të tregtisë së lirë mes BE-së dhe Indisë dhe paralajmëroi se Greqia do të mbrojë me forcë pozicionet e saj për buxhetin evropian.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-16T21:45:11+00:00",
-      "dateStr": "16 Dec, 21:45",
-      "isNew": true,
-      "id": "24 11797457511"
-    },
-    {
-      "title": "Olympiacos fiton 15-14 në Sabadell me gol në sekondën e fundit dhe del i pari në grupin e Champions League në vaterpolo",
-      "link": "https://24-ore.com/olympiacos-fiton-15-14-ne-sabadell-me-gol-ne-sekonden-e-fundit-dhe-del-i-pari-ne-grupin-e-champions-league-ne-vaterpolo/",
-      "description": "Dinos Genidounias shënoi golin e fitores në frymën e fundit, pasi grekët mbrojtën dy herë në avantazh numerik, dhe kuqebardhët kalojnë si të parët në çerekfinale.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-16T21:44:48+00:00",
-      "dateStr": "16 Dec, 21:44",
-      "isNew": true,
-      "id": "24 21797457488"
-    },
-    {
-      "title": "PAOK fiton 88-78 ndaj Lietkabelisit në EuroCup dhe mbulon edhe diferencën e ndeshjes së parë",
-      "link": "https://24-ore.com/paok-fiton-88-78-ndaj-lietkabelisit-ne-eurocup-dhe-mbulon-edhe-diferencen-e-ndeshjes-se-pare/",
-      "description": "Skuadra e Selanikut dominoi në kërcime 46-26 dhe regjistroi fitoren e pestë radhazi evropiane, me Breen Tyree (20 pikë) dhe Marcus Foster (17) si më të mirët.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-16T21:44:31+00:00",
-      "dateStr": "16 Dec, 21:44",
-      "isNew": true,
-      "id": "24 31797457471"
-    },
-    {
-      "title": "Panathinaikos bie në OAKA: Ylli i Kuq e mposht 103-91 dhe ia lë kreun Olympiacosit",
-      "link": "https://24-ore.com/panathinaikos-bie-ne-oaka-ylli-i-kuq-e-mposht-103-91-dhe-ia-le-kreun-olympiacosit/",
-      "description": "Të gjelbrit pësuan humbjen e tretë në shtëpi në këtë sezon të EuroLeague, me 15 gabime dhe mbrojtje të dobët, ndërsa Chris Jones shkëlqeu me 25 pikë për serbët.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-16T21:44:13+00:00",
-      "dateStr": "16 Dec, 21:44",
-      "isNew": true,
-      "id": "24 41797457453"
-    },
-    {
-      "title": "Nikshiq: Mbi 24.000 euro u mblodhën në mbrëmjen donatore për automjetin e Qendrës Ditore",
-      "link": "https://24-ore.com/nikshiq-mbi-24-000-euro-u-mblodhen-ne-mbremjen-donatore-per-automjetin-e-qendres-ditore/",
-      "description": "Kuvendi i Komunës së Nikshiqit dhe Qendra Ditore për fëmijë me vështirësi në zhvillim dhe persona me aftësi të kufizuara organizuan një mbrëmje donatore për blerjen e një furgoni të specializuar për nevojat e qendrës.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-16T21:38:09+00:00",
-      "dateStr": "16 Dec, 21:38",
-      "isNew": true,
-      "id": "24 51797457089"
-    },
-    {
-      "title": "Bar-Ilan: Rritet interesimi i investitorëve izraelitë për Malin e Zi, në plan investim mbi 100 milionë dollarë",
-      "link": "https://24-ore.com/bar-ilan-rritet-interesimi-i-investitoreve-izraelite-per-malin-e-zi-ne-plan-investim-mbi-100-milione-dollare/",
-      "description": "Ambasadorja jorezidente e Izraelit në Mal të Zi, Avivit Bar-Ilan, thotë se një kompani izraelite planifikon zgjerimin e qendrës tregtare Big Fashion në Podgoricë me një investim mbi 100 milionë dollarë, ndërsa një qendër e dytë po ndërtohet në Nikshiq.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-16T21:37:47+00:00",
-      "dateStr": "16 Dec, 21:37",
-      "isNew": true,
-      "id": "24 61797457067"
-    },
-    {
-      "title": "Orteku në Durmitor përfshiu gjashtë alpinistë, të gjithë shpëtuan pa lëndime",
-      "link": "https://24-ore.com/orteku-ne-durmitor-perfshiu-gjashte-alpiniste-te-gjithe-shpetuan-pa-lendime/",
-      "description": "Njëri prej alpinistëve u mbulua nga bora gjatë ngjitjes drejt majës Terzin Bogaz në Parkun Kombëtar të Durmitorit, por grupi doli i padëmtuar falë ndërhyrjes së shpejtë të dy alpinistëve që ndodheshin pas tyre.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-16T21:37:30+00:00",
-      "dateStr": "16 Dec, 21:37",
-      "isNew": true,
-      "id": "24 71797457050"
+      "id": "abc51797457704"
     },
     {
       "title": "“Mbrojtja e të dhënave, sfidë”/ Ekspertiza italiane ndihmon bizneset shqiptare të përafrohen me standardet europiane",
@@ -111,29 +188,7 @@
       "date": "2026-12-16T21:35:36+00:00",
       "dateStr": "16 Dec, 21:35",
       "isNew": true,
-      "id": "abc11797456936"
-    },
-    {
-      "title": "Komisioni Evropian dërgon pesë vende në Gjykatën e BE-së për rregullat e transportit inteligjent",
-      "link": "https://24-ore.com/komisioni-evropian-dergon-pese-vende-ne-gjykaten-e-be-se-per-rregullat-e-transportit-inteligjent/",
-      "description": "Greqia, Kroacia, Qipro, Polonia dhe Sllovenia nuk e kanë transpozuar direktivën për sistemet inteligjente të transportit brenda afatit të 21 dhjetorit 2025, ndaj Komisioni Evropian kërkon ndaj tyre edhe sanksione financiare.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-16T21:33:23+00:00",
-      "dateStr": "16 Dec, 21:33",
-      "isNew": true,
-      "id": "24 81797456803"
-    },
-    {
-      "title": "Pichetto Fratin: portet me kantierë detarë janë vende natyrore për reaktorët e rinj bërthamorë të Italisë",
-      "link": "https://24-ore.com/pichetto-fratin-portet-me-kantiere-detare-jane-vende-natyrore-per-reaktoret-e-rinj-berthamore-te-italise/",
-      "description": "Ministri italian i Energjisë i tha Reuters se portet me kantierë detarë dhe zonat e mëdha industriale mund të jenë ndër vendet ku do të vendosen reaktorët modularë të avancuar, ndërsa Fincantieri po studion anijet me propulsion bërthamor.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-16T21:32:59+00:00",
-      "dateStr": "16 Dec, 21:32",
-      "isNew": true,
-      "id": "24 91797456779"
+      "id": "abc61797456936"
     },
     {
       "title": "Italia, partnere strategjike e Shqipërisë drejt BE-së, mbështetja shtrihet nga institucionet te biznesi",
@@ -144,7 +199,7 @@
       "date": "2026-12-16T21:17:06+00:00",
       "dateStr": "16 Dec, 21:17",
       "isNew": true,
-      "id": "abc21797455826"
+      "id": "abc71797455826"
     },
     {
       "title": "Nafta shtrenjtohet mbi 2% pas rënies së rezervave amerikane dhe sulmeve ndaj cisternave në Lindjen e Mesme",
@@ -155,7 +210,7 @@
       "date": "2026-12-16T20:46:50+00:00",
       "dateStr": "16 Dec, 20:46",
       "isNew": true,
-      "id": "abc31797454010"
+      "id": "abc81797454010"
     },
     {
       "title": "Spanja drejt vitit më të nxehtë në histori, temperaturat thyejnë rekordet 157-vjeçare",
@@ -166,62 +221,7 @@
       "date": "2026-12-16T20:32:15+00:00",
       "dateStr": "16 Dec, 20:32",
       "isNew": true,
-      "id": "abc41797453135"
-    },
-    {
-      "title": "Lufta në Ukrainë dhe Samiti i G20/ Eksperti: Presioni për marrëveshjen e paqes duhet të ushtrohet edhe ndaj Rusisë",
-      "link": "https://abcnews.al/lufta-ne-ukraine-dhe-samiti-i-g20-eksperti-presioni-per-marreveshjen-e-paqes-duhet-te-ushtrohet-edhe-ndaj-rusise/",
-      "description": "Eksperti i sigurisë, Bedri Elezi, në emisionin “War Report” në ABC News, analizoi zhvillimet e fundit të luftës në Ukrainë, si dhe diskutimet në kuadër të Samitit të G20. Elezi u shpreh se pritej që në këtë samit presidenti amerikan Donald Trump të ishte më i drejtpërdrejtë në lidhje me angazhimin e",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-16T20:28:52+00:00",
-      "dateStr": "16 Dec, 20:28",
-      "isNew": true,
-      "id": "abc51797452932"
-    },
-    {
-      "title": "Real Story me Sokol Ballën, (16/12/2026)",
-      "link": "https://abcnews.al/real-story-me-sokol-ballen-16-12-2026/",
-      "description": "[...]Read More...",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-16T20:15:07+00:00",
-      "dateStr": "16 Dec, 20:15",
-      "isNew": true,
-      "id": "abc61797452107"
-    },
-    {
-      "title": "Leka: Berisha, frymëzues i dhunës/ Pedagogia: Destabilizimi i intereson Berishës, por jo ndërkombëtarëve",
-      "link": "https://abcnews.al/leka-berisha-frymezues-i-dhunes-pedagogia-destabilizimi-i-intereson-berishes-por-jo-nderkombetareve/",
-      "description": "Analisti Martin Leka tha në Real Story se Berisha është frymëzues i dhunës. Sipas Lekës, Berisha nuk mund të bëjë politikë pa dhunë dhe vetëm në konfigurimin aktual politik, me njerëzit që ka në PD, mund të mbajë të bashkuar grupin e tij. Ai u shpreh se bëhet fjalë për një grup që përfaqëson më [...",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-16T20:05:52+00:00",
-      "dateStr": "16 Dec, 20:05",
-      "isNew": true,
-      "id": "abc71797451552"
-    },
-    {
-      "title": "“SHBA nuk ka interes për PD”, Çupi: Me paratë e Shqipërisë, Berisha po paguan të korruptuarit në SHBA",
-      "link": "https://abcnews.al/shba-nuk-ka-interes-per-pd-cupi-me-parate-e-shqiperise-berisha-po-paguan-te-korruptuarit-ne-shba/",
-      "description": "Analisti Frrok Çupi, në emisionin “Real Story”, tha se argumenti politik i Berishës ka rënë dhe se e vetmja pasuri që i ka mbetur në dorë është PD dhe paratë. Çupi u shpreh se SHBA nuk ka interes për një PD në Shqipëri, ndërsa theksoi se pa Berishën kjo parti mund të mos ekzistojë më [...]Read More.",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-16T20:00:53+00:00",
-      "dateStr": "16 Dec, 20:00",
-      "isNew": true,
-      "id": "abc81797451253"
-    },
-    {
-      "title": "“Udhëhoqi ‘stuhinë’ mbi qytetin”,  Çupi: Berisha ka hequr dorë nga pushteti, por jo nga rrënimi i vendit",
-      "link": "https://abcnews.al/udhehoqi-stuhine-mbi-qytetin-cupi-berisha-ka-hequr-dore-nga-pushteti-por-jo-nga-rrenimi-i-vendit/",
-      "description": "TIRANË&#8211; Analisti i njohur, Frrok Çupi, ka komentuar protestat e fundit të opozitës në bulevardin e Tiranës, duke bërë një deklaratë të fortë për rolin e Sali Berishës dhe qëllimet e tij politike. I ftuar në emisionin “Real Story”, Çupi u shpreh se, pavarësisht tensioneve, dëmeve në qytet dhe r",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-16T19:44:15+00:00",
-      "dateStr": "16 Dec, 19:44",
-      "isNew": true,
-      "id": "abc91797450255"
+      "id": "abc91797453135"
     },
     {
       "title": "Në Mardin të Turqisë nis edicioni i katërt i Festivalit Ndërkombëtar të Filmit “Mardin Film Festivali Telkari Odulleri”",
