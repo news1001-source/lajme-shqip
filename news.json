@@ -1,117 +1,117 @@
 {
-  "lastUpdated": "2026-12-20T00:23:46.010905+00:00",
-  "totalSources": 2,
-  "totalNews": 20,
+  "lastUpdated": "2026-12-20T05:51:28.572617+00:00",
+  "totalSources": 3,
+  "totalNews": 30,
   "news": [
     {
-      "title": "Sezoni i skive në Kollashin nis më 24 dhjetor, gati 45 kilometra pista dhe ski-pas i përbashkët 40 euro",
-      "link": "https://24-ore.com/sezoni-i-skive-ne-kollashin-nis-me-24-dhjetor-gati-45-kilometra-pista-dhe-ski-pas-i-perbashket-40-euro/",
-      "description": "Sezoni turistik dimëror në Kollashin hapet zyrtarisht më 24 dhjetor me qendrën Kollashin 1450, ndërsa një ditë më vonë hapet edhe Kollashin 1600; skiatorëve u vihen në dispozicion rreth 45 kilometra pista.",
+      "title": "Tragjedi në Ano Poli të Selanikut: e moshuara gjendet e djegur pas zjarrit në apartament",
+      "link": "https://24-ore.com/tragjedi-ne-ano-poli-te-selanikut-e-moshuara-gjendet-e-djegur-pas-zjarrit-ne-apartament/",
+      "description": "Një grua e moshuar u gjet e vdekur brenda një apartamenti përdhes në Ano Poli të Selanikut, pas një zjarri që shpërtheu në rrethana ende të paqarta. Në operacion morën pjesë dhjetë zjarrfikës me pesë automjete, ndërsa një tjetër e moshuar u largua e sigurt nga kati i dytë i ndërtesës.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-19T23:40:22+00:00",
-      "dateStr": "19 Dec, 23:40",
+      "date": "2026-12-20T05:45:29+00:00",
+      "dateStr": "20 Dec, 05:45",
       "isNew": true,
-      "id": "24 01797723622"
+      "id": "24 01797745529"
     },
     {
-      "title": "Podgorica nderon 32 studentët më të mirë, Mujoviq: Sot ju jeni heronjtë që treguan shkëlqim",
-      "link": "https://24-ore.com/podgorica-nderon-32-studentet-me-te-mire-mujoviq-sot-ju-jeni-heronjte-qe-treguan-shkelqim/",
-      "description": "Me rastin e Ditës së Kryeqytetit, 19 dhjetorit, kryetari i Podgoricës Sasha Mujoviq dhe kryetari i Kuvendit të Kryeqytetit Srgjan Periq u ndanë çmimet 32 studentëve më të mirë të kryeqytetit malazez.",
+      "title": "Nvidia u kërkon kompanive cloud të kontrollojnë edhe klientët e klientëve për çipat e inteligjencës artificiale",
+      "link": "https://24-ore.com/nvidia-u-kerkon-kompanive-cloud-te-kontrollojne-edhe-klientet-e-klienteve-per-cipat-e-inteligjences-artificiale/",
+      "description": "Dokumentet e pajtueshmërisë të shqyrtuara nga CNBC u kërkojnë operatorëve që japin me qira fuqinë llogaritëse të çipave Nvidia të verifikojnë edhe kompanitë në fund të zinxhirit dhe të raportojnë çdo shkelje të dyshuar të kontrolleve amerikane të eksportit.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-19T23:39:49+00:00",
-      "dateStr": "19 Dec, 23:39",
+      "date": "2026-12-20T05:29:37+00:00",
+      "dateStr": "20 Dec, 05:29",
       "isNew": true,
-      "id": "24 11797723589"
+      "id": "24 11797744577"
     },
     {
-      "title": "Kësti i kredisë së banesës në Mal të Zi 70 euro më i lartë se në BE, e njëjta banesë kushton rreth 16.500 euro më shumë",
-      "link": "https://24-ore.com/kesti-i-kredise-se-baneses-ne-mal-te-zi-70-euro-me-i-larte-se-ne-be-e-njejta-banese-kushton-rreth-16-500-euro-me-shume/",
-      "description": "Për një kredi banese prej 80 mijë eurosh në 20 vjet, një qytetar në Bashkimin Evropian paguan rreth 470 euro në muaj, ndërsa në Mal të Zi rreth 540 euro — në fund të shlyerjes banesa kushton rreth 16.500 euro më shumë, raporton RTCG.",
+      "title": "Rubio: SHBA-ja nuk është më afër zgjidhjes së luftës me Iranin, por Hormuzi është rikthyer në 80 për qind",
+      "link": "https://24-ore.com/rubio-shba-ja-nuk-eshte-me-afer-zgjidhjes-se-luftes-me-iranin-por-hormuzi-eshte-rikthyer-ne-80-per-qind/",
+      "description": "Sekretari amerikan i Shtetit, Marco Rubio, tha se Uashingtoni nuk është më afër një zgjidhjeje për luftën me Iranin, por se qarkullimi i naftës në Ngushticën e Hormuzit është rikthyer në rreth 80 për qind dhe e vetmja naftë që nuk del nga Lindja e Mesme është ajo iraniane.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-19T23:39:23+00:00",
-      "dateStr": "19 Dec, 23:39",
+      "date": "2026-12-20T05:21:24+00:00",
+      "dateStr": "20 Dec, 05:21",
       "isNew": true,
-      "id": "24 21797723563"
+      "id": "24 21797744084"
     },
     {
-      "title": "Vandalët hedhin bojë mbi muralin «Ylli i Davidit» në Babyn Yar: memoriali premton restaurimin me autorin",
-      "link": "https://24-ore.com/vandalet-hedhin-boje-mbi-muralin-ylli-i-davidit-ne-babyn-yar-memoriali-premton-restaurimin-me-autorin/",
-      "description": "Murali i artistit ukrainas Matviy Vaisberg, që ndërthur Yllin e Davidit me tridentin ukrainas, u spërkat me bojë në kompleksin memorial të Babyn Yar në Kiev; drejtoria njoftoi se vepra do të restaurohet së bashku me autorin.",
+      "title": "Nata e NBA-së: Morant shënon 31 pikë në fitoren pas kohës shtesë të Trail Blazers, Hawks ndalin Magic",
+      "link": "https://24-ore.com/nata-e-nba-se-morant-shenon-31-pike-ne-fitoren-pas-kohes-shtese-te-trail-blazers-hawks-ndalin-magic/",
+      "description": "Portland Trail Blazers mposhtën Charlotte Hornets 119-108 pas kohës shtesë me 31 pikët e Ja Morant, ndërsa Atlanta Hawks fituan 99-91 ndaj Orlando Magic me 24 pikët e Nickeil Alexander-Walker.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-19T23:26:54+00:00",
-      "dateStr": "19 Dec, 23:26",
+      "date": "2026-12-20T05:18:56+00:00",
+      "dateStr": "20 Dec, 05:18",
       "isNew": true,
-      "id": "24 31797722814"
+      "id": "24 31797743936"
     },
     {
-      "title": "Mets punësojnë Adreina Salas në drejtimin e operacioneve të bejsbollit",
-      "link": "https://24-ore.com/mets-punesojne-adreina-salas-ne-drejtimin-e-operacioneve-te-bejsbollit/",
-      "description": "New York Mets sjellin Adreina Salas nga skautimi i Twins si ndihmësdrejtoreshë e operacioneve të bejsbollit, në një përpjekje për të forcuar sistemin e perspektivave të klubit.",
+      "title": "Pa Dončić, Lakers fitojnë në Denver 114-106 me 27 pikët e Reaves",
+      "link": "https://24-ore.com/pa-doncic-lakers-fitojne-ne-denver-114-106-me-27-piket-e-reaves/",
+      "description": "Los Angeles Lakers, pa Luka Dončić të lënë jashtë për kontuzionin në pulpë, mposhtën Denver Nuggets 114-106 në Ball Arena falë 27 pikëve të Austin Reaves dhe 25 të Quentin Grimes.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-19T23:26:53+00:00",
-      "dateStr": "19 Dec, 23:26",
+      "date": "2026-12-20T05:18:21+00:00",
+      "dateStr": "20 Dec, 05:18",
       "isNew": true,
-      "id": "24 41797722813"
+      "id": "24 41797743901"
     },
     {
-      "title": "Rangers firmosin me hedhësin japonez Kazuto Taguchi në kontratë të ligave të vogla",
-      "link": "https://24-ore.com/rangers-firmosin-me-hedhesin-japonez-kazuto-taguchi-ne-kontrate-te-ligave-te-vogla/",
-      "description": "Texas Rangers marrin hedhësin e majtë japonez Kazuto Taguchi, ish-mbyllësin e Yakult Swallows me 12 sezone përvojë në NPB, në një kontratë të ligave të vogla, sipas raporteve nga Japonia.",
+      "title": "Flagg shënon 48 pikë, Mavericks shkatërrojnë Bulls 128-107",
+      "link": "https://24-ore.com/flagg-shenon-48-pike-mavericks-shkaterrojne-bulls-128-107/",
+      "description": "Cooper Flagg realizoi 48 pikë me 18 nga 24 gjuajtje të sakta, plus 7 kërcime e 8 asistime, ndërsa Dallas Mavericks mposhtën Chicago Bulls 128-107 në American Airlines Center.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-19T23:26:10+00:00",
-      "dateStr": "19 Dec, 23:26",
+      "date": "2026-12-20T05:17:11+00:00",
+      "dateStr": "20 Dec, 05:17",
       "isNew": true,
-      "id": "24 51797722770"
+      "id": "24 51797743831"
     },
     {
-      "title": "Portugalia blen për 122.140 euro «Agnus Dei»-n e panjohur të Josefa de Óbidos: piktura e humbur shkon në Coimbra",
-      "link": "https://24-ore.com/portugalia-blen-per-122-140-euro-agnus-dei-n-e-panjohur-te-josefa-de-obidos-piktura-e-humbur-shkon-ne-coimbra/",
-      "description": "Një pikturë e panjohur e mjeshtres baroke Josefa de Óbidos, e dalë në ankand në Lisbonë pas shekujsh harrese, u ble nga shteti portugez me të drejtë parablerjeje dhe do të vendoset në Muzeun Kombëtar Machado de Castro në Coimbra.",
+      "title": "SHBA godet një tjetër anije të dyshuar për drogë në Karaibe, katër të vrarë",
+      "link": "https://24-ore.com/shba-godet-nje-tjeter-anije-te-dyshuar-per-droge-ne-karaibe-kater-te-vrare/",
+      "description": "Komanda Jugore njoftoi se sulmi kinetik ndaj një varke të shpejtë në rrugët e njohura të narko-trafikut vrau katër persona; është sulmi i tretë në tri ditë dhe bilanci i fushatës ka shkuar në të paktën 257 të vrarë.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-19T23:25:57+00:00",
-      "dateStr": "19 Dec, 23:25",
+      "date": "2026-12-20T05:14:15+00:00",
+      "dateStr": "20 Dec, 05:14",
       "isNew": true,
-      "id": "24 61797722757"
+      "id": "24 61797743655"
     },
     {
-      "title": "Ndahet nga jeta Mike Phillips, ish-lojtari i fushës së brendshme me 11 sezone në MLB",
-      "link": "https://24-ore.com/ndahet-nga-jeta-mike-phillips-ish-lojtari-i-fushes-se-brendshme-me-11-sezone-ne-mlb/",
-      "description": "Ish-lojtari i fushës së brendshme Mike Phillips, që luajti 712 ndeshje në 11 sezone me pesë skuadra nga 1973 deri më 1983, u nda nga jeta të premten në moshën 76-vjeçare.",
+      "title": "Nata e NHL-së: Holloway vendos me një devijim të çuditshëm për Blues në Washington, Jets mundin Stars 4-2 me Iafallon protagonist",
+      "link": "https://24-ore.com/nata-e-nhl-se-holloway-vendos-me-nje-devijim-te-cuditshem-per-blues-ne-washington-jets-mundin-stars-4-2-me-iafallon-protagonist/",
+      "description": "Dylan Holloway shënoi golin vendimtar me një devijim të pazakontë në fitoren 5-2 të St. Louis te Capitals, ndërsa Alex Iafallo arriti 100 pikë me Winnipeg në fitoren 4-2 ndaj Dallas, ku Wyatt Johnston shënoi dy herë.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-19T23:25:11+00:00",
-      "dateStr": "19 Dec, 23:25",
+      "date": "2026-12-20T04:47:02+00:00",
+      "dateStr": "20 Dec, 04:47",
       "isNew": true,
-      "id": "24 71797722711"
+      "id": "24 71797742022"
     },
     {
-      "title": "Marlins firmosin me Tucker Davidson dhe Logan Driscoll në kontrata të ligave të vogla",
-      "link": "https://24-ore.com/marlins-firmosin-me-tucker-davidson-dhe-logan-driscoll-ne-kontrata-te-ligave-te-vogla/",
-      "description": "Miami shton thellësi në hedhjen e majtë dhe pas pllakës: hedhësi Tucker Davidson dhe kapësi Logan Driscoll firmosin në kontrata të ligave të vogla, sipas faqes zyrtare të transaksioneve të klubit.",
+      "title": "Kucherov shënon dy herë dhe jep një asistim, Lightning mundin Maple Leafs 5-1 në Toronto",
+      "link": "https://24-ore.com/kucherov-shenon-dy-here-dhe-jep-nje-asistim-lightning-mundin-maple-leafs-5-1-ne-toronto/",
+      "description": "Nikita Kucherov dhe Victor Hedman shënuan nga dy gola, Dennis Hildeby bëri 33 pritje dhe Tampa Bay i shkaktoi Torontos humbjen e katërt radhazi; të dielën Lightning luajnë në Detroit kundër Red Wings.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-19T23:24:23+00:00",
-      "dateStr": "19 Dec, 23:24",
+      "date": "2026-12-20T04:46:02+00:00",
+      "dateStr": "20 Dec, 04:46",
       "isNew": true,
-      "id": "24 81797722663"
+      "id": "24 81797741962"
     },
     {
-      "title": "«Avengers: Doomsday» kalon 2 milionë spektatorë në Korenë e Jugut në vetëm katër ditë",
-      "link": "https://24-ore.com/avengers-doomsday-kalon-2-milione-spektatore-ne-korene-e-jugut-ne-vetem-kater-dite/",
-      "description": "Filmi i Marvel-it barazon ritmin më të shpejtë të vitit në tregun korean, atë të «Spider-Man: Brand New Day», pasi kishte kaluar 1 milionë spektatorë që në ditën e dytë.",
+      "title": "Larkin vendos pas 36 sekondash në kohën shtesë, Canadiens fitojnë 4-3 te Wild për herë të parë pas 15 vjetësh",
+      "link": "https://24-ore.com/larkin-vendos-pas-36-sekondash-ne-kohen-shtese-canadiens-fitojne-4-3-te-wild-per-here-te-pare-pas-15-vjetesh/",
+      "description": "Dylan Larkin shënoi golin e fitores në kohën shtesë, Jacob Fowler bëri 42 pritje dhe Montreal fitoi në Minnesota për herë të parë që nga marsi 2011, ndërsa Kirill Kaprizov shënoi dy herë në rikthimin e tij për Wild.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-19T23:18:34+00:00",
-      "dateStr": "19 Dec, 23:18",
+      "date": "2026-12-20T04:40:36+00:00",
+      "dateStr": "20 Dec, 04:40",
       "isNew": true,
-      "id": "24 91797722314"
+      "id": "24 91797741636"
     },
     {
       "title": "Partizani mes Europës e “greminës’/ Të kuqtë marrin barazim të çmuar në Korçë, ende në rrezik",
@@ -222,6 +222,116 @@
       "dateStr": "19 Dec, 20:28",
       "isNew": true,
       "id": "abc91797712107"
+    },
+    {
+      "title": "Në Mardin të Turqisë nis edicioni i katërt i Festivalit Ndërkombëtar të Filmit “Mardin Film Festivali Telkari Odulleri”",
+      "link": "https://www.lajme.al/ne-mardin-te-turqise-nis-edicioni-i-katert-i-festivalit-nderkombetar-te-filmit-mardin-film-festivali-telkari-odulleri/",
+      "description": "Në qytetin e Mardinit ka nisur edicioni i katërt i Festivalit Ndërkombëtar të Filmit “Telkari Odulleri”, i organizuar në kuadër të Festivalit Kulturor “Mardin Kültür Yolu”, me mbështetjen e Ministrisë së Kulturës dhe Turizmit të Turqisë. Ceremonia e hapjes u mbajt në sallën e konferencave të Univers",
+      "source": "Lajme.al",
+      "category": "politike",
+      "date": "2026-10-20T19:20:16+00:00",
+      "dateStr": "20 Oct, 19:20",
+      "isNew": false,
+      "id": "laj01792524016"
+    },
+    {
+      "title": "Përfshirja në rritje e Izraelit në Ballkan: asimetria e re e sigurisë dhe roli balancues i Turqisë",
+      "link": "https://www.lajme.al/perfshirja-ne-rritje-e-izraelit-ne-ballkan-asimetria-e-re-e-sigurise-dhe-roli-balancues-i-turqise/",
+      "description": "Nga: Mevludin Ibish Konkurrenca gjeopolitike ndërmjet Turqisë dhe Izraelit po shtrihet përtej Lindjes së Mesme dhe Mesdheut Lindor, duke përfshirë gjithnjë e më shumë edhe Ballkanin. Zhvillimet në Gaza, si dhe ndryshimet në Siri dhe Liban, kanë ndikuar në mënyrë të ndjeshme në konfigurimet rajonale ",
+      "source": "Lajme.al",
+      "category": "politike",
+      "date": "2026-10-03T13:54:47+00:00",
+      "dateStr": "03 Oct, 13:54",
+      "isNew": false,
+      "id": "laj11791035687"
+    },
+    {
+      "title": "Austria–Kosova LIVE: Ndiqeni këtu ndeshjen e Dardanëve",
+      "link": "https://www.lajme.al/372707-2/",
+      "description": "🇦🇹⚽🇽🇰 AUSTRI – KOSOVË Një përballje interesante po afron! Austria dhe Kosova do të matin forcat në një ndeshje ku pritet rivalitet, intensitet dhe shumë emocione në fushë. 🔥 Dardanët do të kërkojnë të tregojnë karakter dhe të luftojnë për çdo top, ndërsa Austria do të synojë të shfrytëzojë avantazhi",
+      "source": "Lajme.al",
+      "category": "politike",
+      "date": "2026-09-27T15:42:36+00:00",
+      "dateStr": "27 Sep, 15:42",
+      "isNew": false,
+      "id": "laj21790523756"
+    },
+    {
+      "title": "Dua Lipa “shkrin” dasmën në Pejë! Ja si vallëzon me muzikë shqiptare",
+      "link": "https://www.lajme.al/dua-lipa-shkrin-dasmen-ne-peje-ja-si-vallezon-me-muzike-shqiptare/",
+      "description": "**Këngëtarja me famë ndërkombëtare, Dua Lipa, po qëndron prej disa ditësh në Pejë, ku po kalon kohë pranë familjarëve të saj.** Pas pjesëmarrjes në një festë familjare gjatë ditës së djeshme, artistja ka vijuar mbrëmjen në një atmosferë festive. Në disa pamje të publikuara në rrjetet sociale, Dua Li",
+      "source": "Lajme.al",
+      "category": "politike",
+      "date": "2026-09-27T15:34:28+00:00",
+      "dateStr": "27 Sep, 15:34",
+      "isNew": false,
+      "id": "laj31790523268"
+    },
+    {
+      "title": "Publikohen formacionet: Ja si rreshtohet Kosova përballë Austrisë",
+      "link": "https://www.lajme.al/publikohen-formacionet-ja-si-rreshtohet-kosova-perballe-austrise/",
+      "description": "**Janë publikuar formacionet zyrtare për ndeshjen ndërmjet Austrisë dhe Kosovës, e vlefshme për Ligën e Kombeve.** Përfaqësuesja e Kosovës, e udhëhequr nga trajneri Franco Foda, do ta nisë takimin me këtë 11-she: **Arijanet Muriç – Ron Raçi, Ilir Krasniqi, Lumbardh Dellova – Dion Gallapeni, Leon Avd",
+      "source": "Lajme.al",
+      "category": "politike",
+      "date": "2026-09-27T15:27:19+00:00",
+      "dateStr": "27 Sep, 15:27",
+      "isNew": false,
+      "id": "laj41790522839"
+    },
+    {
+      "title": "Xhuli publikon video nga spitali në Zvicër, teksa pret lindjen e binjakëve",
+      "link": "https://www.lajme.al/xhuli-publikon-video-nga-spitali-ne-zvicer-teksa-pret-lindjen-e-binjakeve/",
+      "description": "**Xhuli Nura vazhdon të qëndrojë në një spital në Zvicër, ndërsa pret lindjen e binjakëve të saj.** Ish-banorja e **Big Brother VIP Kosova** ka bërë të ditur përmes një postimi në InstaStory se lindja ende nuk ka ndodhur dhe se ajo, së bashku me ekipin mjekësor, po përpiqen që procesi të zhvillohet ",
+      "source": "Lajme.al",
+      "category": "politike",
+      "date": "2026-09-27T15:20:42+00:00",
+      "dateStr": "27 Sep, 15:20",
+      "isNew": false,
+      "id": "laj51790522442"
+    },
+    {
+      "title": "LAJMI I FUNDIT: Një tërmet i fuqishem tronditi vendin",
+      "link": "https://www.lajme.al/lajmi-i-fundit-nje-termet-i-fuqishem-tronditi-vendin/",
+      "description": "Sipas të dhënave të disponueshme nga Observatori Sizmologjik pranë Fakultetit të Shkencave Matematiko-Natyrore në Shkup, sot, në orën 14:04, është regjistruar një tërmet me epiqendër në zonën epiqendrore të Prespës, rreth 127 km në jugperëndim të Shkupit. Tërmeti ka pasur magnitudë lokale ML 3.3 sip",
+      "source": "Lajme.al",
+      "category": "politike",
+      "date": "2026-09-27T13:22:27+00:00",
+      "dateStr": "27 Sep, 13:22",
+      "isNew": false,
+      "id": "laj61790515347"
+    },
+    {
+      "title": "Aksion i madh në veri të Kosovës, nëntë të arrestuar",
+      "link": "https://www.lajme.al/aksion-i-madh-ne-veri-te-kosoves-nente-te-arrestuar/",
+      "description": "Nëntë persona arrestohen në Zubin Potok nën dyshimin për krime lufte Nëntë persona janë arrestuar në Zubin Potok nën dyshimin për kryerjen e veprës penale “Krime lufte kundër popullsisë civile”, ka njoftuar Prokuroria Speciale e Republikës së Kosovës. Sipas njoftimit zyrtar, Policia e Kosovës, përka",
+      "source": "Lajme.al",
+      "category": "politike",
+      "date": "2026-09-27T11:02:27+00:00",
+      "dateStr": "27 Sep, 11:02",
+      "isNew": false,
+      "id": "laj71790506947"
+    },
+    {
+      "title": "Diell apo shi? Ja çfarë pritet sot në rajon",
+      "link": "https://www.lajme.al/diell-apo-shi-ja-cfare-pritet-sot-ne-rajon/",
+      "description": "E diela, 27 shtator, sjell mot kryesisht të qëndrueshëm në pjesën më të madhe të rajonit. 🌤️ 🇦🇱 SHQIPËRI Kryesisht me diell dhe vranësira të herëpashershme. Në verilindje, temperaturat mund të arrijnë rreth 21°C. 🇽🇰 KOSOVË Mot kryesisht me diell dhe vranësira të pakta deri mesatare. Pa reshje, me te",
+      "source": "Lajme.al",
+      "category": "politike",
+      "date": "2026-09-26T23:45:48+00:00",
+      "dateStr": "26 Sep, 23:45",
+      "isNew": false,
+      "id": "laj81790466348"
+    },
+    {
+      "title": "Ja cila është Pozita më e mirë për të mbetur shtatzënë",
+      "link": "https://www.lajme.al/ja-cila-eshte-pozita-me-e-mire-per-te-mbetur-shtatzene/",
+      "description": "Nga pikëpamja mjekësore, shtatzënia mund të ndodhë pas marrëdhënieve seksuale në pozicione të ndryshme, për sa kohë që sperma hyn në vaginë. Për këtë arsye, **asnjë pozicion seksual nuk mund të konsiderohet metodë kontraceptive** dhe pozita nuk ofron mbrojtje nga një shtatzëni e padëshiruar. Për par",
+      "source": "Lajme.al",
+      "category": "politike",
+      "date": "2026-09-26T19:43:23+00:00",
+      "dateStr": "26 Sep, 19:43",
+      "isNew": false,
+      "id": "laj91790451803"
     }
   ]
 }
