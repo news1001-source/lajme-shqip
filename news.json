@@ -1,117 +1,194 @@
 {
-  "lastUpdated": "2026-12-24T01:06:15.628819+00:00",
+  "lastUpdated": "2026-12-24T08:12:33.262153+00:00",
   "totalSources": 3,
   "totalNews": 30,
   "news": [
     {
-      "title": "Paketa farmaceutike e BE-së hyn në fuqi, dispozitat për sigurinë e furnizimit zbatohen menjëherë",
-      "link": "https://24-ore.com/paketa-farmaceutike-e-be-se-hyn-ne-fuqi-dispozitat-per-sigurine-e-furnizimit-zbatohen-menjehere/",
-      "description": "Kuadri i ri farmaceutik i Bashkimit Evropian hyri në fuqi më 23 dhjetor: dispozitat për sigurinë e furnizimit zbatohen menjëherë, ndërsa shumica e reformës do të zbatohet nga dhjetori 2028.",
+      "title": "Katër të pandehurve në Prizren u caktohet arresti shtëpiak për keqpërdorim të pozitës zyrtare",
+      "link": "https://24-ore.com/kater-te-pandehurve-ne-prizren-u-caktohet-arresti-shtepiak-per-keqperdorim-te-pozites-zyrtare/",
+      "description": "Gjykata Themelore në Prizren u ka caktuar masën e arrestit shtëpiak prej një muaji katër të pandehurve të dyshuar për keqpërdorim të pozitës zyrtare, në dy raste të ndara.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T00:30:09+00:00",
-      "dateStr": "24 Dec, 00:30",
+      "date": "2026-12-24T08:12:07+00:00",
+      "dateStr": "24 Dec, 08:12",
       "isNew": true,
-      "id": "24 01798072209"
+      "id": "24 01798099927"
     },
     {
-      "title": "Mangoja e prerë paraprakisht, burimi më i mundshëm i shpërthimit të salmonelës në Britani me 43 raste dhe një vdekje",
-      "link": "https://24-ore.com/mangoja-e-prere-paraprakisht-burimi-me-i-mundshem-i-shperthimit-te-salmoneles-ne-britani/",
-      "description": "Agjencia britanike e sigurisë shëndetësore UKHSA identifikoi mangon e freskët të prerë paraprakisht si burimin më të mundshëm të shpërthimit të verës, me 43 raste të konfirmuara në Britani dhe Jersey.",
+      "title": "Përleshja me thika në Prishtinë: katër të dyshuar arrestohen, gjashtë të miturit e lënduar në gjendje stabile",
+      "link": "https://24-ore.com/perleshja-me-thika-ne-prishtine-kater-te-dyshuar-arrestohen-gjashte-te-miturit-e-lenduar-ne-gjendje-stabile/",
+      "description": "Raporti 24-orësh i Policisë së Kosovës zbardh përleshjen e mbrëmshme në Prishtinë: gjashtë të mitur morën trajtim në QKUK, një thikë u konfiskua dhe katër të dyshuar u dërguan në mbajtje për 24 orë.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T00:29:29+00:00",
-      "dateStr": "24 Dec, 00:29",
+      "date": "2026-12-24T08:11:38+00:00",
+      "dateStr": "24 Dec, 08:11",
       "isNew": true,
-      "id": "24 11798072169"
+      "id": "24 11798099898"
     },
     {
-      "title": "FDA i jep shqyrtim prioritar ilaçit psikedelik të Compass për depresionin rezistent ndaj trajtimeve",
-      "link": "https://24-ore.com/fda-i-jep-shqyrtim-prioritar-ilacit-psikedelik-te-compass-per-depresionin-rezistent-ndaj-trajtimeve/",
-      "description": "Administrata Amerikane e Ushqimit dhe Barnave (FDA) i dha shqyrtim prioritar ilaçit eksperimental psikedelik COMP360 të Compass Pathways për pacientët, depresioni i të cilëve nuk u përgjigjet antidepresantëve standardë, njoftoi kompania të mërkurën; vendimi pritet deri më 4 korrik.",
+      "title": "Moti në Greqi: Krishtlindje me dy fytyra, përmirësim të premten dhe valë e re e keqe në fundjavë",
+      "link": "https://24-ore.com/moti-ne-greqi-krishtlindje-me-dy-fytyra-permiresim-te-premten-dhe-vale-e-re-e-keqe-ne-fundjave/",
+      "description": "Pragu i Krishtlindjeve kalon me shira dhe stuhi në pjesën më të madhe të vendit, të premten pritet përmirësim kalimtar, ndërsa fundjava sjell një valë të re moti të keq.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T00:19:42+00:00",
-      "dateStr": "24 Dec, 00:19",
+      "date": "2026-12-24T08:03:38+00:00",
+      "dateStr": "24 Dec, 08:03",
       "isNew": true,
-      "id": "24 21798071582"
+      "id": "24 21798099418"
     },
     {
-      "title": "Grossi: IAEA e kënaqur me furnizimet me dizel në centralin e Zaporizhzhias, por rezervat mbeten nën presion",
-      "link": "https://24-ore.com/grossi-iaea-e-kenaqur-me-furnizimet-me-dizel-ne-centralin-e-zaporizhzhias-por-rezervat-mbeten-nen-presion/",
-      "description": "Drejtori i Agjencisë Ndërkombëtare të Energjisë Atomike, Rafael Grossi, tha se centrali bërthamor i Zaporizhzhias, nën kontrollin rus, ka rezerva dizeli për 20 ditë për gjeneratorët e emergjencës, por paralajmëroi se nevojat e dimrit do t'i vënë ato nën presion shtesë.",
+      "title": "Athinë: ndërpritet qarkullimi në Linjën 1 të metrosë për defekt teknik, trenat vetëm në dy segmente",
+      "link": "https://24-ore.com/athine-nderpritet-qarkullimi-ne-linjen-1-te-metrose-per-defekt-teknik-trenat-vetem-ne-dy-segmente/",
+      "description": "Qarkullimi në Linjën 1 bëhet vetëm në segmentet Pire–Omonia dhe Ano Patisia–Kifisia; ende nuk dihet kur do të rikthehen itineraret në gjithë linjën.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T00:19:27+00:00",
-      "dateStr": "24 Dec, 00:19",
+      "date": "2026-12-24T08:03:27+00:00",
+      "dateStr": "24 Dec, 08:03",
       "isNew": true,
-      "id": "24 31798071567"
+      "id": "24 31798099407"
     },
     {
-      "title": "Tesla i dorëzon Cybercab-in e parë një klienti privat, ndërsa hetimi federal për sigurinë mbetet i hapur",
-      "link": "https://24-ore.com/tesla-i-dorezon-cybercab-in-e-pare-nje-klienti-privat-ndersa-hetimi-federal-per-sigurine-mbetet-i-hapur/",
-      "description": "Tesla i dorëzoi të mërkurën Cybercab-in e parë një klienti të jashtëm, njoftoi drejtori ekzekutiv Elon Musk — shitja e parë e robotaksisë pa timon dhe pa pedale për një blerës privat, ndërkohë që rregullatorët federalë po hetojnë përputhjen e mjetit me standardet e sigurisë.",
+      "title": "Volos: foshnja 16-muajshe në spital me urdhër prokurorie, nëna u gjet në gjendje kome nga alkooli",
+      "link": "https://24-ore.com/volos-foshnja-16-muajshe-ne-spital-me-urdher-prokurorie-nena-u-gjet-ne-gjendje-kome-nga-alkooli/",
+      "description": "Djali i vogël do t'i kalojë Krishtlindjet në Klinikën Pediatrike të Spitalit të Volosit, ndërsa prokuroria do të vendosë nëse do të kthehet në familje apo do të kalojë në një strukturë mbrojtjeje për fëmijë.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T00:19:12+00:00",
-      "dateStr": "24 Dec, 00:19",
+      "date": "2026-12-24T08:03:04+00:00",
+      "dateStr": "24 Dec, 08:03",
       "isNew": true,
-      "id": "24 41798071552"
+      "id": "24 41798099384"
     },
     {
-      "title": "Sulmi ukrainas para armëpushimit: pikë karburanti në flakë në Rostov mbi Don, raketë e rrëzuar për herë të parë mbi rajonin e Leningradit",
-      "link": "https://24-ore.com/sulmi-ukrainas-para-armepushimit-pike-karburanti-ne-flake-ne-rostov-mbi-don-rakete-e-rrezuar-per-here-te-pare-mbi-rajonin-e-leningradit/",
-      "description": "Pak para nisjes së armëpushimit të Krishtlindjes, një pikë karburanti mori flakë në Rostov mbi Don pas një sulmi të raportuar ukrainas, ndërsa autoritetet ruse thanë se një raketë ukrainase u rrëzua për herë të parë mbi rajonin e Leningradit, pranë Liqenit Ladoga.",
+      "title": "Krishtlindje me melomakarona aromatike: pastiçeria historike në Pangrati mban gjallë traditën e Stambollit",
+      "link": "https://24-ore.com/krishtlindje-me-melomakarona-aromatike-pasticeria-historike-ne-pangrati-mban-gjalle-traditen-e-stambollit/",
+      "description": "«Eklekti» në sheshin Mesologjiu, me rrënjë nga Stambolli i viteve 1920, përgatit çdo ditë melomakarona të freskëta, ndërsa njëri nga pronarët, Dionisi, tregon se sekreti janë lëndët e para të mira.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T00:18:55+00:00",
-      "dateStr": "24 Dec, 00:18",
+      "date": "2026-12-24T08:02:44+00:00",
+      "dateStr": "24 Dec, 08:02",
       "isNew": true,
-      "id": "24 51798071535"
+      "id": "24 51798099364"
     },
     {
-      "title": "Shaheen dhe Wilson i kërkojnë administratës Trump të hapë rrugën për investimet amerikane në Siri",
-      "link": "https://24-ore.com/shaheen-dhe-wilson-i-kerkojne-administrates-trump-te-hape-rrugen-per-investimet-amerikane-ne-siri/",
-      "description": "Senatorja demokrate Jeanne Shaheen dhe deputeti republikan Joe Wilson i dërguan të mërkurën një letër zyrtarëve të lartë të administratës Trump, duke kërkuar hapat që i lejojnë Korporatës Financiare për Zhvillim Ndërkombëtar (DFC) të mbështesë investimet në Siri.",
+      "title": "Kryeministri Rama sot në Vlorë, në fokus zgjedhjet vendore të 2027-ës",
+      "link": "https://24-ore.com/kryeministri-rama-sot-ne-vlore-ne-fokus-zgjedhjet-vendore-te-2027-es/",
+      "description": "Kryeministri Edi Rama zhvillon sot në Vlorë një takim me strukturat vendore të Partisë Socialiste, me në fokus përgatitjet për zgjedhjet vendore të vitit 2027.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T00:18:37+00:00",
-      "dateStr": "24 Dec, 00:18",
+      "date": "2026-12-24T08:02:22+00:00",
+      "dateStr": "24 Dec, 08:02",
       "isNew": true,
-      "id": "24 61798071517"
+      "id": "24 61798099342"
     },
     {
-      "title": "Euroliga: Panathinaikos-i bie 73-70 në Dubai, Olympiacos-i i vetëm në krye me dy fitore më shumë",
-      "link": "https://24-ore.com/euroliga-panathinaikos-i-bie-73-70-ne-dubai-olympiacos-i-i-vetem-ne-krye-me-dy-fitore-me-shume/",
-      "description": "Humbja e Panathinaikos-it në Dubai dhe fitorja e Olympiacos-it në Mynih e zgjeruan në dy fitore diferencën mes dy rivalëve grekë pas xhiros së 19-të të Euroligës: Olympiacos-i kryeson me bilanc 15-4, ndërsa Panathinaikos-i është i treti me 13-6.",
+      "title": "“Çmendet” ministri i Mbrojtjes",
+      "link": "https://24-ore.com/cmendet-ministri-i-mbrojtjes/",
+      "description": "Baza detare e NATO-s do të ndërtohet në Porto Romano, sepse aty do kryeministri Edi Rama. Në intervistën në Euronews Albania, ministri Ermal Nufi pranoi se oferta e vitit 2019 për Pashalimanin paska qenë “dëshirë personale” e Xhaçkës",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-23T23:45:15+00:00",
-      "dateStr": "23 Dec, 23:45",
+      "date": "2026-12-24T07:58:15+00:00",
+      "dateStr": "24 Dec, 07:58",
       "isNew": true,
-      "id": "24 71798069515"
+      "id": "24 71798099095"
     },
     {
-      "title": "Rota shpëton AEK-në në minutën e 98-të, derbi Olympiacos–AEK mbyllet 1-1",
-      "link": "https://24-ore.com/rota-shpeton-aek-ne-ne-minuten-e-98-te-derbi-olympiacos-aek-mbyllet-1-1/",
-      "description": "Goli i Lazaros Rotës thellë në kohën shtesë, i konfirmuar nga VAR-i, i dha AEK-ut një pikë në derbin e shtyrë të Superligës greke në Karaiskakis. Panathinaikos-i e pret Krishtlindjen në krye me 42 pikë, gjashtë mbi Olympiacos-in.",
-      "source": "24 ORE",
+      "title": "Nis armëpushimi dyditor mes Rusisë dhe Ukrainës",
+      "link": "https://abcnews.al/nis-armepushimi-dyditor-mes-rusise-dhe-ukraines/",
+      "description": "Një armëpushim dyditor mes Rusisë dhe Ukrainës ka hyrë në fuqi, në kuadër të festave të Krishtlindjeve, ndërsa të dyja palët kanë paralajmëruar se do të reagojnë në rast të shkeljes së marrëveshjes. Armëpushimi vjen pas një vale sulmesh ruse me raketa dhe dronë ndaj kryeqytetit ukrainas, Kievit, dhe",
+      "source": "ABC News",
       "category": "politike",
-      "date": "2026-12-23T23:44:50+00:00",
-      "dateStr": "23 Dec, 23:44",
+      "date": "2026-12-24T07:40:32+00:00",
+      "dateStr": "24 Dec, 07:40",
       "isNew": true,
-      "id": "24 81798069490"
+      "id": "abc01798098032"
     },
     {
-      "title": "Kërkohet rishqyrtimi i kushteve për ndërtimin e rrugëve nëpër parkun e “Slovenska plaža” në Budva",
-      "link": "https://24-ore.com/kerkohet-rishqyrtimi-i-kushteve-per-ndertimin-e-rrugeve-neper-parkun-e-slovenska-plaza-ne-budva/",
-      "description": "Drejtoria për Mbrojtjen e Pasurive Kulturore i kërkoi Komunës së Budvës të rishqyrtojë kushtet urbanistiko-teknike për ndërtimin e rrugëve automobilistike në zemër të oazës së gjelbër të kompleksit turistik \"Slovenska plaža\".",
+      "title": "Shqipëria, e dyta në Europë për rritjen e barrës së sëmundjeve që lidhen me plakjen",
+      "link": "https://24-ore.com/shqiperia-e-dyta-ne-europe-per-rritjen-e-barres-se-semundjeve-qe-lidhen-me-plakjen/",
+      "description": "Sipas një studimi të publikuar në revistën shkencore The Lancet Public Health, barra e sëmundjeve të lidhura me plakjen në Shqipëri u rrit me 28% gjatë viteve 1990–2023, rritja e dytë më e madhe mes 48 vendeve të Europës dhe Euroazisë.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-23T23:40:10+00:00",
-      "dateStr": "23 Dec, 23:40",
+      "date": "2026-12-24T07:39:56+00:00",
+      "dateStr": "24 Dec, 07:39",
       "isNew": true,
-      "id": "24 91798069210"
+      "id": "24 81798097996"
+    },
+    {
+      "title": "Hetimi ndaj Zeçeviqit dhe Vraneshit: në fokus kontratat e dyshimta të asfaltimit në Plevla dhe linjat e autobusëve Podgoricë–Zetë",
+      "link": "https://24-ore.com/hetimi-ndaj-zeceviqit-dhe-vraneshit-ne-fokus-kontratat-e-dyshimta-te-asfaltimit-ne-plevla-dhe-linjat-e-autobuseve-podgorice-zete/",
+      "description": "Prokuroria Speciale e Malit të Zi dyshon se ministri i Transportit Radosh Zeçeviq, sa drejtonte ndërmarrjen podgoricase Putevi, lidhi kontrata të dyshimta me firmën transportuese BTC Zeta, ndërsa në Plevla hetohen projektet e asfaltimit të rrugëve rurale me vlerë 4,5 milionë euro.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-24T07:37:31+00:00",
+      "dateStr": "24 Dec, 07:37",
+      "isNew": true,
+      "id": "24 91798097851"
+    },
+    {
+      "title": "Magjia e Krishtlindjeve ka nisur! Slita e Babagjyshit nis udhëtimin",
+      "link": "https://abcnews.al/magjia-e-krishtlindjeve-ka-nisur-slita-e-babagjyshit-nis-udhetimin/",
+      "description": "Magjia e Krishtlindjeve ka nisur! Babagjyshi ka filluar udhëtimin e tij tradicional nëpër botë me slitën e famshme, e cila këtë vit shfaqet edhe në hartën interaktive të Flightradar24, platformës së njohur për gjurmimin e fluturimeve në kohë reale. Si çdo vit, Flightradar24 u ofron përdoruesve mundë",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-24T07:18:44+00:00",
+      "dateStr": "24 Dec, 07:18",
+      "isNew": true,
+      "id": "abc11798096724"
+    },
+    {
+      "title": "Britania dhe Izraeli synojnë një kapitull të ri në marrëdhëniet mes dy vendeve",
+      "link": "https://abcnews.al/britania-dhe-izraeli-synojne-nje-kapitull-te-ri-ne-marredheniet-mes-dy-vendeve/",
+      "description": "Kryeministri britanik Andy Burnham dhe homologu i tij izraelit Gandhi Eisenkot janë zotuar të punojnë për forcimin e marrëdhënieve mes dy vendeve, duke promovuar një partneritet më konstruktiv. Angazhimi u bë gjatë bisedës së tyre të parë telefonike që prej marrjes së detyrës nga kryeministri izrael",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-24T06:42:20+00:00",
+      "dateStr": "24 Dec, 06:42",
+      "isNew": true,
+      "id": "abc21798094540"
+    },
+    {
+      "title": "SHBA dhe Kina zgjasin me gjashtë muaj armëpushimin tregtar mes dy vendeve",
+      "link": "https://abcnews.al/shba-dhe-kina-zgjasin-me-gjashte-muaj-armepushimin-tregtar-mes-dy-vendeve/",
+      "description": "Shtetet e Bashkuara dhe Kina kanë rënë dakord të zgjasin me gjashtë muaj të tjerë armëpushimin tregtar mes dy vendeve. Lajmi u bë i ditur të mërkurën nga Sekretari amerikan i Thesarit, Scott Bessent, dhe Përfaqësuesi i Tregtisë së SHBA-së, Jamieson Greer. Në një deklaratë të përbashkët, zyrtarët ame",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-24T06:31:32+00:00",
+      "dateStr": "24 Dec, 06:31",
+      "isNew": true,
+      "id": "abc31798093892"
+    },
+    {
+      "title": "Parashikimi i motit, 24 dhjetor 2026",
+      "link": "https://abcnews.al/parashikimi-i-motit-24-dhjetor-2026/",
+      "description": "Ditën e enjte vendi ynë pritet të ndikohet nga të njëjtat kushte sinoptike. Moti parashikohet me kthjellime ndërsa vranësira në lindje, nga ku edhe do të pasohen me reshje afatshkurtra shiu me intensitet të ulët. Era do të fryjë me drejtim kryesor veri-verilindje 7m/s, ndërsa përgjatë bregdetit deri",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-24T06:18:23+00:00",
+      "dateStr": "24 Dec, 06:18",
+      "isNew": true,
+      "id": "abc41798093103"
+    },
+    {
+      "title": "Horoskopi, zbuloni parashikimin e yjeve për shenjën tuaj",
+      "link": "https://abcnews.al/horoskopi-zbuloni-parashikimin-e-yjeve-per-shenjen-tuaj-223/",
+      "description": "Dashi Do të jeni të zënë me punë dhe projekte të reja gjatë kësaj dite dhe ka shumë mundësi ta lini pas dore personin që keni në krah. Mirë do të jetë të flisni me të dhe t&#8217;ia shpjegoni situatën. Beqarët, në momentin që më pak e presin, do të përjetojnë dashuri me shikim të [...]Read More...",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-24T06:06:48+00:00",
+      "dateStr": "24 Dec, 06:06",
+      "isNew": true,
+      "id": "abc51798092408"
+    },
+    {
+      "title": "“Ora e Njëmbëdhjetë” me Erisa Koxhaj, (23/12/2026)",
+      "link": "https://abcnews.al/ora-e-njembedhjete-me-erisa-koxhaj-23-12-2026/",
+      "description": "[...]Read More...",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-23T22:59:43+00:00",
+      "dateStr": "23 Dec, 22:59",
+      "isNew": true,
+      "id": "abc61798066783"
     },
     {
       "title": "“Zgjerimi i BE, rrezik nga forcat ekstremiste”/ Rexhaj: Shumica në disa vende evropiane janë kundër zgjerimit",
@@ -122,7 +199,7 @@
       "date": "2026-12-23T22:38:13+00:00",
       "dateStr": "23 Dec, 22:38",
       "isNew": true,
-      "id": "abc01798065493"
+      "id": "abc71798065493"
     },
     {
       "title": "Vllaznia i jep fund “mallkimit”/ Superliga, shkodranët rikthehen tek fitorja, mundin 2-0 Vorën",
@@ -133,7 +210,7 @@
       "date": "2026-12-23T22:03:35+00:00",
       "dateStr": "23 Dec, 22:03",
       "isNew": true,
-      "id": "abc11798063415"
+      "id": "abc81798063415"
     },
     {
       "title": "Shqipëria drejt Evropës: Italia, malet dhe standardet evropiane të kujdesit shëndetësor",
@@ -144,84 +221,7 @@
       "date": "2026-12-23T21:57:11+00:00",
       "dateStr": "23 Dec, 21:57",
       "isNew": true,
-      "id": "abc21798063031"
-    },
-    {
-      "title": "Kanada thërret ambasadorin rus pas sulmit me dron në Kiev: U dëmtua një ndërtesë ku qëndronin diplomatët kanadezë",
-      "link": "https://abcnews.al/kanada-therret-ambasadorin-rus-pas-sulmit-me-dron-ne-kiev-u-demtua-nje-ndertese-ku-qendronin-diplomatet-kanadeze/",
-      "description": "Qeveria kanadeze ka thirrur ambasadorin rus në Otavë, pas një sulmi me dron në kryeqytetin ukrainas, Kiev, që dëmtoi një ndërtesë ku strehoheshin pjesëtarë të personelit diplomatik kanadez. Ministrja e Jashtme, Anita Anand, konfirmoi se të gjithë punonjësit janë të sigurt. Kanadaja ka ndërmarrë një ",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-23T21:32:09+00:00",
-      "dateStr": "23 Dec, 21:32",
-      "isNew": true,
-      "id": "abc31798061529"
-    },
-    {
-      "title": "Ukraina plagos rëndë një gjeneral-major rus, vritet edhe zëvendësi i tij",
-      "link": "https://abcnews.al/ukraina-plagos-rende-nje-gjeneral-major-rus-vritet-edhe-zevendesi-i-tij/",
-      "description": "Forcat ukrainase kanë plagosur rëndë gjeneral-majorin rus Dmitry Mikhailov, komandant i Divizionit të 144-të të Këmbësorisë së Motorizuar, ndërsa zëvendësi i tij përgjegjës për logjistikën është vrarë gjatë një sulmi në rajonin e Donetskut. Sipas njoftimit të Korpusit të Tretë të Ukrainës, automjeti",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-23T21:29:24+00:00",
-      "dateStr": "23 Dec, 21:29",
-      "isNew": true,
-      "id": "abc41798061364"
-    },
-    {
-      "title": "Moti ekstrem paralizon transportin në SHBA, mijëra fluturime me vonesa dhe anulime",
-      "link": "https://abcnews.al/moti-ekstrem-paralizon-transportin-ne-shba-mijera-fluturime-me-vonesa-dhe-anulime/",
-      "description": "Kushtet e rënda atmosferike kanë shkaktuar probleme të mëdha në sistemin e transportit në Shtetet e Bashkuara të Amerikës, pikërisht në një nga periudhat më të ngarkuara të vitit për udhëtime. Stuhitë e dëborës, reshjet intensive të shiut dhe erërat e forta kanë vështirësuar qarkullimin, duke sjellë",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-23T21:11:23+00:00",
-      "dateStr": "23 Dec, 21:11",
-      "isNew": true,
-      "id": "abc51798060283"
-    },
-    {
-      "title": "Bedri Elezi: Rusia po teston Finlandën me luftë hibride, përpjekjet e Moskës shtrihen edhe drejt vendeve baltike",
-      "link": "https://abcnews.al/bedri-elezi-rusia-po-teston-finlanden-me-lufte-hibride-perpjekjet-e-moskes-shtrihen-edhe-drejt-vendeve-baltike/",
-      "description": "Eksperti i çështjeve ndërkombëtare, Bedri Elezi, ka komentuar zhvillimet e fundit të sigurisë në rajonin nordik, duke u ndalur te veprimet e Rusisë ndaj Finlandës. Ai u shpreh se vendet e rajonit kanë qenë të përgatitura për veprime të tilla të luftës hibride, ndërsa paralajmëroi se testimet ndaj Fi",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-23T20:41:43+00:00",
-      "dateStr": "23 Dec, 20:41",
-      "isNew": true,
-      "id": "abc61798058503"
-    },
-    {
-      "title": "Tentativa për grabitje, policia njoftim zyrtar: Autorët hynë në argjendari nën kërcënimin e armës",
-      "link": "https://abcnews.al/tentativa-per-grabitje-policia-njoftim-zyrtar-autoret-hyne-ne-argjendari-nen-kercenimin-e-armes/",
-      "description": "Policia e Tiranës ka dhënë informacion zyrtar lidhur me tentativën për grabitjen e një argjendarie tek zona e &#8220;21 Dhjetorit&#8221; në Tiranë. Sipas informacionit paraprak të Policisë, dy persona kanë hyrë në ambientet e argjendarisë nën kërcënimin e armës. Menjëherë pas marrjes së njoftimit, s",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-23T20:33:15+00:00",
-      "dateStr": "23 Dec, 20:33",
-      "isNew": true,
-      "id": "abc71798057995"
-    },
-    {
-      "title": "Rrëzohet droni mbi hapësirën ajrore të Finlandës, eksperti: Rusia po teston NATO-n, po luan me nenin “5”",
-      "link": "https://abcnews.al/rrezohet-droni-mbi-hapesiren-ajrore-te-finlandes-eksperti-rusia-po-teston-nato-n-po-luan-me-nenin-5/",
-      "description": "Incidenti me dronin që u rrëzua mbi hapësirën ajrore të Finlandës rikthen në vëmendje tensionet e sigurisë në krahun lindor të NATO-s dhe rrezikun e përshkallëzimit përmes provokimeve hibride. Në një intervistë për emisionin “War Report”, profesori i marrëdhënieve ndërkombëtare, Bledar Kurti, e cilë",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-23T20:23:28+00:00",
-      "dateStr": "23 Dec, 20:23",
-      "isNew": true,
-      "id": "abc81798057408"
-    },
-    {
-      "title": "“Duhen ndryshuar rregullat e lojës politike”/ Minxhozi: Reforma e vitit 2008 çimentoi pushtetin e kryetarëve",
-      "link": "https://abcnews.al/duhen-ndryshuar-rregullat-e-lojes-politike-minxhozi-reforma-e-vitit-2008-cimentoi-pushtetin-e-kryetareve/",
-      "description": "Analisti Skënder Minxhozi thotë se me reformën kushtetuese të vitit 2008, forcoi bipolarizmin politik. Në emisionin &#8220;Real Story&#8221; në ABC News, Minxhozi u shpreh se kryetarët kanë kontroll të pakufizuar mbi partitë, duke ndikuar edhe në përzgjedhjen e kandidatëve për deputetë dhe në funksi",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-23T20:03:18+00:00",
-      "dateStr": "23 Dec, 20:03",
-      "isNew": true,
-      "id": "abc91798056198"
+      "id": "abc91798063031"
     },
     {
       "title": "Në Mardin të Turqisë nis edicioni i katërt i Festivalit Ndërkombëtar të Filmit “Mardin Film Festivali Telkari Odulleri”",
