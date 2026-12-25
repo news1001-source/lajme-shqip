@@ -1,117 +1,205 @@
 {
-  "lastUpdated": "2026-12-24T21:47:45.937733+00:00",
+  "lastUpdated": "2026-12-25T02:06:09.194173+00:00",
   "totalSources": 3,
   "totalNews": 30,
   "news": [
     {
-      "title": "Maja Vuçiniqit i përfundon detyra si drejtoreshë në detyrë e Doganave, Qeveria merr një sërë vendimesh kadrovike",
-      "link": "https://24-ore.com/maja-vuciniqit-i-perfundon-detyra-si-drejtoreshe-ne-detyre-e-doganave-qeveria-merr-nje-sere-vendimesh-kadrovike/",
-      "description": "Qeveria e Malit të Zi, në seancën e sotme të kryesuar nga kryeministri Millojko Spajiq, vendosi përfundimin e ushtrimit të detyrës së Maja Vuçiniqit si drejtoreshë në detyrë e Administratës së Doganave dhe shqyrtoi një sërë çështjesh të tjera kadrovike.",
+      "title": "Dendias bisedë telefonike me ministrin e ri izraelit Lieberman: në qendër forcimi i bashkëpunimit të mbrojtjes",
+      "link": "https://24-ore.com/dendias-bisede-telefonike-me-ministrin-e-ri-izraelit-lieberman-ne-qender-forcimi-i-bashkepunimit-te-mbrojtjes/",
+      "description": "Ministri grek i Mbrojtjes zhvilloi të enjten bisedën e parë telefonike me zëvendëskryeministrin dhe ministrin e ri të Mbrojtjes së Izraelit, Avigdor Lieberman; u ra dakord për vizita reciproke së shpejti.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T21:37:04+00:00",
-      "dateStr": "24 Dec, 21:37",
+      "date": "2026-12-25T01:45:48+00:00",
+      "dateStr": "25 Dec, 01:45",
       "isNew": true,
-      "id": "24 01798148224"
+      "id": "24 01798163148"
     },
     {
-      "title": "EPCG anulon vendimin për mbledhjen e Kuvendit të aksionerëve për furnizimin me energji të qendrës së të dhënave",
-      "link": "https://24-ore.com/epcg-anulon-vendimin-per-mbledhjen-e-kuvendit-te-aksionereve-per-furnizimin-me-energji-te-qendres-se-te-dhenave/",
-      "description": "Bordi i Drejtorëve të Elektroekonomisë së Malit të Zi (EPCG) vuri jashtë fuqie vendimin për thirrjen e Kuvendit të aksionerëve të parashikuar për 11 janar 2027, ku do të votohej marrëveshja kornizë për furnizimin me energji elektrike të qendrës së ardhshme të të dhënave për inteligjencë artificiale.",
+      "title": "HELLENiQ Energy blen pjesën e ExxonMobil dhe merr kontrollin e plotë të bllokut «Jugperëndimi i Kretës»",
+      "link": "https://24-ore.com/helleniq-energy-blen-pjesen-e-exxonmobil-dhe-merr-kontrollin-e-plote-te-bllokut-jugperendimi-i-kretes/",
+      "description": "Kompania greke ka rënë dakord të blejë 70% të pjesëmarrjes së ExxonMobil në koncesionin detar për kërkime gazi, duke e çuar pjesën e saj në 100%; gjiganti amerikan përqendrohet te Blloku 2 në Detin Jon, ku pritet shpimi i parë kërkimor në thellësi pas dekadash.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T21:36:55+00:00",
-      "dateStr": "24 Dec, 21:36",
+      "date": "2026-12-25T01:45:43+00:00",
+      "dateStr": "25 Dec, 01:45",
       "isNew": true,
-      "id": "24 11798148215"
+      "id": "24 11798163143"
     },
     {
-      "title": "NSD shpall “luftë” politike, Mandiq: është e hapur çështja e punës së mëtejshme të Kuvendit",
-      "link": "https://24-ore.com/nsd-shpall-lufte-politike-mandiq-eshte-e-hapur-ceshtja-e-punes-se-metejshme-te-kuvendit/",
-      "description": "Demokracia e Re Serbe mbajti mbrëmjen e sotme në Shtëpinë Serbe në Podgoricë takimin e parë me anëtarët dhe votuesit pas arrestimeve të funksionarëve të saj, ndërsa Andrija Mandiq tha se mbetet e hapur çështja se në çfarë drejtimi do të vijojë puna e Kuvendit.",
+      "title": "Shorteu i Krishtlindjeve i AADE-së: 12 tatimpagues fitojnë nga 100 mijë euro",
+      "link": "https://24-ore.com/shorteu-i-krishtlindjeve-i-aade-se-12-tatimpagues-fitojne-nga-100-mije-euro/",
+      "description": "Autoriteti i Pavarur i të Ardhurave Publike zhvilloi më 24 dhjetor shorteun e madh të Krishtlindjeve: 12 fitues marrin nga 100.000 euro secili, ndërsa shpërndahen edhe çmime prej 1.000 eurosh nga shumat e pashpërndara të shorteve mujore.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T21:36:48+00:00",
-      "dateStr": "24 Dec, 21:36",
+      "date": "2026-12-25T01:45:37+00:00",
+      "dateStr": "25 Dec, 01:45",
       "isNew": true,
-      "id": "24 21798148208"
+      "id": "24 21798163137"
     },
     {
-      "title": "Seattle zgjedh Nikola Petković në Fazën 1 të Re-Entry Draft, mesfushori serb mbetet te Sounders",
-      "link": "https://24-ore.com/seattle-zgjedh-nikola-petkovic-ne-fazen-1-te-re-entry-draft-mesfushori-serb-mbetet-te-sounders/",
-      "description": "Seattle Sounders zgjodhën mesfushorin Nikola Petković në Fazën 1 të Re-Entry Draft 2026-27. 23-vjeçari serb, që sezonin 2026 e kaloi i huazuar te Seattle nga Charlotte FC, u bë i disponueshëm pasi Charlotte nuk ia rinovoi opsionin e kontratës.",
+      "title": "Prag Krishtlindjesh në errësirë në Heraklion dhe Hania: ndërprerje të përsëritura të energjisë, ekipet e DEDDIE në terren",
+      "link": "https://24-ore.com/prag-krishtlindjesh-ne-erresire-ne-heraklion-dhe-hania-nderprerje-te-perseritura-te-energjise-ekipet-e-deddie-ne-terren/",
+      "description": "Lagje të tëra të Heraklionit mbetën pa energji elektrike mbrëmjen e 24 dhjetorit, pak pas orës 19:00, ndërsa ndërprerje u raportuan edhe në Hania; në disa zona rryma u rikthye dhe u ndërpre sërish.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T21:33:16+00:00",
-      "dateStr": "24 Dec, 21:33",
+      "date": "2026-12-25T01:45:31+00:00",
+      "dateStr": "25 Dec, 01:45",
       "isNew": true,
-      "id": "24 31798147996"
+      "id": "24 31798163131"
     },
     {
-      "title": "San Jose merr Jack Maher nga lista e lirimeve, mbrojtësi firmos deri në dhjetor 2027",
-      "link": "https://24-ore.com/san-jose-merr-jack-maher-nga-lista-e-lirimeve-mbrojtesi-firmos-deri-ne-dhjetor-2027/",
-      "description": "San Jose Earthquakes morën nga lista e lirimeve mbrojtësin Jack Maher, të liruar javën e kaluar nga Nashville SC. 27-vjeçari, zgjedhja e parë e Nashville në historinë e SuperDraft-it, ka firmosur deri në dhjetor 2027.",
+      "title": "Detaje nga hetimi i SDT-së: ministrat dhe funksionarët e NSD-së u përgjuan në fshehtësi që nga viti 2024",
+      "link": "https://24-ore.com/detaje-nga-hetimi-i-sdt-se-ministrat-dhe-funksionaret-e-nsd-se-u-pergjuan-ne-fshehtesi-qe-nga-viti-2024/",
+      "description": "Prokuroria Speciale e Shtetit i nisi masat e mbikëqyrjes së fshehtë më 18 dhjetor 2024 dhe i zgjati katër herë; mbrojtja e ministrit Radosh Zeçeviq kundërshton provat dhe kërkon përjashtimin e gjyqtares Suzana Mugosha",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T21:33:07+00:00",
-      "dateStr": "24 Dec, 21:33",
+      "date": "2026-12-25T01:36:22+00:00",
+      "dateStr": "25 Dec, 01:36",
       "isNew": true,
-      "id": "24 41798147987"
+      "id": "24 41798162582"
     },
     {
-      "title": "Momenti më i mirë i çdo ekipi në sezonin 2026 të MLS-së: nga titulli i Vancouverit te rekordi i Nashville",
-      "link": "https://24-ore.com/momenti-me-i-mire-i-cdo-ekipi-ne-sezonin-2026-te-mls-se-nga-titulli-i-vancouverit-te-rekordi-i-nashville/",
-      "description": "MLSSoccer.com zgjedh momentin kulmor të secilit ekip për sezonin 2026: festën e Vancouver Whitecaps në MLS Cup, rekordin e pikëve të Nashville SC, rikthimin e madh të Philadelphia Union dhe debutimin me gol të Antoine Griezmann te Orlando City.",
+      "title": "Më shumë se gjysma e Kinës përdor inteligjencën artificiale gjenerative, përdoruesit arrijnë 711 milionë",
+      "link": "https://24-ore.com/me-shume-se-gjysma-e-kines-perdor-inteligjencen-artificiale-gjenerative-perdoruesit-arrijne-711-milione/",
+      "description": "Raporti i ri zyrtar kinez tregon se përdoruesit e inteligjencës artificiale gjenerative arritën 711 milionë deri në shtator, 50,6% e popullsisë së vendit, ndërsa numri i përdoruesve të internetit shkoi në 1,134 miliardë.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T21:32:56+00:00",
-      "dateStr": "24 Dec, 21:32",
+      "date": "2026-12-25T01:28:53+00:00",
+      "dateStr": "25 Dec, 01:28",
       "isNew": true,
-      "id": "24 51798147976"
+      "id": "24 51798162133"
     },
     {
-      "title": "Peleshi: Korça, një Toskanë më e mirë — na duhet vetëm të përfundojmë Korridorin VIII dhe të shtojmë hotelet",
-      "link": "https://24-ore.com/peleshi-korca-nje-toskane-me-e-mire-na-duhet-vetem-te-perfundojme-korridorin-viii-dhe-te-shtojme-hotelet/",
-      "description": "Kryetari i Kuvendit e quan qarkun e Korçës „një Toskanë më e mirë\" dhe destinacion kampion 12-mujor, në urimin e tij të Krishtlindjes",
+      "title": "Kate: nevoja për lidhje të vërtetë njerëzore nuk ka qenë kurrë më e madhe",
+      "link": "https://24-ore.com/kate-nevoja-per-lidhje-te-vertete-njerezore-nuk-ka-qene-kurre-me-e-madhe/",
+      "description": "Princesha e Uellsit tha se nevoja për lidhje të vërtetë njerëzore nuk ka qenë kurrë më e madhe, në mesazhin e saj të pragut të Krishtlindjes gjatë transmetimit televiziv të shërbesës së saj vjetore të këngëve të Krishtlindjes në Westminster Abbey.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T21:32:44+00:00",
-      "dateStr": "24 Dec, 21:32",
+      "date": "2026-12-25T01:24:44+00:00",
+      "dateStr": "25 Dec, 01:24",
       "isNew": true,
-      "id": "24 61798147964"
+      "id": "24 61798161884"
     },
     {
-      "title": "Caixa Geral de Depósitos rikthen aplikacionin dhe bankimin online katër ditë pas sulmit kibernetik",
-      "link": "https://24-ore.com/caixa-geral-de-depositos-rikthen-aplikacionin-dhe-bankimin-online-kater-dite-pas-sulmit-kibernetik/",
-      "description": "Banka më e madhe shtetërore e Portugalisë njoftoi më 24 dhjetor se aplikacioni Caixadirecta dhe bankimi në internet po rikthehen gradualisht, katër ditë pas sulmit kibernetik që i detyroi t'i mbyllte. Banka thotë se paratë dhe të dhënat e klientëve nuk janë prekur.",
+      "title": "SHBA pret 45 miliardë dollarë shitje gazi të lëngshëm në Europë në 13 vjet përmes Belgjikës",
+      "link": "https://24-ore.com/shba-pret-45-miliarde-dollare-shitje-gazi-te-lengshem-ne-europe-ne-13-vjet-permes-belgjikes/",
+      "description": "Shtetet e Bashkuara presin të shesin rreth 45 miliardë dollarë gaz natyror të lëngshëm në Europë gjatë 13 viteve të ardhshme, ndërsa ndalimi i BE-së për furnizimet ruse hyn në fuqi më 1 janar, tha ambasadori amerikan në Belgjikë për Financial Times.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T21:25:49+00:00",
-      "dateStr": "24 Dec, 21:25",
+      "date": "2026-12-25T01:24:38+00:00",
+      "dateStr": "25 Dec, 01:24",
       "isNew": true,
-      "id": "24 71798147549"
+      "id": "24 71798161878"
     },
     {
-      "title": "Bessent: IRGC gënjen për minat në Hormuz, bllokada i ndali eksportet iraniane të naftës",
-      "link": "https://24-ore.com/bessent-irgc-genjen-per-minat-ne-hormuz-bllokada-i-ndali-eksportet-iraniane-te-naftes/",
-      "description": "Sekretari amerikan i Thesarit, Scott Bessent, tha se IRGC \"po gënjen\" për cisternat që godasin mina në Hormuz dhe se bllokada amerikane i ka ndalur eksportet iraniane të naftës.",
+      "title": "Rusia thërret ish-ministrin britanik Ben Wallace në gjykatën ushtarake për akuza terrorizmi",
+      "link": "https://24-ore.com/rusia-therret-ish-ministrin-britanik-ben-wallace-ne-gjykaten-ushtarake-per-akuza-terrorizmi/",
+      "description": "Ish-ministri britanik i Mbrojtjes, Sir Ben Wallace, thotë se është thirrur të paraqitet të enjten në një gjykatë ushtarake në Moskë me akuzën për ndihmë ndaj terrorizmit, ndërsa e quan procesin një përpjekje të dëshpëruar për frikësim.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T21:20:37+00:00",
-      "dateStr": "24 Dec, 21:20",
+      "date": "2026-12-25T01:24:29+00:00",
+      "dateStr": "25 Dec, 01:24",
       "isNew": true,
-      "id": "24 81798147237"
+      "id": "24 81798161869"
     },
     {
-      "title": "Charter padit Lakers në gjykatë federale për kontratën televizive prej rreth 200 milionë dollarësh në vit",
-      "link": "https://24-ore.com/charter-padit-lakers-ne-gjykate-federale-per-kontraten-televizive-prej-rreth-200-milione-dollaresh-ne-vit/",
-      "description": "Charter, Spectrum SportsNet dhe dy kompani të lidhura kërkojnë nga një gjykatës federal të vendosë se Charter nuk ka asnjë detyrim sipas kontratës televizive lokale të Lakers, siç njofton ESPN.",
+      "title": "Sulmet e Huthi-ve në Taiz vrasin një civil dhe plagosin 16 të tjerë, mes tyre fëmijë e gra",
+      "link": "https://24-ore.com/sulmet-e-huthi-ve-ne-taiz-vrasin-nje-civil-dhe-plagosin-16-te-tjere-mes-tyre-femije-e-gra/",
+      "description": "Një civil u vra dhe 16 të tjerë u plagosën të enjten nga sulmet e Huthi-ve në provincën Taiz të Jemenit, njoftoi zëdhënësi i provincës, ndërsa qeveria jemenase raportoi përleshje të ashpra me grupin në frontet lindore dhe perëndimore të qytetit të rrethuar.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-24T21:17:03+00:00",
-      "dateStr": "24 Dec, 21:17",
+      "date": "2026-12-25T01:22:28+00:00",
+      "dateStr": "25 Dec, 01:22",
       "isNew": true,
-      "id": "24 91798147023"
+      "id": "24 91798161748"
+    },
+    {
+      "title": "Superliga, Teuta merr komandën/ Durrsakët shkatërrojnë 3-0 kampionët në fund të fazës së dytë",
+      "link": "https://abcnews.al/superliga-teuta-merr-komanden-durrsaket-shkaterrojne-3-0-kampionet-ne-fund-te-fazes-se-dyte/",
+      "description": "Le ta themi që në fillim se nuk pritej aspak. Edhe pse Teuta është një realitet I këtij sezoni të Superligës shqiptare të futbollit, sërish të shkatërrosh Egnatian kampione 3-0 ishte pak si e tepërt. Suprizë apo jo, fakti është që durrsakët I dhanë rrogozhinasve një leksion futbolli në stadiumin “Ni",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-24T22:56:16+00:00",
+      "dateStr": "24 Dec, 22:56",
+      "isNew": true,
+      "id": "abc01798152976"
+    },
+    {
+      "title": "Krishtlindja/ Don Mark Pashkja: Shpreh dashurinë e Zotit për njeriun. Qosja: Shqiptarët kanë nevojë të ripërtërijnë besimin",
+      "link": "https://abcnews.al/krishtlindja-don-mark-pashkja-shpreh-dashurine-e-zotit-per-njeriun-qosja-shqiptaret-kane-nevoje-te-riperterijne-besimin/",
+      "description": "Në festën e Krishtlindjes, zëdhënësi i Kishës Katolike, Don Mark Pashkja, dhe teologu Dhimitër Qosja kanë përcjellë mesazhe për besimtarët, duke vënë theksin te dashuria e Zotit për njerëzit, shpresa dhe besimi. Në një intervistë në &#8220;Ora e Njëmbëdhjetë&#8221; në ABC News, Don Mark Pashkja e ci",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-24T22:44:43+00:00",
+      "dateStr": "24 Dec, 22:44",
+      "isNew": true,
+      "id": "abc11798152283"
+    },
+    {
+      "title": "“Betlehemi i gjallë”, fshati shqiptar i Krishtit/ Në Hajmel, aty ku banorët rijetëzojnë lindjen e Jezusit",
+      "link": "https://abcnews.al/betlehemi-i-gjalle-fshati-shqiptar-i-krishtit-ne-hajmel-aty-ku-banoret-rijetezojne-lindjen-e-jezusit/",
+      "description": "Në Hajmel të Vaut të Dejës, lindja e Krishtit nuk tregohen thjesht përmes fjalëve, por rikthehen në jetë. Rrugicat e fshatit shndërrohen në Betlehemin e dikurshëm, ndërsa banorët e fshatrave përreth veshin kostumet e kohës biblike për të sjellë përpara vizitorëve historinë e lindjes së Krishtit. Nga",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-24T22:33:27+00:00",
+      "dateStr": "24 Dec, 22:33",
+      "isNew": true,
+      "id": "abc21798151607"
+    },
+    {
+      "title": "Krishtlindje në Vatikan/ Papa Leoni 14 drejton meshën në bazilikën e “Shën Pjetrit”",
+      "link": "https://abcnews.al/krishtlindje-ne-vatikan-papa-leoni-14-drejton-meshen-ne-baziliken-e-shen-pjetrit/",
+      "description": "Papa Leoni XIV po drejton meshën solemne të Krishtlindjes në Bazilikën e Shën Pjetrit në Vatikan, në praninë e besimtarëve të shumtë nga vende të ndryshme të botës. Kremtimi i lindjes së Jezu Krishtit po zhvillohet në një atmosferë lutjeje dhe përkushtimi, duke shënuar një nga momentet më të rëndësi",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-24T22:29:44+00:00",
+      "dateStr": "24 Dec, 22:29",
+      "isNew": true,
+      "id": "abc31798151384"
+    },
+    {
+      "title": "Natë Krishtlindje, shpresë e paqeje/ Besimtarët e krishterë kremtojnë lindjen e Krishtit",
+      "link": "https://abcnews.al/nate-krishtlindje-shprese-e-paqeje-besimtaret-e-krishtere-kremtojne-lindjen-e-krishtit/",
+      "description": "Besimtarët e krishterë kremtojnë sonte Krishtlindjen, një nga ngjarjet më të rëndësishme të kalendarit fetar, që simbolizon lindjen e Jezu Krishtit. Besimtarët katolikë ndjekin sonte lutjet dhe meshën në kisha e katedrale, ndërsa shërbesat fetare ortodokse kryhen mëngjesin e nesërm. Në këtë ditë, lu",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-24T22:05:44+00:00",
+      "dateStr": "24 Dec, 22:05",
+      "isNew": true,
+      "id": "abc41798149944"
+    },
+    {
+      "title": "Krishtlindjet në Shkodër, Imzot Peragine: Krishti erdhi për të jetuar mes nesh, askush të mos ndihet i vetmuar",
+      "link": "https://abcnews.al/krishtlindjet-ne-shkoder-imzot-peragine-krishti-erdhi-per-te-jetuar-mes-nesh-askush-te-mos-ndihet-i-vetmuar/",
+      "description": "Në Katedralen e Shkodrës, besimtarë të shumtë kanë marrë pjesë në meshën e vigjiljes së Krishtlindjes, e cila u celebrua nga Arqipeshkvi Metropolit i Shkodër-Pultit, Imzot Giovanni Peragine. Në predikimin e tij, Arqipeshkvi u shpreh se Krishti lindi për të ardhur e për të jetuar mes nesh. Krishtlind",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-24T21:50:09+00:00",
+      "dateStr": "24 Dec, 21:50",
+      "isNew": true,
+      "id": "abc51798149009"
+    },
+    {
+      "title": "Kopecny: Dërgesat e fabrikës serbe ishin në rritje, shpërthimi i ngjashëm me ato të mëparshmet në Evropë",
+      "link": "https://abcnews.al/kopecny-dergesat-e-fabrikes-serbe-ishin-ne-rritje-shperthimi-i-ngjashem-me-ato-te-meparshmet-ne-evrope/",
+      "description": "Autoritetet serbe, krahas hetimeve të tyre për shpërthimin në fabrikën ushtarake në Bariç, duhet ta pranojnë ndihmën që po u ofrohet nga vende të ndryshme dhe më pas të vlerësojnë se cilave informacione mund t’u besojnë, thotë Tomas Kopecny, i cili nga viti 2014 deri më 2025 ka mbajtur pozita të ndr",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-24T21:31:55+00:00",
+      "dateStr": "24 Dec, 21:31",
+      "isNew": true,
+      "id": "abc61798147915"
+    },
+    {
+      "title": "Real Story me Sokol Ballën, (24/12/2026)",
+      "link": "https://abcnews.al/real-story-me-sokol-ballen-24-12-2026/",
+      "description": "[...]Read More...",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-24T21:27:36+00:00",
+      "dateStr": "24 Dec, 21:27",
+      "isNew": true,
+      "id": "abc71798147656"
     },
     {
       "title": "Vigjilje Krishtlindjesh, Rama uron besimtarët e krishterë",
@@ -122,7 +210,7 @@
       "date": "2026-12-24T21:06:04+00:00",
       "dateStr": "24 Dec, 21:06",
       "isNew": true,
-      "id": "abc01798146364"
+      "id": "abc81798146364"
     },
     {
       "title": "Putin: Armëpushimi mes Rusisë dhe Ukrainës po zbatohet nga të dyja palët",
@@ -133,95 +221,7 @@
       "date": "2026-12-24T20:52:57+00:00",
       "dateStr": "24 Dec, 20:52",
       "isNew": true,
-      "id": "abc11798145577"
-    },
-    {
-      "title": "Rusia fsheh 232 objekte ushtarake me pyje të rreme në hartat digjitale",
-      "link": "https://abcnews.al/rusia-fsheh-232-objekte-ushtarake-me-pyje-te-rreme-ne-hartat-digjitale/",
-      "description": "Rusia po përdor një metodë të pazakontë për të fshehur infrastrukturën e saj ushtarake në hartat digjitale, duke zëvendësuar pamjet reale të bazave, depove dhe instalimeve ushtarake me imazhe të pyjeve dhe fushave. Sipas një hulumtimi të gazetës amerikane The New York Times, gjithsej 232 objekte ush",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-24T20:43:08+00:00",
-      "dateStr": "24 Dec, 20:43",
-      "isNew": true,
-      "id": "abc21798144988"
-    },
-    {
-      "title": "Ndalen krismat e luftës/ Krisafi: Rusia nuk e do armëpushimin, synon ta mbajë Ukrainën pa mundësi rimëkëmbjeje",
-      "link": "https://abcnews.al/ndalen-krismat-e-luftes-krisafi-rusia-nuk-e-do-armepushimin-synon-ta-mbaje-ukrainen-pa-mundesi-rimekembjeje/",
-      "description": "Ndalen krismat e luftës, por Rusia nuk kërkon t’i japë Ukrainës hapësirë për rimëkëmbje. Eksperti i marrëdhënieve ndërkombëtare, Ledion Krisafi, i ftuar në emisionin “War Report”, analizon strategjinë e Moskës dhe këmbënguljen e Vladimir Putinit për kontrollin e Donbasit. Sipas Krisafit, një armëpus",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-24T20:28:24+00:00",
-      "dateStr": "24 Dec, 20:28",
-      "isNew": true,
-      "id": "abc31798144104"
-    },
-    {
-      "title": "Trump hap një front të ri tregtar me BE, në shënjestër djathi feta, parmixhano dhe gorgonzola",
-      "link": "https://abcnews.al/trump-hap-nje-front-te-ri-tregtar-me-be-ne-shenjester-djathi-feta-parmixhano-dhe-gorgonzola/",
-      "description": "Presidenti amerikan Donald Trump ka hapur një tjetër front në marrëdhëniet tregtare mes Shteteve të Bashkuara dhe Bashkimit Evropian, këtë herë për emrat e produkteve tradicionale ushqimore, si djathi feta, parmixhano dhe gorgonzola. Nisma ka shkaktuar reagime të forta nga prodhuesit evropianë, të c",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-24T20:21:49+00:00",
-      "dateStr": "24 Dec, 20:21",
-      "isNew": true,
-      "id": "abc41798143709"
-    },
-    {
-      "title": "Filip Gaspar: Shqipëria rrezikon të ndryshojë nga emigracioni, mos i shisni vlerat për askënd",
-      "link": "https://abcnews.al/filip-gaspar-shqiperia-rrezikon-te-ndryshoje-nga-emigracioni-mos-i-shisni-vlerat-per-askend/",
-      "description": "Këshilltari politik i AfD, Filip Gaspar, ka folur për sfidat që mund të përballet Shqipëria pas anëtarësimit në Bashkimin Europian, duke marrë si shembull përvojën e Kroacisë. Në emisionin “Real Story” në ABC News, Gaspar u ndal te emigracioni, largimi i profesionistëve dhe ndikimi i mundshëm i këty",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-24T20:03:22+00:00",
-      "dateStr": "24 Dec, 20:03",
-      "isNew": true,
-      "id": "abc51798142602"
-    },
-    {
-      "title": "“Shqipëria të vijojë mbylljen e kapitujve të negociatave”/ Gaspar: BE do të ndryshojë në vitet e ardhshme",
-      "link": "https://abcnews.al/shqiperia-te-vijoje-mbylljen-e-kapitujve-te-negociatave-gaspar-be-do-te-ndryshoje-ne-vitet-e-ardhshme/",
-      "description": "Këshilltari politik i AfD, Filip Gaspar thotë se Shqipëria duhet të vijojë me mbylljen e kapitujve, lidhur me negociatat në BE. Në emisionin &#8220;Real Story&#8221; në ABC News, Gaspar u shpreh se në vitet e ardhshme, BE do të ndryshojë. Ndër të tjera, Gaspar nënvizoi rëndësinë e marrëdhënieve ekon",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-24T19:55:59+00:00",
-      "dateStr": "24 Dec, 19:55",
-      "isNew": true,
-      "id": "abc61798142159"
-    },
-    {
-      "title": "“Nuk jemi pro rusë”/ Këshilltari i AfD, Filip Gaspar: Shqiptarët, kontribut në kulturën europiane dhe globale",
-      "link": "https://abcnews.al/nuk-jemi-pro-ruse-keshilltari-i-afd-filip-gaspar-shqiptaret-kontribut-ne-kulturen-europiane-dhe-globale/",
-      "description": "Këshilltari politik i AfD, Filip Gaspar thotë se forca politike ku ai aderon, nuk është pro ruse. Në emisionin &#8220;Real Story&#8221; në ABC News, Gaspar u shpreh se lufta në Ukrainë duhet të ndalet, pasi po vriten njerëz nga të dyja vendet. Sipas Gaspar, duhet të ketë negociata me Rusinë, pavarës",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-24T19:52:57+00:00",
-      "dateStr": "24 Dec, 19:52",
-      "isNew": true,
-      "id": "abc71798141977"
-    },
-    {
-      "title": "Këshilltari politik i AfD: Jemi kundër zgjerimit të BE në Ballkanin Perëndimor, çfarë do të thoshte Skënderbeu për këtë ‘projekt bolshevik’?",
-      "link": "https://abcnews.al/keshilltari-politik-i-afd-jemi-kunder-zgjerimit-te-be-ne-ballkanin-perendimor-cfare-do-te-thoshte-skenderbeu-per-kete-projekt-bolshevik/",
-      "description": "Këshilltari politik i AfD-së, Filip Gaspar, tha se partia e tij nuk e mbështet zgjerimin e Bashkimit Europian me vendet e Ballkanit Perëndimor, por ofron partneritete. Sipas tij, anëtarësimi në BE aktuale do të sillte rritje çmimesh dhe largim të trurit, siç ndodhi në Kroaci, duke argumentuar se Gje",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-24T19:44:05+00:00",
-      "dateStr": "24 Dec, 19:44",
-      "isNew": true,
-      "id": "abc81798141445"
-    },
-    {
-      "title": "Këshilltari politik i AfD: Gjermania po vuan pasojat e emigracionit, nuk jemi kundër myslimanëve, por kundër ekstremizmit",
-      "link": "https://abcnews.al/keshilltari-politik-i-afd-gjermania-po-vuan-pasojat-e-emigracionit-nuk-jemi-kunder-myslimaneve-por-kunder-ekstremizmit/",
-      "description": "Këshilltari politik i AfD-së, Filip Gaspar, tha se Gjermania po përballet me sfida të rënda nga politika e migracionit që prej vitit 2015, duke përmendur mangësitë në integrim dhe dështimet e sigurisë, si rasti i sulmit në Berlin një dekadë më parë. Gaspar  theksoi se AfD nuk është kundër myslimanëv",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-24T19:36:23+00:00",
-      "dateStr": "24 Dec, 19:36",
-      "isNew": true,
-      "id": "abc91798140983"
+      "id": "abc91798145577"
     },
     {
       "title": "Në Mardin të Turqisë nis edicioni i katërt i Festivalit Ndërkombëtar të Filmit “Mardin Film Festivali Telkari Odulleri”",
