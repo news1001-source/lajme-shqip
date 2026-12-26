@@ -1,84 +1,161 @@
 {
-  "lastUpdated": "2026-12-25T21:54:30.253507+00:00",
-  "totalSources": 4,
-  "totalNews": 40,
+  "lastUpdated": "2026-12-26T01:59:46.656969+00:00",
+  "totalSources": 3,
+  "totalNews": 30,
   "news": [
     {
-      "title": "Halkidiki: gjendet trupi i një burri në detin e Nea Kallikratias, identiteti mbetet i panjohur",
-      "link": "https://24-ore.com/halkidiki-gjendet-trupi-i-nje-burri-ne-detin-e-nea-kallikratias-identiteti-mbetet-i-panjohur/",
-      "description": "Një burrë u gjet i vdekur ditën e Krishtlindjeve në zonën detare të vendbanimit Galini, në Nea Kallikratia të Halkidikit. Trupi u nxor nga uji me ndihmën e zjarrfikësve dhe u dërgua në Qendrën Shëndetësore të Nea Moudanias, ndërsa identiteti dhe shkaqet e vdekjes mbeten të panjohura.",
+      "title": "Zjarr i madh në magazinën e OB Streem në Aspropyrgos: tymi aktivizoi alarmin 112, pa të lënduar",
+      "link": "https://24-ore.com/zjarr-i-madh-ne-magazinen-e-ob-streem-ne-aspropyrgos-tymi-aktivizoi-alarmin-112-pa-te-lenduar/",
+      "description": "Zjarri që shpërtheu pasditen e 24 dhjetorit në magazinën frigoriferike të kompanisë logjistike u vu nën kontroll vonë në mbrëmje; 42 zjarrfikës me 10 automjete operuan në vendngjarje, ndërsa banorëve iu kërkua të mbyllnin dyer e dritare.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-25T21:43:39+00:00",
-      "dateStr": "25 Dec, 21:43",
+      "date": "2026-12-26T01:46:34+00:00",
+      "dateStr": "26 Dec, 01:46",
       "isNew": true,
-      "id": "24 01798235019"
+      "id": "24 01798249594"
     },
     {
-      "title": "Lushtaku: Shumica e shteteve të BE-së nuk e mbështesin vazhdimin e Gjykatës Speciale, do ta votojmë ndryshimin e Ligjit",
-      "link": "https://gazetablic.com/lushtaku-shumica-e-shteteve-te-be-se-nuk-e-mbeshtesin-vazhdimin-e-gjykates-speciale-do-ta-votojme-ndryshimin-e-ligjit/",
-      "description": "Deputeti i PDK-së, Mërgim Lushtaku, ka folur për Gjykatën Speciale dhe mundësinë e ndryshimit të Ligjit për Dhomat e Specializuara, duke pretenduar se shumica e shteteve të Bashkimit Evropian nuk janë më në favor të vazhdimit të punës së saj. I ftuar në emisionin “Blic Interview” me Astrit Gashin, L",
-      "source": "Gazeta Blic",
-      "category": "kronike",
-      "date": "2026-12-25T21:40:31+00:00",
-      "dateStr": "25 Dec, 21:40",
-      "isNew": true,
-      "id": "gaz01798234831"
-    },
-    {
-      "title": "Jelovac në tubimin në Plevla: Me mbrojtjen e Vraneshit mbrojmë të gjitha të drejtat e popullit serb",
-      "link": "https://24-ore.com/jelovac-ne-tubimin-ne-plevla-me-mbrojtjen-e-vraneshit-mbrojme-te-gjitha-te-drejtat-e-popullit-serb/",
-      "description": "Në tubimin mbështetës në sheshin „13 Korriku“ në Plevla, këshilltari komunal i NSD-së, Bozhidar Jelovac, tha se banorët besojnë se kryetari i arrestuar i komunës, Dario Vranesh, është njeri i ndershëm dhe se procesi kundër tij është i motivuar politikisht.",
+      "title": "Strehimoret për fëmijët migrantë të pashoqëruar në Greqi rrezikojnë mbylljen në fund të vitit",
+      "link": "https://24-ore.com/strehimoret-per-femijet-migrante-te-pashoqeruar-ne-greqi-rrezikojne-mbylljen-ne-fund-te-vitit/",
+      "description": "Dhjetë nga 52 qendrat e akomodimit mbeten jashtë financimit për vitin 2027: tetë strehimore që funksionojnë, me nga 25–30 fëmijë secila, u njoftuan vetëm shtatë ditë para se t'u mbarojnë fondet.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-25T21:37:17+00:00",
-      "dateStr": "25 Dec, 21:37",
+      "date": "2026-12-26T01:46:26+00:00",
+      "dateStr": "26 Dec, 01:46",
       "isNew": true,
-      "id": "24 11798234637"
+      "id": "24 11798249586"
     },
     {
-      "title": "Të gjithë të rrezikuar, zgjidhje nuk ka: dhjetëra krerë bagëti të trasha lëvizin lirshëm në Pavino Polje, pranë shkollës",
-      "link": "https://24-ore.com/te-gjithe-te-rrezikuar-zgjidhje-nuk-ka-dhjetera-krere-bageti-te-trasha-levizin-lirshem-ne-pavino-polje-prane-shkolles/",
-      "description": "Prindërit e nxënësve të shkollës fillore „Milovan Jelić“ në Pavino Polje paralajmërojnë se, nëse deri të premten nuk marrin përgjigje se fëmijët janë të sigurt nga tufat e pakontrolluara të bagëtive, do t'i vazhdojnë protestat dhe nuk do t'i dërgojnë fëmijët në shkollë.",
+      "title": "Gjendet i gjallë në Bogetiq 34-vjeçari i zhdukur nga Nikshiqi, dyshohet se ra nga një shkëmb",
+      "link": "https://24-ore.com/gjendet-i-gjalle-ne-bogetiq-34-vjecari-i-zhdukur-nga-nikshiqi-dyshohet-se-ra-nga-nje-shkemb/",
+      "description": "Millosh Bulajiqi, zhdukja e të cilit u denoncua një ditë më parë, u gjet i gjallë pasditen e sotme në një terren të vështirë pranë Glava Zetës; me lëndime të rënda në këmbë, ai u nxor pas orësh nga zjarrfikësit-shpëtimtarë të Nikshiqit dhe iu dorëzua urgjencës mjekësore.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-25T21:37:08+00:00",
-      "dateStr": "25 Dec, 21:37",
+      "date": "2026-12-26T01:36:32+00:00",
+      "dateStr": "26 Dec, 01:36",
       "isNew": true,
-      "id": "24 21798234628"
+      "id": "24 21798248992"
     },
     {
-      "title": "Firma nga Bijello Pole do ta projektojë garazhin në Dubovicë të Budvës, me 243 vende parkimi",
-      "link": "https://24-ore.com/firma-nga-bijello-pole-do-ta-projektoje-garazhin-ne-dubovice-te-budves-me-243-vende-parkimi/",
-      "description": "Komuna e Budvës ia dha kompanisë „Optimusproject“ nga Bijello Pole punën e projektimit të garazhit shumëkatësh në Dubovicë, projekt me vlerë 250 mijë euro që parashikon 243 vende parkimi, fasadë diellore dhe një pllajë të hapur në çati.",
+      "title": "Çelësi i nënshkrimit të Adoptium rrjedh në logjet publike të GitHub, listimi i Temurin 17 u nënshkrua me çelësin e vërtetë",
+      "link": "https://24-ore.com/celesi-i-nenshkrimit-te-adoptium-rrjedh-ne-logjet-publike-te-github-listimi-i-temurin-17-u-nenshkrua-me-celesin-e-vertete/",
+      "description": "Dy llogari bot të komprometuara publikuan sekretet e projektit Eclipse Adoptium në logjet e GitHub Actions dhe çelësi i rrjedhur u përdor për të nënshkruar një listim shkarkimi të ndryshuar të Temurin 17; projekti konfirmoi incidentin, ndërroi sekretet dhe mori API-në offline.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-25T21:36:59+00:00",
-      "dateStr": "25 Dec, 21:36",
+      "date": "2026-12-26T01:28:36+00:00",
+      "dateStr": "26 Dec, 01:28",
       "isNew": true,
-      "id": "24 31798234619"
+      "id": "24 31798248516"
     },
     {
-      "title": "Leja ra, betoni ende qëndron: administratori kryesor i Herceg Novit ia anuloi kompanisë „Carine“ lejen e ndërtimit për plazhin në Baošić",
-      "link": "https://24-ore.com/leja-ra-betoni-ende-qendron-administratori-kryesor-i-herceg-novit-ia-anuloi-kompanise-carine-lejen-e-ndertimit-per-plazhin-ne-baosic/",
-      "description": "Administratori kryesor i Komunës së Herceg Novit, Nenad Gjorgjeviq, anuloi lejen e ndërtimit të kompanisë „Carine“ për rregullimin e plazhit në Baošić, sepse dokumentacioni teknik nuk i respektoi kushtet e konservimit që kërkonin ruajtjen e vijës ekzistuese të bregut, dhe e ktheu lëndën në procedurë",
+      "title": "LeBron bën histori përballë djalit të tij, 76ers mposhtin Lakers 126-104 ditën e Krishtlindjes",
+      "link": "https://24-ore.com/lebron-ben-histori-perballe-djalit-te-tij-76ers-mposhtin-lakers-126-104-diten-e-krishtlindjes/",
+      "description": "Tyrese Maxey shënon 29 pikë, ndërsa LeBron James vendos rekordet e asistimeve dhe vjedhjeve në ditën e Krishtlindjes dhe luan për herë të parë kundër djalit të tij Bronny.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-25T21:36:49+00:00",
-      "dateStr": "25 Dec, 21:36",
+      "date": "2026-12-26T01:14:38+00:00",
+      "dateStr": "26 Dec, 01:14",
       "isNew": true,
-      "id": "24 41798234609"
+      "id": "24 41798247678"
     },
     {
-      "title": "Sindikata e Re e KEK-ut kërkon paga të barabarta për punëtorët e sigurisë fizike",
-      "link": "https://gazetablic.com/sindikata-e-re-e-kek-ut-kerkon-paga-te-barabarta-per-punetoret-e-sigurise-fizike/",
-      "description": "Sindikata e Re e KEK-ut ka ngritur shqetësimin për, siç e cilëson, trajtimin e pabarabartë të punëtorëve të Sigurisë Fizike, duke kërkuar rritjen e pagave, rregullimin e pauzave dhe kompensimin e punës jashtë orarit. Përmes një reagimi publik, Kryesia e Sindikatës së Re të KEK-ut ka bërë të ditur se",
-      "source": "Gazeta Blic",
-      "category": "kronike",
-      "date": "2026-12-25T21:36:15+00:00",
-      "dateStr": "25 Dec, 21:36",
+      "title": "Tatum shënon 30 pikë, Celtics shkatërrojnë Heat 131-85 ditën e Krishtlindjes",
+      "link": "https://24-ore.com/tatum-shenon-30-pike-celtics-shkaterrojne-heat-131-85-diten-e-krishtlindjes/",
+      "description": "Boston fiton për herë të 11-të radhazi në sezonin e rregullt dhe i shkakton trajnerit Erik Spoelstra humbjen e parë në ditën e Krishtlindjes pas nëntë fitoreve.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-26T01:14:32+00:00",
+      "dateStr": "26 Dec, 01:14",
       "isNew": true,
-      "id": "gaz11798234575"
+      "id": "24 51798247672"
+    },
+    {
+      "title": "Cachapa venezuelane — petulla misri të ëmbla me djathë të butë",
+      "link": "https://24-ore.com/cachapa-venezuelane-petulla-misri-te-embla-me-djathe-te-bute/",
+      "description": "Petullat e arta venezuelane me misër të freskët, të palosura mbi djathë të butë që shkrihet — të ëmbla, të ngrohta dhe gati për rreth gjysmë ore.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-26T01:14:19+00:00",
+      "dateStr": "26 Dec, 01:14",
+      "isNew": true,
+      "id": "24 61798247659"
+    },
+    {
+      "title": "Cunningham, Duren dhe Prince jashtë ndaj Bulls, Pistons pa tre lojtarë në Chicago",
+      "link": "https://24-ore.com/cunningham-duren-dhe-prince-jashte-ndaj-bulls-pistons-pa-tre-lojtare-ne-chicago/",
+      "description": "Detroit udhëton të shtunën në Chicago pa yllin e tij Cade Cunningham, pa qendrën Jalen Duren dhe pa Taurean Prince, sipas raportit fillestar të dëmtimeve.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-26T01:14:19+00:00",
+      "dateStr": "26 Dec, 01:14",
+      "isNew": true,
+      "id": "24 71798247659"
+    },
+    {
+      "title": "Japonia miraton planin 160 trilionë jenë për çipat, inteligjencën artificiale dhe robotët",
+      "link": "https://24-ore.com/japonia-miraton-planin-160-trilione-jene-per-cipat-inteligjencen-artificiale-dhe-robotet/",
+      "description": "Kabineti japonez miratoi planin pesëvjeçar të rritjes që parashikon rreth 160 trilionë jenë investime publike dhe private në 17 fusha strategjike nga prilli 2027, me pjesën më të madhe për gjysmëpërçuesit.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-26T00:28:54+00:00",
+      "dateStr": "26 Dec, 00:28",
+      "isNew": true,
+      "id": "24 81798244934"
+    },
+    {
+      "title": "Statistikat EDGE të vitit 2026: McDavid më i shpejti në akull, Gauthier mbreti i golave nga distanca e mesme",
+      "link": "https://24-ore.com/statistikat-edge-te-vitit-2026-mcdavid-me-i-shpejti-ne-akull-gauthier-mbreti-i-golave-nga-distanca-e-mesme/",
+      "description": "Stafi i fantazisë në NHL.com ka ndërtuar formacionin titullar të yjeve të statistikave të avancuara EDGE për vitin kalendarik 2026, ku Connor McDavid kryeson për shpejtësi dhe gola në zonën e rrezikut, ndërsa Ilya Sorokin prin portierët për pritjet në situata të rrezikshme.",
+      "source": "24 ORE",
+      "category": "politike",
+      "date": "2026-12-26T00:27:12+00:00",
+      "dateStr": "26 Dec, 00:27",
+      "isNew": true,
+      "id": "24 91798244832"
+    },
+    {
+      "title": "SHBA, Krishtlindje mes stuhive/ Moti i keq godet disa shtete, anulohen fluturime",
+      "link": "https://abcnews.al/shba-krishtlindje-mes-stuhive-moti-i-keq-godet-disa-shtete-anulohen-fluturime/",
+      "description": "Stuhitë e forta kanë përfshirë disa shtete të Shteteve të Bashkuara, duke shkaktuar ndërprerje të energjisë elektrike, përmbytje dhe kaos në transport, pikërisht në ditët e festimeve të Krishtlindjes. Mbi 200 mijë abonentë kanë mbetur pa energji elektrike, ndërsa mijëra fluturime janë vonuar ose anu",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-25T22:32:58+00:00",
+      "dateStr": "25 Dec, 22:32",
+      "isNew": true,
+      "id": "abc01798237978"
+    },
+    {
+      "title": "Aksident hekurdhor në Prishtinë/ Furgoni me pasagjerë i pret rrugën trenit, 11 të plagosur",
+      "link": "https://abcnews.al/aksident-hekurdhor-ne-prishtine-furgoni-me-pasagjere-i-pret-rrugen-trenit-11-te-plagosur/",
+      "description": "Një aksident i rëndë është regjistruar në Prishtinë, ku një tren është përplasur me një furgon. Si pasojë e aksidentit, 11 persona kanë mbetur të lënduar. Sipas të dhënave nga Policia e Prishtinës, ngjarja ka ndodhur rreth orës 16:00, në rrugën “Ramiz Cërnica. Rrethanat dhe shkaqet e përplasjes mbet",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-25T22:29:06+00:00",
+      "dateStr": "25 Dec, 22:29",
+      "isNew": true,
+      "id": "abc11798237746"
+    },
+    {
+      "title": "“Në 2026, Shqipëria u ndje anëtare e BE”, Çupi: Protestat, sabotim i integrimit të vendit në BE",
+      "link": "https://abcnews.al/ne-2026-shqiperia-u-ndje-anetare-e-be-cupi-protestat-sabotim-i-integrimit-te-vendit-ne-be/",
+      "description": "Analisti Frrok Çupi u ndal te zhvillimet politike të vitit 2026, duke kujtuar se vetëm katër ditë pas nisjes së hapjes së kapitujve të negociatave, shpërtheu revolucioni i dhunshëm, që sipas tij tentoi të dëmtonte Shqipërinë dhe imazhin e saj ndërkombëtar. Çupi theksoi se, pavarësisht sulmeve dhe te",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-25T22:22:33+00:00",
+      "dateStr": "25 Dec, 22:22",
+      "isNew": true,
+      "id": "abc21798237353"
+    },
+    {
+      "title": "Plagosi 36-vjeçarin dhe qëlloi me armë ndaj policisë, arrestohet 24-vjeçari në Velipojë",
+      "link": "https://abcnews.al/plagosi-36-vjecarin-dhe-qelloi-me-arme-ndaj-policise-arrestohet-24-vjecari-ne-velipoje/",
+      "description": "Është arrestuar 24-vjeçari Alfred Luma, i dyshuar si autor i plagosjes me armë zjarri të 36-vjeçarit Kristjan Gjini, mbrëmjen e sotme në fshatin Gomsiqe, në Velipojë. Pas ngjarjes, i riu u largua nga vendi i krimit, por u vu në ndjekje nga forcat “Shqiponja” dhe patrullat e Policisë. Gjatë ndjekjes,",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-25T21:58:26+00:00",
+      "dateStr": "25 Dec, 21:58",
+      "isNew": true,
+      "id": "abc31798235906"
     },
     {
       "title": "Si festohen Krishtlindjet në një vend ku janë të ndaluara? Një rrëfim nga Koreja e Veriut",
@@ -89,73 +166,7 @@
       "date": "2026-12-25T21:27:46+00:00",
       "dateStr": "25 Dec, 21:27",
       "isNew": true,
-      "id": "abc01798234066"
-    },
-    {
-      "title": "Franca pezullon pagesën online të gjobave pas rrjedhjes së miliona të dhënave, prokuroria hap hetim",
-      "link": "https://24-ore.com/franca-pezullon-pagesen-online-te-gjobave-pas-rrjedhjes-se-miliona-te-dhenave-prokuroria-hap-hetim/",
-      "description": "Detektivët e krimit kibernetik në Francë po hetojnë shkeljen e faqes që përpunon pagesat e gjobave të trafikut, pasi Ministria e Brendshme pezulloi portalin amendes.gouv.fr më 24 dhjetor. Një haker pretendon se ka publikuar të dhëna për 2.7 milionë gjoba.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-25T21:26:03+00:00",
-      "dateStr": "25 Dec, 21:26",
-      "isNew": true,
-      "id": "24 51798233963"
-    },
-    {
-      "title": "Hakerët vodhën të dhëna pagesash në një sulm kibernetik ndaj grupit italian Nexi",
-      "link": "https://24-ore.com/hakeret-vodhen-te-dhena-pagesash-ne-nje-sulm-kibernetik-ndaj-grupit-italian-nexi/",
-      "description": "Grupi italian i pagesave Nexi njoftoi se hakerët vodhën të dhëna transaksionesh pagesash, përfshirë detaje kartelash, në një incident që kompania e zbuloi më 10 dhjetor. Në një numër të kufizuar rastesh u prek edhe kodi i sigurisë CVV.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-25T21:25:40+00:00",
-      "dateStr": "25 Dec, 21:25",
-      "isNew": true,
-      "id": "24 61798233940"
-    },
-    {
-      "title": "Vodhi makinën në Tiranë dhe u përfshi i dehur në aksidentin në Elbasan, arrestohet shoferi",
-      "link": "https://24-ore.com/vodhi-makinen-ne-tirane-dhe-u-perfshi-i-dehur-ne-aksidentin-ne-elbasan-arrestohet-shoferi/",
-      "description": "Shoferi i automjetit “Golf 5” që u përfshi në aksidentin me katër automjete në Elbasan rezulton se makinën e kishte vjedhur në mesditë në Tiranë dhe ishte në kërkim nga Komisariati nr. 4.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-25T21:15:01+00:00",
-      "dateStr": "25 Dec, 21:15",
-      "isNew": true,
-      "id": "24 71798233301"
-    },
-    {
-      "title": "Lushtaku ‘godet’ Kurtin: Çdo ditë e tij në pushtet është në dëm të qytetarëve, nuk besoj se e çon mandatin deri në fund",
-      "link": "https://gazetablic.com/jlushtaku-godet-kurtin-cdo-dite-e-tij-ne-pushtet-eshte-ne-dem-te-qytetareve-nuk-besoj-se-e-con-mandatin-deri-ne-fund/",
-      "description": "Deputeti i PDK-së, Mërgim Lushtaku, i ftuar në emisionin “Blic Interview” me Astrit Gashin, ka kritikuar qeverisjen e Albin Kurtit, duke shprehur dyshime nëse kryeministri do të arrijë ta përfundojë mandatin. Lushtaku ka vlerësuar se ekzekutivi aktual është më i brishtë se asnjëherë më parë, ndërsa ",
-      "source": "Gazeta Blic",
-      "category": "kronike",
-      "date": "2026-12-25T21:14:58+00:00",
-      "dateStr": "25 Dec, 21:14",
-      "isNew": true,
-      "id": "gaz21798233298"
-    },
-    {
-      "title": "Wembanyama shënon 41 pikë, Spurs mposhtin Knicks 93-91 në rimeçin e finaleve ditën e Krishtlindjes",
-      "link": "https://24-ore.com/wembanyama-shenon-41-pike-spurs-mposhtin-knicks-93-91-ne-rimecin-e-finaleve-diten-e-krishtlindjes/",
-      "description": "Francezi shënoi 41 pikë dhe 13 kërcime në Madison Square Garden, me lojën vendimtare prej katër pikësh 1:03 para fundit, dhe San Antonio fitoi 93-91 në përballjen e parë me New York që nga finalet e qershorit.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-25T21:13:40+00:00",
-      "dateStr": "25 Dec, 21:13",
-      "isNew": true,
-      "id": "24 81798233220"
-    },
-    {
-      "title": "Të shtëna me armë zjarri në Velipojë, plagoset një 36-vjeçar",
-      "link": "https://gazetablic.com/uuute-shtena-me-arme-zjarri-ne-velipoje-plagoset-nje-36-vjecar/",
-      "description": "Të shtëna me armë zjarri janë shënuar mbrëmjen e kësaj të premteje në Velipojë. Sipas informacioneve paraprake, nga kjo ngjarje ka mbetur i plagosur në këmbë një 36-vjeçar, pas një konflikti të çastit me një 24-vjeçar. Ndërkohë, pas plagosjes, autori, i cili është Alfred Luma, 24 vjeç, është larguar",
-      "source": "Gazeta Blic",
-      "category": "kronike",
-      "date": "2026-12-25T20:57:39+00:00",
-      "dateStr": "25 Dec, 20:57",
-      "isNew": true,
-      "id": "gaz31798232259"
+      "id": "abc41798234066"
     },
     {
       "title": "Edicioni Qendror me Juli Krisafi, (25/12/2026)",
@@ -166,29 +177,7 @@
       "date": "2026-12-25T20:52:04+00:00",
       "dateStr": "25 Dec, 20:52",
       "isNew": true,
-      "id": "abc11798231924"
-    },
-    {
-      "title": "Avni Arifi: Skifteri K1 ishte fantazi e Kurtit, i duhej për t’i fituar zgjedhjet, jo për të fluturuar",
-      "link": "https://gazetablic.com/avni-arifi-skifteri-k1-ishte-fantazi-e-kurtit-i-duhej-per-ti-fituar-zgjedhjet-jo-per-te-fluturuar/",
-      "description": "Sekretari i Përgjithshëm i Aleancës, Avni Arifi, ka reaguar lidhur me dronin “Skifteri K1”, të cilin kryeministri Albin Kurti e kishte prezantuar gjatë fushatës zgjedhore si produkt të prodhuar në Kosovë. Arifi, përmes një postimi, ka thënë se prezantimi i këtij droni ishte mashtrim, pasi sipas tij,",
-      "source": "Gazeta Blic",
-      "category": "kronike",
-      "date": "2026-12-25T20:45:42+00:00",
-      "dateStr": "25 Dec, 20:45",
-      "isNew": true,
-      "id": "gaz41798231542"
-    },
-    {
-      "title": "Kane më i mirë se Yamal dhe Mbappé, më i miri në botë sipas Guardian",
-      "link": "https://24-ore.com/kane-me-i-mire-se-yamal-dhe-mbappe-me-i-miri-ne-bote-sipas-guardian/",
-      "description": "Harry Kane kryeson renditjen e lojtarëve më të mirë në botë të përpiluar nga The Guardian, duke lënë pas Lamine Yamal dhe Kylian Mbappé.",
-      "source": "24 ORE",
-      "category": "politike",
-      "date": "2026-12-25T20:43:35+00:00",
-      "dateStr": "25 Dec, 20:43",
-      "isNew": true,
-      "id": "24 91798231415"
+      "id": "abc51798231924"
     },
     {
       "title": "Sllovenia tërhiqet edhe këtë vit nga Eurovisioni, shkak kufizimet financiare",
@@ -199,7 +188,7 @@
       "date": "2026-12-25T20:42:51+00:00",
       "dateStr": "25 Dec, 20:42",
       "isNew": true,
-      "id": "abc21798231371"
+      "id": "abc61798231371"
     },
     {
       "title": "Belgjika i dhuron Ukrainës dhjetë aeroplanë F-16",
@@ -210,7 +199,7 @@
       "date": "2026-12-25T20:37:26+00:00",
       "dateStr": "25 Dec, 20:37",
       "isNew": true,
-      "id": "abc31798231046"
+      "id": "abc71798231046"
     },
     {
       "title": "Valë ekstreme e të nxehtit në Brazil! Temperaturat arrijnë 43 °C në Rio de Janeiro",
@@ -221,18 +210,7 @@
       "date": "2026-12-25T20:37:18+00:00",
       "dateStr": "25 Dec, 20:37",
       "isNew": true,
-      "id": "abc41798231038"
-    },
-    {
-      "title": "Aksidenti me një të vdekur e tre të lënduar në Mramor, Gjykata cakton 30 paraburgim për shoferin e dyshuar",
-      "link": "https://gazetablic.com/aksidenti-me-nje-te-vdekur-e-tre-te-lenduar-ne-mramor-gjykata-cakton-30-paraburgim-per-shoferin-e-dyshuar/",
-      "description": "Gjykata Themelore në Prishtinë ka caktuar 30 ditë paraburgim ndaj personit të dyshuar për aksidentin fatal të trafikut që ndodhi më 24 dhjetor në fshatin Mramor të Prishtinës. Sipas njoftimit të Policisë, aksidenti ka ndodhur rreth orës 11:00, ndërsa në të kanë qenë të përfshira tri automjete. Si pa",
-      "source": "Gazeta Blic",
-      "category": "kronike",
-      "date": "2026-12-25T20:30:15+00:00",
-      "dateStr": "25 Dec, 20:30",
-      "isNew": true,
-      "id": "gaz51798230615"
+      "id": "abc81798231038"
     },
     {
       "title": "“Të drejta për bletët”, Italia bëhet pararendëse e një lëvizjeje të re mjedisore në Evropë",
@@ -243,95 +221,7 @@
       "date": "2026-12-25T20:21:14+00:00",
       "dateStr": "25 Dec, 20:21",
       "isNew": true,
-      "id": "abc51798230074"
-    },
-    {
-      "title": "Presidentja Shiroka-Pula më 29 dhjetor do t’i adresohet Kuvendit me fjalim",
-      "link": "https://gazetablic.com/presidentja-shiroka-pula-me-29-dhjetor-do-ti-adresohet-kuvendit-me-fjalim/",
-      "description": "Presidentja e Kosovës, Justina Shiroka-Pula, më 29 dhjetor do të mbajë adresimin e saj vjetor para deputetëve në Kuvendin e Kosovës. Ky do të jetë fjalimi i parë i saj para Parlamentit që nga zgjedhja në krye të shtetit. Në këtë adresim pritet që presidentja të paraqesë qëndrimet dhe mesazhet e saj ",
-      "source": "Gazeta Blic",
-      "category": "kronike",
-      "date": "2026-12-25T20:17:07+00:00",
-      "dateStr": "25 Dec, 20:17",
-      "isNew": true,
-      "id": "gaz61798229827"
-    },
-    {
-      "title": "Velipojë/ Plagoset me armë zjarri 36-vjeçari, autori në kërkim nga policia",
-      "link": "https://abcnews.al/velipoje-plagoset-me-arme-zjarri-36-vjecari-autori-ne-kerkim-nga-policia/",
-      "description": "Një 36-vjeçar është plagosur me armë zjarri në këmbë mbrëmjen e sotme në fshatin Gomsiqe, në Velipojë. Ngjarja ka ndodhur rreth orës 20:30, kur gjatë një konflikti të çastit, dyshohet se 24-vjeçari Alfred Luma, ka qëlluar me armë zjarri ndaj 36-vjeçarit Kristjan Gjini. I plagosuri është jashtë rrezi",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-25T20:14:04+00:00",
-      "dateStr": "25 Dec, 20:14",
-      "isNew": true,
-      "id": "abc61798229644"
-    },
-    {
-      "title": "Ahmeti e mbron Haradinajn për sulmin ndaj Zybës: E njoh qe 35 vite, pa ia bë ujin mullar, se bën veprimin",
-      "link": "https://gazetablic.com/ahmeti-e-mbron-haradinajn-per-sulmin-ndaj-zybes-e-njoh-qe-35-vite-pa-ia-be-ujin-mullar-se-ben-veprimin/",
-      "description": "Kryetari i BDI-së, Ali Ahmeti i ka dalë në mbrotje deputetit të Aleancës, Ramush Haradinajt i cili e goditi me shuplakë deputetin e VV-së, Sali Zybën. “E njoh qe 35 vite, pa ia bë ujin mullar, se bën veprimin”, tha Ahmeti për Noval Media. Kujtojmë se javën e kaluar, Haradinaj goditi me shuplakë depu",
-      "source": "Gazeta Blic",
-      "category": "kronike",
-      "date": "2026-12-25T20:03:59+00:00",
-      "dateStr": "25 Dec, 20:03",
-      "isNew": true,
-      "id": "gaz71798229039"
-    },
-    {
-      "title": "Aksident me vdekje në Cërrik",
-      "link": "https://abcnews.al/aksident-me-vdekje-ne-cerrik-2/",
-      "description": "Një aksident i rëndë rrugor është regjistruar në fshatin Shtepanj të Cërrikut, në vendin e quajtur Parku i Hidrocentralit, ku një automjet tip Audi, ka dalë nga rruga. Si pasojë e aksidentit, drejtuesi i automjetit, Ledio Xhika, 22 vjeç, banues në Tiranë, është transportuar në Spitalin e Elbasanit n",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-25T20:01:20+00:00",
-      "dateStr": "25 Dec, 20:01",
-      "isNew": true,
-      "id": "abc71798228880"
-    },
-    {
-      "title": "Putin nënshkruan dekretin/ 286 mijë të rinj rusë thirren në shërbim të detyrueshëm ushtarak",
-      "link": "https://abcnews.al/putin-nenshkruan-dekretin-286-mije-te-rinj-ruse-thirren-ne-sherbim-te-detyrueshem-ushtarak/",
-      "description": "Presidenti rus Vladimir Putin nënshkroi të premten një dekret që urdhëron rekrutimin e 286,000 qytetarëve të moshës 18-30 vjeç për shërbim të detyrueshëm ushtarak në vitin 2027, ndërsa lufta në Ukrainë vazhdon. Sipas dekretit, rekrutimi ushtarak do të zgjasë nga 1 janari deri më 31 dhjetor 2027, duk",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-25T19:54:25+00:00",
-      "dateStr": "25 Dec, 19:54",
-      "isNew": true,
-      "id": "abc81798228465"
-    },
-    {
-      "title": "Sulm kibernetik në Japoni, rrezikohen të dhënat personale të 300 mijë qytetarëve",
-      "link": "https://abcnews.al/sulm-kibernetik-ne-japoni-rrezikohen-te-dhenat-personale-te-300-mije-qytetareve/",
-      "description": "Të dhënat personale të rreth 300 mijë personave në Japoni mund të jenë ekspozuar pas një sulmi kibernetik ndaj portalit kryesor të shërbimeve publike të vendit, i cili përdoret për deklaratat tatimore dhe procedura të tjera administrative. Autoritetet japoneze bënë të ditur se portali “Mynaportal”, ",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-25T19:52:56+00:00",
-      "dateStr": "25 Dec, 19:52",
-      "isNew": true,
-      "id": "abc91798228376"
-    },
-    {
-      "title": "Aksidenti mes trenit dhe veturës në Prishtinë, 10 persona lirohen nga QKUK-ja, një vazhdon trajtimin në Ortopedi",
-      "link": "https://gazetablic.com/aksidenti-mes-trenit-dhe-vetures-ne-prishtine-10-persona-lirohen-nga-qkuk-ja-nje-vazhdon-trajtimin-ne-ortopedi/",
-      "description": "11 persona të lënduar nga aksidenti mes një treni dhe një veture në Prishtinë janë pranuar në Klinikën Emergjente të Qendrës Klinike Universitare të Kosovës (QKUK). Zyra për Media e Shërbimit Spitalor Klinik dhe Universitar të Kosovës (SHSKUK) ka bërë të ditur se pas ekzaminimeve shëndetësore, 10 pa",
-      "source": "Gazeta Blic",
-      "category": "kronike",
-      "date": "2026-12-25T19:47:38+00:00",
-      "dateStr": "25 Dec, 19:47",
-      "isNew": true,
-      "id": "gaz81798228058"
-    },
-    {
-      "title": "OPTA trondit me parashikimin për vitin 2027: Barcelona dhe Real Madridi në finalen e Champions-it, United rrezikon rënien nga Premier Liga",
-      "link": "https://gazetablic.com/opta-trondit-me-parashikimin-per-vitin-2027-barcelona-dhe-real-madridi-ne-finalen-e-champions-it-united-rrezikon-renien-nga-premier-liga/",
-      "description": "Viti 2027 në futboll mund të rezervojë surpriza të mëdha. Një prej tyre është finalja e Ligës së Kampionëve mes Barcelonës dhe Realit të Madridit. Ky është parashikimi i çmendur i superkompjuterit OPTA për Champions-in. Ecuria pozitive që kanë pasur ekipet i projekton ato në finalen e madhe të Madri",
-      "source": "Gazeta Blic",
-      "category": "kronike",
-      "date": "2026-12-25T19:43:23+00:00",
-      "dateStr": "25 Dec, 19:43",
-      "isNew": true,
-      "id": "gaz91798227803"
+      "id": "abc91798230074"
     },
     {
       "title": "Në Mardin të Turqisë nis edicioni i katërt i Festivalit Ndërkombëtar të Filmit “Mardin Film Festivali Telkari Odulleri”",
