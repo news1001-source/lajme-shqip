@@ -1,117 +1,194 @@
 {
-  "lastUpdated": "2026-12-26T01:59:46.656969+00:00",
+  "lastUpdated": "2026-12-26T08:28:30.807493+00:00",
   "totalSources": 3,
   "totalNews": 30,
   "news": [
     {
-      "title": "Zjarr i madh në magazinën e OB Streem në Aspropyrgos: tymi aktivizoi alarmin 112, pa të lënduar",
-      "link": "https://24-ore.com/zjarr-i-madh-ne-magazinen-e-ob-streem-ne-aspropyrgos-tymi-aktivizoi-alarmin-112-pa-te-lenduar/",
-      "description": "Zjarri që shpërtheu pasditen e 24 dhjetorit në magazinën frigoriferike të kompanisë logjistike u vu nën kontroll vonë në mbrëmje; 42 zjarrfikës me 10 automjete operuan në vendngjarje, ndërsa banorëve iu kërkua të mbyllnin dyer e dritare.",
+      "title": "Kina përshpejton rregullat për të dhënat e trajnimit të inteligjencës artificiale",
+      "link": "https://24-ore.com/kina-pershpejton-rregullat-per-te-dhenat-e-trajnimit-te-inteligjences-artificiale/",
+      "description": "Administrata Kombëtare e të Dhënave njoftoi në konferencën vjetore në Pekin se do të përshpejtojë rregullat që mbështesin përdorimin e ligjshëm të të dhënave për trajnimin dhe funksionimin e modeleve të inteligjencës artificiale, përmes projekteve pilot.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-26T01:46:34+00:00",
-      "dateStr": "26 Dec, 01:46",
+      "date": "2026-12-26T08:26:41+00:00",
+      "dateStr": "26 Dec, 08:26",
       "isNew": true,
-      "id": "24 01798249594"
+      "id": "24 01798273601"
     },
     {
-      "title": "Strehimoret për fëmijët migrantë të pashoqëruar në Greqi rrezikojnë mbylljen në fund të vitit",
-      "link": "https://24-ore.com/strehimoret-per-femijet-migrante-te-pashoqeruar-ne-greqi-rrezikojne-mbylljen-ne-fund-te-vitit/",
-      "description": "Dhjetë nga 52 qendrat e akomodimit mbeten jashtë financimit për vitin 2027: tetë strehimore që funksionojnë, me nga 25–30 fëmijë secila, u njoftuan vetëm shtatë ditë para se t'u mbarojnë fondet.",
+      "title": "Mauderer: Gjermania është përfituesja më e madhe e euros, 25 vjet pas futjes së kartëmonedhave",
+      "link": "https://24-ore.com/mauderer-gjermania-eshte-perfituesja-me-e-madhe-e-euros-25-vjet-pas-futjes-se-kartemonedhave/",
+      "description": "Në prag të 25-vjetorit të futjes së kartëmonedhave dhe monedhave euro, zëvendëspresidentja e Bundesbank-ut, Sabine Mauderer, tha se Gjermania ka përfituar më shumë se çdo vend tjetër nga monedha e përbashkët, ndërsa 82 për qind e gjermanëve mendojnë se euroja ia ka vlejtur.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-26T01:46:26+00:00",
-      "dateStr": "26 Dec, 01:46",
+      "date": "2026-12-26T08:25:21+00:00",
+      "dateStr": "26 Dec, 08:25",
       "isNew": true,
-      "id": "24 11798249586"
+      "id": "24 11798273521"
     },
     {
-      "title": "Gjendet i gjallë në Bogetiq 34-vjeçari i zhdukur nga Nikshiqi, dyshohet se ra nga një shkëmb",
-      "link": "https://24-ore.com/gjendet-i-gjalle-ne-bogetiq-34-vjecari-i-zhdukur-nga-nikshiqi-dyshohet-se-ra-nga-nje-shkemb/",
-      "description": "Millosh Bulajiqi, zhdukja e të cilit u denoncua një ditë më parë, u gjet i gjallë pasditen e sotme në një terren të vështirë pranë Glava Zetës; me lëndime të rënda në këmbë, ai u nxor pas orësh nga zjarrfikësit-shpëtimtarë të Nikshiqit dhe iu dorëzua urgjencës mjekësore.",
+      "title": "Hubig mbron ndalimin e kandidimit për të dënuarit për nxitje urrejtjeje, AfD e quan masë kundër opozitës",
+      "link": "https://24-ore.com/hubig-mbron-ndalimin-e-kandidimit-per-te-denuarit-per-nxitje-urrejtjeje-afd-e-quan-mase-kunder-opozites/",
+      "description": "Ministrja gjermane e Drejtësisë, Stefanie Hubig, mbrojti projektligjin që u heq për deri në pesë vjet të drejtën e kandidimit në parlament personave të dënuar me të paktën një vit burg për nxitje urrejtjeje. AfD e kundërshton ashpër masën.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-26T01:36:32+00:00",
-      "dateStr": "26 Dec, 01:36",
+      "date": "2026-12-26T08:25:02+00:00",
+      "dateStr": "26 Dec, 08:25",
       "isNew": true,
-      "id": "24 21798248992"
+      "id": "24 21798273502"
     },
     {
-      "title": "Çelësi i nënshkrimit të Adoptium rrjedh në logjet publike të GitHub, listimi i Temurin 17 u nënshkrua me çelësin e vërtetë",
-      "link": "https://24-ore.com/celesi-i-nenshkrimit-te-adoptium-rrjedh-ne-logjet-publike-te-github-listimi-i-temurin-17-u-nenshkrua-me-celesin-e-vertete/",
-      "description": "Dy llogari bot të komprometuara publikuan sekretet e projektit Eclipse Adoptium në logjet e GitHub Actions dhe çelësi i rrjedhur u përdor për të nënshkruar një listim shkarkimi të ndryshuar të Temurin 17; projekti konfirmoi incidentin, ndërroi sekretet dhe mori API-në offline.",
+      "title": "Delegacion i lartë irakian mbërrin në Teheran për bisedime mbi zhvillimet rajonale",
+      "link": "https://24-ore.com/delegacion-i-larte-irakian-mberrin-ne-teheran-per-bisedime-mbi-zhvillimet-rajonale/",
+      "description": "Një delegacion i lartë irakian, ku bëjnë pjesë kreu i Organizatës Badr, Hadi al-Amiri, dhe kryetari i Forcave të Mobilizimit Popullor, Falih al-Fayyadh, mbërriti në Teheran për bisedime me zyrtarë të lartë iranianë mbi zhvillimet rajonale dhe marrëdhëniet mes dy vendeve.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-26T01:28:36+00:00",
-      "dateStr": "26 Dec, 01:28",
+      "date": "2026-12-26T08:21:01+00:00",
+      "dateStr": "26 Dec, 08:21",
       "isNew": true,
-      "id": "24 31798248516"
+      "id": "24 31798273261"
     },
     {
-      "title": "LeBron bën histori përballë djalit të tij, 76ers mposhtin Lakers 126-104 ditën e Krishtlindjes",
-      "link": "https://24-ore.com/lebron-ben-histori-perballe-djalit-te-tij-76ers-mposhtin-lakers-126-104-diten-e-krishtlindjes/",
-      "description": "Tyrese Maxey shënon 29 pikë, ndërsa LeBron James vendos rekordet e asistimeve dhe vjedhjeve në ditën e Krishtlindjes dhe luan për herë të parë kundër djalit të tij Bronny.",
+      "title": "E rëndë në Gjirokastër, zjarri shkrumbon banesën, 70-vjeçari gjendet i pajetë në katin e dytë të pallatit",
+      "link": "https://24-ore.com/e-rende-ne-gjirokaster-zjarri-shkrumbon-banesen-70-vjecari-gjendet-i-pajete-ne-katin-e-dyte-te-pallatit/",
+      "description": "Një zjarr ka përfshirë një banesë në katin e dytë të një pallati në lagjen “Pllakë” në Gjirokastër. Brenda banesës, zjarrfikësit gjetën pa shenja jete një 70-vjeçar me inicialet K.H.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-26T01:14:38+00:00",
-      "dateStr": "26 Dec, 01:14",
+      "date": "2026-12-26T08:19:51+00:00",
+      "dateStr": "26 Dec, 08:19",
       "isNew": true,
-      "id": "24 41798247678"
+      "id": "24 41798273191"
     },
     {
-      "title": "Tatum shënon 30 pikë, Celtics shkatërrojnë Heat 131-85 ditën e Krishtlindjes",
-      "link": "https://24-ore.com/tatum-shenon-30-pike-celtics-shkaterrojne-heat-131-85-diten-e-krishtlindjes/",
-      "description": "Boston fiton për herë të 11-të radhazi në sezonin e rregullt dhe i shkakton trajnerit Erik Spoelstra humbjen e parë në ditën e Krishtlindjes pas nëntë fitoreve.",
+      "title": "Tragjedi në Gjirokastër, banesa shkrumbohet nga flakët, gjendet i pajetë 70-vjeçari",
+      "link": "https://24-ore.com/tragjedi-ne-gjirokaster-banesa-shkrumbohet-nga-flaket-gjendet-i-pajete-70-vjecari/",
+      "description": "Një 70-vjeçar me inicialet K.H. është gjetur pa shenja jete në banesën e tij në lagjen “Pllakë” të Gjirokastrës, pasi apartamenti në katin e dytë, në zonën e njohur si Blloku i Furrave, u përfshi nga flakët gjatë natës.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-26T01:14:32+00:00",
-      "dateStr": "26 Dec, 01:14",
+      "date": "2026-12-26T08:07:05+00:00",
+      "dateStr": "26 Dec, 08:07",
       "isNew": true,
-      "id": "24 51798247672"
+      "id": "24 51798272425"
     },
     {
-      "title": "Cachapa venezuelane — petulla misri të ëmbla me djathë të butë",
-      "link": "https://24-ore.com/cachapa-venezuelane-petulla-misri-te-embla-me-djathe-te-bute/",
-      "description": "Petullat e arta venezuelane me misër të freskët, të palosura mbi djathë të butë që shkrihet — të ëmbla, të ngrohta dhe gati për rreth gjysmë ore.",
+      "title": "„Nuk kam asgjë me të, por…” – Ndreu: Përjashtimi i Spiropalit prodhoi efekte antiparti, kritikat bëhen kur je në detyrë",
+      "link": "https://24-ore.com/nuk-kam-asgje-me-te-por-ndreu-perjashtimi-i-spiropalit-prodhoi-efekte-antiparti-kritikat-behen-kur-je-ne-detyre/",
+      "description": "Kryebashkiaku i Lezhës, Pjerin Ndreu, thotë se përjashtimi i Elisa Spiropalit erdhi pas efekteve antiparti të kritikave të saj dhe se kritikat ndaj partisë dhe qeverisë duhen bërë kur je në detyrë, jo pas largimit.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-26T01:14:19+00:00",
-      "dateStr": "26 Dec, 01:14",
+      "date": "2026-12-26T08:04:08+00:00",
+      "dateStr": "26 Dec, 08:04",
       "isNew": true,
-      "id": "24 61798247659"
+      "id": "24 61798272248"
     },
     {
-      "title": "Cunningham, Duren dhe Prince jashtë ndaj Bulls, Pistons pa tre lojtarë në Chicago",
-      "link": "https://24-ore.com/cunningham-duren-dhe-prince-jashte-ndaj-bulls-pistons-pa-tre-lojtare-ne-chicago/",
-      "description": "Detroit udhëton të shtunën në Chicago pa yllin e tij Cade Cunningham, pa qendrën Jalen Duren dhe pa Taurean Prince, sipas raportit fillestar të dëmtimeve.",
+      "title": "Alarm në Psihiko për një çantë të dyshimtë në rrugën Parnithos, e vuri re një shpërndarës",
+      "link": "https://24-ore.com/alarm-ne-psihiko-per-nje-cante-te-dyshimte-ne-rrugen-parnithos-e-vuri-re-nje-shperndares/",
+      "description": "Një çantë shpërndarjeje ushqimi, e lënë në një pikë që ngjalli dyshime, mobilizoi policinë në Psihiko të Athinës; rruga Parnithos u bllokua nga kryqëzimi me rrugën Tsakona.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-26T01:14:19+00:00",
-      "dateStr": "26 Dec, 01:14",
+      "date": "2026-12-26T08:02:59+00:00",
+      "dateStr": "26 Dec, 08:02",
       "isNew": true,
-      "id": "24 71798247659"
+      "id": "24 71798272179"
     },
     {
-      "title": "Japonia miraton planin 160 trilionë jenë për çipat, inteligjencën artificiale dhe robotët",
-      "link": "https://24-ore.com/japonia-miraton-planin-160-trilione-jene-per-cipat-inteligjencen-artificiale-dhe-robotet/",
-      "description": "Kabineti japonez miratoi planin pesëvjeçar të rritjes që parashikon rreth 160 trilionë jenë investime publike dhe private në 17 fusha strategjike nga prilli 2027, me pjesën më të madhe për gjysmëpërçuesit.",
+      "title": "Selanik: 19-vjeçari në gjendje të rëndë në spital, makina e tij u përplas në një shtyllë",
+      "link": "https://24-ore.com/selanik-19-vjecari-ne-gjendje-te-rende-ne-spital-makina-e-tij-u-perplas-ne-nje-shtylle/",
+      "description": "Aksidenti i rëndë ndodhi në agim në Panorama të Selanikut; zjarrfikësit nxorën të riun e bllokuar në automjet dhe ai u dërgua në spitalin AHEPA, ku po trajtohet në gjendje të rëndë.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-26T00:28:54+00:00",
-      "dateStr": "26 Dec, 00:28",
+      "date": "2026-12-26T08:02:54+00:00",
+      "dateStr": "26 Dec, 08:02",
       "isNew": true,
-      "id": "24 81798244934"
+      "id": "24 81798272174"
     },
     {
-      "title": "Statistikat EDGE të vitit 2026: McDavid më i shpejti në akull, Gauthier mbreti i golave nga distanca e mesme",
-      "link": "https://24-ore.com/statistikat-edge-te-vitit-2026-mcdavid-me-i-shpejti-ne-akull-gauthier-mbreti-i-golave-nga-distanca-e-mesme/",
-      "description": "Stafi i fantazisë në NHL.com ka ndërtuar formacionin titullar të yjeve të statistikave të avancuara EDGE për vitin kalendarik 2026, ku Connor McDavid kryeson për shpejtësi dhe gola në zonën e rrezikut, ndërsa Ilya Sorokin prin portierët për pritjet në situata të rrezikshme.",
+      "title": "Evia: lumenjtë dalin nga shtrati, përmbyten rrugë dhe ishulli ndahet sërish në dysh",
+      "link": "https://24-ore.com/evia-lumenjte-dalin-nga-shtrati-permbyten-rruge-dhe-ishulli-ndahet-serish-ne-dysh/",
+      "description": "Moti i keq godet Evinë Veriore: lumenjtë dalin nga shtrati, ndërpritet qarkullimi nga Prokopi drejt veriut dhe mbyllen disa akse rrugore, ndërsa banorët thirren të shmangin lëvizjet.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-26T00:27:12+00:00",
-      "dateStr": "26 Dec, 00:27",
+      "date": "2026-12-26T08:02:44+00:00",
+      "dateStr": "26 Dec, 08:02",
       "isNew": true,
-      "id": "24 91798244832"
+      "id": "24 91798272164"
+    },
+    {
+      "title": "Koreja e Jugut nis ndërtimin e nëndetëses me energji bërthamore, synon të forcojë mbrojtjen ndaj Koresë së Veriut",
+      "link": "https://abcnews.al/koreja-e-jugut-nis-ndertimin-e-nendeteses-me-energji-berthamore-synon-te-forcoje-mbrojtjen-ndaj-korese-se-veriut/",
+      "description": "Koreja e Jugut ka nisur procesin për ndërtimin e nëndetëses së saj të parë me energji bërthamore, në një përpjekje për të forcuar kapacitetet ushtarake detare përballë kërcënimit në rritje nga Koreja e Veriut. Lajmin e bëri të ditur presidenti i Koresë së Jugut, Lee Jae-myung, i cili deklaroi se pro",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-26T08:00:36+00:00",
+      "dateStr": "26 Dec, 08:00",
+      "isNew": true,
+      "id": "abc01798272036"
+    },
+    {
+      "title": "Tragjedi në Itali, humbin jetën nga asfiksia tre anëtarët e një familjeje, mes tyre një fëmijë 8-vjeçar",
+      "link": "https://abcnews.al/tragjedi-ne-itali-humbin-jeten-nga-asfiksia-tre-anetaret-e-nje-familjeje-mes-tyre-nje-femije-8-vjecar/",
+      "description": "Një tragjedi e rëndë ka tronditur zonën e Cagliarit në Sardenjë të Italisë, ku tre anëtarë të së njëjtës familje, babai, nëna dhe djali i tyre 8-vjeçar, kanë humbur jetën si pasojë e një zjarri në banesën e tyre. Ngjarja ndodhi gjatë natës. Sipas mediave italiane, zjarri dyshohet se është shkaktuar ",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-26T08:00:31+00:00",
+      "dateStr": "26 Dec, 08:00",
+      "isNew": true,
+      "id": "abc11798272031"
+    },
+    {
+      "title": "Rama me grupin negociator: Objektivi, mbyllja e negociatave me BE-në deri në vitin 2027!",
+      "link": "https://abcnews.al/rama-me-grupin-negociator-objektivi-mbyllja-e-negociatave-me-be-ne-deri-ne-vitin-2027/",
+      "description": "Kryeministri Edi Rama ka ndarë në rrjetet sociale pamje nga takimi i mirënjohjes me grupin negociator të Shqipërisë për anëtarësimin në Bashkimin Europian. Përmes një postimi në Facebook, kreu i qeverisë thekson se ekipi negociator është tashmë i angazhuar drejt objektivit historik të vitit 2027, që",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-26T07:55:07+00:00",
+      "dateStr": "26 Dec, 07:55",
+      "isNew": true,
+      "id": "abc21798271707"
+    },
+    {
+      "title": "Rriten tensionet SHBA-Kubë, lëvizje të pazakonta ushtarake pranë ishullit, Havana shton përgatitjet mbrojtëse",
+      "link": "https://abcnews.al/rriten-tensionet-shba-kube-levizje-te-pazakonta-ushtarake-prane-ishullit-havana-shton-pergatitjet-mbrojtese/",
+      "description": "Tensionet mes Shteteve të Bashkuara dhe Kubës po rriten, ndërsa lëvizjet e fundit të forcave ushtarake amerikane pranë ishullit kanë shtuar shqetësimet për një përshkallëzim të mundshëm të situatës. Sipas raportimeve, të paktën 19 avionë amerikanë për furnizim me karburant në ajër janë nisur drejt F",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-26T07:49:34+00:00",
+      "dateStr": "26 Dec, 07:49",
+      "isNew": true,
+      "id": "abc31798271374"
+    },
+    {
+      "title": "Rusia godet Kievin me raketa balistike pas përfundimit të armëpushimit të Krishtlindjeve",
+      "link": "https://abcnews.al/rusia-godet-kievin-me-raketa-balistike-pas-perfundimit-te-armepushimit-te-krishtlindjeve/",
+      "description": "Rusia ka sulmuar me raketa balistike kryeqytetin ukrainas, Kiev, gjatë natës mes të premtes dhe të shtunës, pak pas përfundimit të armëpushimit të Krishtlindjeve, duke rikthyer përshkallëzimin e luftimeve në Ukrainë. Sipas raportimeve, shpërthime të fuqishme u dëgjuan në kryeqytetin ukrainas rreth m",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-26T07:25:49+00:00",
+      "dateStr": "26 Dec, 07:25",
+      "isNew": true,
+      "id": "abc41798269949"
+    },
+    {
+      "title": "Mot i kthjellët me vranësira të pakta në veri e lindje",
+      "link": "https://abcnews.al/mot-i-kthjellet-me-vranesira-te-pakta-ne-veri-e-lindje/",
+      "description": "Vendi ynë ditën e shtunë pritet të ndikohet nga kushte atmosferike të qëndrueshme. Moti parashikohet kryesisht kthjellët, ndërsa vranësirat të pakta deri mesatare në relievet malore në veri e lindje. Era me drejtim kryesor veri-verilindje me shpejtësi mesatare 7 m/s, ndërsa përgjatë vijës bregdetare",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-26T07:15:46+00:00",
+      "dateStr": "26 Dec, 07:15",
+      "isNew": true,
+      "id": "abc51798269346"
+    },
+    {
+      "title": "Horoskopi, zbuloni parashikimin e yjeve për shenjën tuaj",
+      "link": "https://abcnews.al/horoskopi-zbuloni-parashikimin-e-yjeve-per-shenjen-tuaj-225/",
+      "description": "Dashi Planetët do e favorizojnë gjatë gjithë kohës sot jetën tuaj në çift dhe ju jeni për t’u ndier si nëpër ëndrra. Çdo moment do të jetë i veçantë dhe të dy do t’i shprehni ndjenjat pa fund. Beqarët do të realizojnë disa takime, por asnjëri prej tyre nuk do të jetë ashtu si e [...]Read More...",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-26T07:00:47+00:00",
+      "dateStr": "26 Dec, 07:00",
+      "isNew": true,
+      "id": "abc61798268447"
     },
     {
       "title": "SHBA, Krishtlindje mes stuhive/ Moti i keq godet disa shtete, anulohen fluturime",
@@ -122,7 +199,7 @@
       "date": "2026-12-25T22:32:58+00:00",
       "dateStr": "25 Dec, 22:32",
       "isNew": true,
-      "id": "abc01798237978"
+      "id": "abc71798237978"
     },
     {
       "title": "Aksident hekurdhor në Prishtinë/ Furgoni me pasagjerë i pret rrugën trenit, 11 të plagosur",
@@ -133,7 +210,7 @@
       "date": "2026-12-25T22:29:06+00:00",
       "dateStr": "25 Dec, 22:29",
       "isNew": true,
-      "id": "abc11798237746"
+      "id": "abc81798237746"
     },
     {
       "title": "“Në 2026, Shqipëria u ndje anëtare e BE”, Çupi: Protestat, sabotim i integrimit të vendit në BE",
@@ -144,84 +221,7 @@
       "date": "2026-12-25T22:22:33+00:00",
       "dateStr": "25 Dec, 22:22",
       "isNew": true,
-      "id": "abc21798237353"
-    },
-    {
-      "title": "Plagosi 36-vjeçarin dhe qëlloi me armë ndaj policisë, arrestohet 24-vjeçari në Velipojë",
-      "link": "https://abcnews.al/plagosi-36-vjecarin-dhe-qelloi-me-arme-ndaj-policise-arrestohet-24-vjecari-ne-velipoje/",
-      "description": "Është arrestuar 24-vjeçari Alfred Luma, i dyshuar si autor i plagosjes me armë zjarri të 36-vjeçarit Kristjan Gjini, mbrëmjen e sotme në fshatin Gomsiqe, në Velipojë. Pas ngjarjes, i riu u largua nga vendi i krimit, por u vu në ndjekje nga forcat “Shqiponja” dhe patrullat e Policisë. Gjatë ndjekjes,",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-25T21:58:26+00:00",
-      "dateStr": "25 Dec, 21:58",
-      "isNew": true,
-      "id": "abc31798235906"
-    },
-    {
-      "title": "Si festohen Krishtlindjet në një vend ku janë të ndaluara? Një rrëfim nga Koreja e Veriut",
-      "link": "https://abcnews.al/si-festohen-krishtlindjet-ne-nje-vend-ku-jane-te-ndaluara-nje-rrefim-nga-koreja-e-veriut/",
-      "description": "Prej një dekade, festimi i Krishtlindjeve është i ndaluar në Korenë e Veriut, megjithatë disa qytetarë vazhdojnë të ruajnë traditat festive, pavarësisht rrezikut të ndëshkimeve të rënda nga autoritetet. Sipas Daily Star, udhëheqësi i Koresë së Veriut, Kim Jong-un, ndaloi festimin e Krishtlindjeve në",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-25T21:27:46+00:00",
-      "dateStr": "25 Dec, 21:27",
-      "isNew": true,
-      "id": "abc41798234066"
-    },
-    {
-      "title": "Edicioni Qendror me Juli Krisafi, (25/12/2026)",
-      "link": "https://abcnews.al/edicioni-qendror-me-juli-krisafi-25-12-2026/",
-      "description": "[...]Read More...",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-25T20:52:04+00:00",
-      "dateStr": "25 Dec, 20:52",
-      "isNew": true,
-      "id": "abc51798231924"
-    },
-    {
-      "title": "Sllovenia tërhiqet edhe këtë vit nga Eurovisioni, shkak kufizimet financiare",
-      "link": "https://abcnews.al/sllovenia-terhiqet-edhe-kete-vit-nga-eurovisioni-shkak-kufizimet-financiare/",
-      "description": "Sllovenia nuk do të marrë pjesë në edicionin e vitit të ardhshëm të Festivalit të Këngës në Eurovision për shkak të “kufizimeve financiare”. Edhe pse Sllovenia bojkotoi Eurovision 2026 për shkak të pjesëmarrjes së Izraelit dhe asaj që e quajti “mungesë transparence të rregullave të votimit”, transme",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-25T20:42:51+00:00",
-      "dateStr": "25 Dec, 20:42",
-      "isNew": true,
-      "id": "abc61798231371"
-    },
-    {
-      "title": "Belgjika i dhuron Ukrainës dhjetë aeroplanë F-16",
-      "link": "https://abcnews.al/belgjika-i-dhuron-ukraines-dhjete-aeroplane-f-16/",
-      "description": "Belgjika ka nënshkruar marrëveshjen për dorëzimin e 10 aeroplanëve luftarakë F-16 për Ukrainën, duke konkretizuar zotimin e saj për të ndihmuar Kievin në luftën kundër agresionit rus. Marrëveshja u bë e ditur nga ministri belg i Mbrojtjes, Theo Francken, i cili e cilësoi këtë vendim si një kontribut",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-25T20:37:26+00:00",
-      "dateStr": "25 Dec, 20:37",
-      "isNew": true,
-      "id": "abc71798231046"
-    },
-    {
-      "title": "Valë ekstreme e të nxehtit në Brazil! Temperaturat arrijnë 43 °C në Rio de Janeiro",
-      "link": "https://abcnews.al/vale-ekstreme-e-te-nxehtit-ne-brazil-temperaturat-arrijne-43-c-ne-rio-de-janeiro/",
-      "description": "Një valë ekstreme e të nxehtit po prek Brazilin, ku temperaturat arritën 43 gradë Celsius në Rio de Janeiro të enjten. Autoritetet kanë shpallur nivelin maksimal të alarmit dhe kanë marrë masa për të mbrojtur popullsinë. Vala e të nxehtit po prek 15 nga 27 shtetet e Brazilit. Temperaturat janë tashm",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-25T20:37:18+00:00",
-      "dateStr": "25 Dec, 20:37",
-      "isNew": true,
-      "id": "abc81798231038"
-    },
-    {
-      "title": "“Të drejta për bletët”, Italia bëhet pararendëse e një lëvizjeje të re mjedisore në Evropë",
-      "link": "https://abcnews.al/te-drejta-per-bletet-italia-behet-pararendese-e-nje-levizjeje-te-re-mjedisore-ne-evrope/",
-      "description": "Italia pritet të bëhet vendi i parë në Evropë që njeh zyrtarisht të drejtat ekologjike të bletëve, duke shënuar një hap të rëndësishëm në përpjekjet ndërkombëtare për mbrojtjen e tyre. Nisma historike është marrë nga komuna Sant’Angelo Limosano, e cila ka vetëm disa qindra banorë. Këshilli komunal p",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-25T20:21:14+00:00",
-      "dateStr": "25 Dec, 20:21",
-      "isNew": true,
-      "id": "abc91798230074"
+      "id": "abc91798237353"
     },
     {
       "title": "Në Mardin të Turqisë nis edicioni i katërt i Festivalit Ndërkombëtar të Filmit “Mardin Film Festivali Telkari Odulleri”",
