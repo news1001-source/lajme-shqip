@@ -1,117 +1,194 @@
 {
-  "lastUpdated": "2026-12-30T01:08:34.945433+00:00",
+  "lastUpdated": "2026-12-30T08:56:16.055980+00:00",
   "totalSources": 3,
   "totalNews": 30,
   "news": [
     {
-      "title": "Ushtria e Kubës: Qindra tanke sovjetike dhe 1,2 milion milicë, por pushtimi tokësor shihet i pamundur së shpejti",
-      "link": "https://24-ore.com/ushtria-kubes-tanke-sovjetike-milici-csis-pushtimi/",
-      "description": "Sipas të dhënave të CSIS të përmbledhura nga New York Post, Kuba ka 45.000–50.000 ushtarë aktivë, rreth 40.000 rezervistë dhe një milici territoriale prej rreth 1,15 milion anëtarësh, 200–400 tanke të epokës sovjetike dhe një forcë ajrore pothuajse të shuar; ekspertët e shohin pushtimin tokësor të p",
+      "title": "Spahiu: Nga 1 janari nis funksionimi i Institutit Kombëtar Onkologjik, trajtim i standardizuar për pacientët",
+      "link": "https://24-ore.com/spahiu-nga-1-janari-nis-funksionimi-i-institutit-kombetar-onkologjik-trajtim-i-standardizuar-per-pacientet/",
+      "description": "Ministrja e Shëndetësisë Klodiana Spahiu prezantoi prioritetet e vitit 2027: Instituti Kombëtar Onkologjik nis funksionimin më 1 janar, PET-Scan do të jetë së shpejti i disponueshëm dhe në fillim të janarit nis puna për Spitalin Rajonal të Korçës.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-30T00:52:29+00:00",
-      "dateStr": "30 Dec, 00:52",
+      "date": "2026-12-30T08:52:23+00:00",
+      "dateStr": "30 Dec, 08:52",
       "isNew": true,
-      "id": "24 01798591949"
+      "id": "24 01798620743"
     },
     {
-      "title": "Eksperti i armëve Palmer Luckey: Dronët e Kubës mund të arrijnë lehtësisht SHBA-në, vë bast 1 milion dollarë",
-      "link": "https://24-ore.com/palmer-luckey-dronet-kubes-arrijne-shba-bast-1-milion/",
-      "description": "Bashkëthemeluesi i Anduril, Palmer Luckey, kundërshtoi analizën e ekspertëve të cituar nga The New York Times se dronët kubanë kishin rreze të kufizuar veprimi: sipas tij, edhe droni tregtar kinez Skywalker X8 prej rreth 200 dollarësh mund të mbajë një kokë luftarake ARS-57 për më shumë se 200 milje",
+      "title": "Mijëra amerikanë mund të jenë bllokuar në Kubë pas sulmeve, organizatat e shpëtimit hapin kërkesat për evakuim",
+      "link": "https://24-ore.com/mijera-amerikane-bllokuar-kube-sulmet-evakuim/",
+      "description": "Mijëra shtetas amerikanë mendohet se kanë mbetur të bllokuar në Kubë pas anulimit të fluturimeve drejt dhe nga Havana, siç njofton CNN: organizata Project DYNAMO vlerëson se mund të jenë nga 5.000 deri në 12.000, organizatat e shpëtimit kanë hapur kërkesat e evakuimit dhe Departamenti i Shtetit ka n",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-30T00:52:25+00:00",
-      "dateStr": "30 Dec, 00:52",
+      "date": "2026-12-30T08:50:57+00:00",
+      "dateStr": "30 Dec, 08:50",
       "isNew": true,
-      "id": "24 11798591945"
+      "id": "24 11798620657"
     },
     {
-      "title": "Demokratët e Dhomës synojnë votimin më 5 janar për të ndaluar sulme të tjera të Trump ndaj Kubës",
-      "link": "https://24-ore.com/demokratet-dhoma-votim-5-janar-fuqite-e-luftes-kuba-meeks/",
-      "description": "Demokratët e Dhomës së Përfaqësuesve planifikojnë votimin më 5 janar të një rezolute të përbashkët me Senatin për fuqitë e luftës, që do t'i ndalonte presidentit Donald Trump veprime të tjera ushtarake ndaj Kubës pa miratimin e Kongresit; kongresmeni Gregory Meeks tha se pret që masa të kalojë, por ",
+      "title": "Trump: Kuba mund të ketë siguruar nga Irani teknologjinë ushtarake",
+      "link": "https://24-ore.com/trump-kuba-mund-te-kete-siguruar-nga-irani-teknologjine-ushtarake/",
+      "description": "Presidenti amerikan Donald Trump deklaroi në takimin „Mburoja e Amerikave“ në Florida se Kuba mund të ketë siguruar nga Irani një pjesë të teknologjisë së saj ushtarake, pa paraqitur prova për pretendimin.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-30T00:52:22+00:00",
-      "dateStr": "30 Dec, 00:52",
+      "date": "2026-12-30T08:43:32+00:00",
+      "dateStr": "30 Dec, 08:43",
       "isNew": true,
-      "id": "24 21798591942"
+      "id": "24 21798620212"
     },
     {
-      "title": "Waltz në Këshillin e Sigurimit: Katër gjëra duhet të bëjë Kuba që të hiqet embargoja amerikane",
-      "link": "https://24-ore.com/waltz-kater-kushte-heqja-embargos-kuba-keshilli-sigurimit/",
-      "description": "Ambasadori amerikan në OKB, Mike Waltz, renditi të martën në Këshillin e Sigurimit katër kushtet që ligji amerikan i kërkon Kubës për heqjen e embargos: veprimtari e lirë politike, lirimin e të burgosurve politikë, tërheqjen e shërbimeve shtypëse të sigurisë dhe zotimin për zgjedhje të lira e të nde",
+      "title": "Pentagoni: Kina po rrit kapacitetet ushtarake për një pushtim të mundshëm të Tajvanit",
+      "link": "https://24-ore.com/pentagoni-kina-po-rrit-kapacitetet-ushtarake-per-nje-pushtim-te-mundshem-te-tajvanit/",
+      "description": "Një vlerësim i ri i Pentagonit thotë se Kina po forcon kapacitetet ushtarake për një pushtim të mundshëm të Tajvanit dhe se shpenzimet e saj reale ushtarake për vitin 2025 arritën në 324 deri në 402 miliardë dollarë.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-30T00:52:20+00:00",
-      "dateStr": "30 Dec, 00:52",
+      "date": "2026-12-30T08:43:19+00:00",
+      "dateStr": "30 Dec, 08:43",
       "isNew": true,
-      "id": "24 31798591940"
+      "id": "24 31798620199"
     },
     {
-      "title": "Rregullatori amerikan zgjeron hetimin për dorezat e dyerve të Tesla-s në 3.7 milionë automjete",
-      "link": "https://24-ore.com/rregullatori-amerikan-zgjeron-hetimin-per-dorezat-e-dyerve-te-tesla-s-ne-3-7-milione-automjete/",
-      "description": "NHTSA e ngriti hetimin në analizë inxhinierike: 34 ankesa për doreza që nuk funksionojnë, 29 prej tyre me pretendime se udhëtarë mbetën të bllokuar, në një hap që mund t'i paraprijë një kërkese për tërheqje.",
+      "title": "Netanyahu refuzon të lirojë rezidencën shtetërore për pasardhësin Eisenkot",
+      "link": "https://24-ore.com/netanyahu-refuzon-te-liroje-rezidencen-shteterore-per-pasardhesin-eisenkot/",
+      "description": "Ish-kryeministri izraelit Benjamin Netanyahu refuzon të lirojë apartamentin në pronësi të shtetit në Kuds, duke vonuar zhvendosjen e pasardhësit të tij, kryeministrit Gadi Eisenkot.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-30T00:28:20+00:00",
-      "dateStr": "30 Dec, 00:28",
+      "date": "2026-12-30T08:43:04+00:00",
+      "dateStr": "30 Dec, 08:43",
       "isNew": true,
-      "id": "24 41798590500"
+      "id": "24 41798620184"
     },
     {
-      "title": "Botërori i Juniorëve, Dita 4: Kvasnicka vendos në kohën shtesë për SHBA-në ndaj Finlandës, Nestrasil udhëheq Çekinë ndaj Zvicrës",
-      "link": "https://24-ore.com/boterori-i-junioreve-dita-4-kvasnicka-vendos-ne-kohen-shtese-per-shba-ne-ndaj-finlandes-nestrasil-udheheq-cekine-ndaj-zvicres/",
-      "description": "Shtetet e Bashkuara mundin Finlandën 2-1 në kohën shtesë dhe marrin kryesimin e Grupit A, ndërsa Çekia mbetet e pamposhtur me fitoren 4-1 ndaj Zvicrës, me dy gola të Vaclav Nestrasil dhe 17 pritje të portierit të Red Wings, Michal Orsulak.",
+      "title": "Dy të vdekur dhe tre të lënduar në aksidentin pranë Urës së Kovinit, në rrugën anësore të Smederevës",
+      "link": "https://24-ore.com/dy-te-vdekur-dhe-tre-te-lenduar-ne-aksidentin-prane-ures-se-kovinit-ne-rrugen-anesore-te-smedereves/",
+      "description": "Dy burra humbën jetën në vendngjarje dhe tre persona të tjerë u lënduan, njëri prej tyre rëndë, kur një automjet doli nga rruga gjatë natës në rrugën anësore të Smederevës, pranë Urës së Kovinit, njoftoi RTS-ja. Shoferi, mes të lënduarve të lehtë, u ndalua nga policia, ndërsa shkaku i aksidentit po ",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-30T00:26:06+00:00",
-      "dateStr": "30 Dec, 00:26",
+      "date": "2026-12-30T08:40:37+00:00",
+      "dateStr": "30 Dec, 08:40",
       "isNew": true,
-      "id": "24 51798590366"
+      "id": "24 51798620037"
     },
     {
-      "title": "Franca krijon njësi policore në Normandi për të ndaluar gomonet taksi në det",
-      "link": "https://24-ore.com/franca-krijon-njesi-policore-ne-normandi-per-te-ndaluar-gomonet-taksi-ne-det/",
-      "description": "Franca do të ngrejë një njësi të specializuar policore me bazë në Normandi për të ndaluar në det gomonet taksi që marrin migrantë nga plazhet e izoluara, njoftoi Ministria e Brendshme britanike. Masa e zgjeron goditjen nga Kaleja dhe Dunkirku drejt perëndimit, ndërsa mbërritjet me gomone në Britani ",
+      "title": "Katër aksidente gjatë natës në Beograd: pesë të lënduar, një 29-vjeçar në gjendje të rëndë",
+      "link": "https://24-ore.com/kater-aksidente-gjate-nates-ne-beograd-pese-te-lenduar-nje-29-vjecar-ne-gjendje-te-rende/",
+      "description": "Pesë persona u lënduan, njëri prej tyre rëndë, në katër aksidente të veçanta trafiku që ndodhën gjatë natës në Beograd, njoftoi Ndihma e Shpejtë për agjencinë Tanjug. 29-vjeçari i lënduar rëndë në Ugrinovc u dërgua në Qendrën Urgjente të Qendrës Klinike Universitare të Serbisë.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-30T00:24:03+00:00",
-      "dateStr": "30 Dec, 00:24",
+      "date": "2026-12-30T08:38:57+00:00",
+      "dateStr": "30 Dec, 08:38",
       "isNew": true,
-      "id": "24 61798590243"
+      "id": "24 61798619937"
     },
     {
-      "title": "Huthi-t kërkojnë evakuimin e menjëhershëm të shtatë porteve saudite në Detin e Kuq dhe paralajmërojnë kompanitë e anijeve",
-      "link": "https://24-ore.com/huthi-t-kerkojne-evakuimin-e-menjehershem-te-shtate-porteve-saudite-ne-detin-e-kuq-dhe-paralajmerojne-kompanite-e-anijeve/",
-      "description": "Qendra e Koordinimit të Operacioneve Humanitare e drejtuar nga Huthi-t u bëri thirrje kompanive ndërkombëtare të transportit detar të anulojnë udhëtimet drejt porteve saudite në Detin e Kuq, duke paralajmëruar se anijet që nuk binden mund të shënjestrohen.",
+      "title": "Ngërç në formimin e qeverisë së Serbisë: dështoi modaliteti i shpejtë për zgjedhjen e ministrave, Bakiç thotë se vendimin e marrin deputetët",
+      "link": "https://24-ore.com/ngerc-ne-formimin-e-qeverise-se-serbise-deshtoi-modaliteti-i-shpejte-per-zgjedhjen-e-ministrave-bakic-thote-se-vendimin-e-marrin-deputetet/",
+      "description": "Formimi i qeverisë së re të Serbisë ka ngecur te mënyra e zgjedhjes së ministrave: modaliteti që parashikonte votimin e kabinetit deri më 13 janar u rrëzua me 13 vota pro dhe 21 kundër, ndërsa edhe propozimi i dytë, më i ngadaltë, rrezikon të njëjtin fat. Kreu i grupit parlamentar të Listës Studento",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-30T00:21:14+00:00",
-      "dateStr": "30 Dec, 00:21",
+      "date": "2026-12-30T08:38:50+00:00",
+      "dateStr": "30 Dec, 08:38",
       "isNew": true,
-      "id": "24 71798590074"
+      "id": "24 71798619930"
     },
     {
-      "title": "Rusia godet Kievin me raketa balistike pak orë para armëpushimit të Vitit të Ri, tre të plagosur",
-      "link": "https://24-ore.com/rusia-godet-kievin-me-raketa-balistike-pak-ore-para-armepushimit-te-vitit-te-ri-tre-te-plagosur/",
-      "description": "Katër shpërthime raketash balistike tronditën Kievin rreth orës 00:15 të 30 dhjetorit, duke goditur një ndërtesë të shërbimeve sociale në rrethin Dniprovskyi dhe duke plagosur tre persona, vetëm disa orë para fillimit të armëpushimit të Vitit të Ri.",
+      "title": "Shpërthim me tritol në hotelin e vëllait të Vangjush Dakos në Durrës",
+      "link": "https://24-ore.com/shperthim-me-tritol-ne-hotelin-e-vellait-te-vangjush-dakos-ne-durres/",
+      "description": "Një shpërthim me lëndë plasëse tronditi mbrëmjen e së martës zonën e Shkëmbit të Kavajës në Durrës; objekt i sulmit ka qenë hoteli në pronësi të Edi Dakos, vëllait të ish-kryebashkiakut Vangjush Dako.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-30T00:14:29+00:00",
-      "dateStr": "30 Dec, 00:14",
+      "date": "2026-12-30T08:35:40+00:00",
+      "dateStr": "30 Dec, 08:35",
       "isNew": true,
-      "id": "24 81798589669"
+      "id": "24 81798619740"
     },
     {
-      "title": "Aeroporti i Miamit paralajmëron vonesa dhe anulime për Karaibet pas sulmeve amerikane ndaj Kubës",
-      "link": "https://24-ore.com/aeroporti-miamit-paralajmeron-vonesa-anulime-karaibe-kuba/",
-      "description": "Aeroporti Ndërkombëtar i Miamit paralajmëroi të martën se pasagjerët drejt dhe nga Karaibet mund të përballen me vonesa ose anulime, pasi sulmet amerikane ndaj Kubës ndalën trafikun ajror në hapësirën e ishullit dhe linjat si American Airlines anuluan fluturimet deri më 1 janar.",
+      "title": "35 vjet nga sulmi i parë ndaj familjes Jashari në Prekaz",
+      "link": "https://24-ore.com/35-vjet-nga-sulmi-i-pare-ndaj-familjes-jashari-ne-prekaz/",
+      "description": "Më 30 dhjetor 1991, forcat policore serbe ndërmorën sulmin e parë ndaj familjes Jashari në Prekaz të Skenderajt, një ngjarje që shënoi historinë e rezistencës shqiptare për lirinë e Kosovës.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2026-12-29T23:50:12+00:00",
-      "dateStr": "29 Dec, 23:50",
+      "date": "2026-12-30T08:35:24+00:00",
+      "dateStr": "30 Dec, 08:35",
       "isNew": true,
-      "id": "24 91798588212"
+      "id": "24 91798619724"
+    },
+    {
+      "title": "Ora e Njëmbëdhjetë me Erisa Koxhaj, (29/12/2026)",
+      "link": "https://abcnews.al/ora-e-njembedhjete-me-erisa-koxhaj-29-12-2026/",
+      "description": "[...]Read More...",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-30T08:28:14+00:00",
+      "dateStr": "30 Dec, 08:28",
+      "isNew": true,
+      "id": "abc01798619294"
+    },
+    {
+      "title": "Përplasen dy aeroplanë luftarakë amerikanë F-16 në Arizona",
+      "link": "https://abcnews.al/perplasen-dy-aeroplane-luftarake-amerikane-f-16-ne-arizona/",
+      "description": "Dy aeroplanë luftarakë F-16 të Gardës Kombëtare të Arizonës janë përplasur të martën në pistën e Aeroportit Ndërkombëtar të Tucsonit, pas së cilës ka shpërthyer zjarr. Sipas informacioneve të para, të cilat ende nuk janë konfirmuar zyrtarisht, të dy pilotët kanë arritur të dalin nga aeroplanët. Plat",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-30T08:20:18+00:00",
+      "dateStr": "30 Dec, 08:20",
+      "isNew": true,
+      "id": "abc11798618818"
+    },
+    {
+      "title": "Rusia godet Kievin me raketa balistike pak orë para armëpushimit të Vitit të Ri, një viktimë",
+      "link": "https://abcnews.al/rusia-godet-kievin-me-raketa-balistike-pak-ore-para-armepushimit-te-vitit-te-ri-nje-viktime/",
+      "description": "Rusia ka sulmuar civilët në Ukrainë me raketa balistike dhe dronë, pak para hyrjes në fuqi të armëpushimit për Vitin e Ri. Si pasojë e sulmeve, një person ka humbur jetën dhe katër të tjerë janë plagosur. Presidenti ukrainas, Volodymyr Zelensky, kishte paralajmëruar për rrezikun e një sulmi masiv ru",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-30T08:07:48+00:00",
+      "dateStr": "30 Dec, 08:07",
+      "isNew": true,
+      "id": "abc21798618068"
+    },
+    {
+      "title": "“Populli kubanez të zgjedhë udhëheqësit e tij”/ Marco Rubio: SHBA nuk kërkon sundim mbi Kubën",
+      "link": "https://abcnews.al/populli-kubanez-te-zgjedhe-udheheqesit-e-tij-marco-rubio-shba-nuk-kerkon-sundim-mbi-kuben/",
+      "description": "Sekretari amerikan i Shtetit Marco Rubio deklaroi qëllimi përfundimtar në Kubë shkon përtej eliminimit të armëve të vendit që dyshohet se përfaqësojnë një kërcënim për SHBA-në, duke thënë se &#8220;në fund të fundit&#8221; administrata dëshiron demokraci për popullin kubanez. “Ajo që duam është një ",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-30T07:49:11+00:00",
+      "dateStr": "30 Dec, 07:49",
+      "isNew": true,
+      "id": "abc31798616951"
+    },
+    {
+      "title": "Pse sulmi i SHBA-së ndaj Kubës nuk do të ketë të njëjtin efekt si sulmi i saj ndaj Venezuelës",
+      "link": "https://abcnews.al/pse-sulmi-i-shba-se-ndaj-kubes-nuk-do-te-kete-te-njejtin-efekt-si-sulmi-i-saj-ndaj-venezueles/",
+      "description": "Sulmet e SHBA-së ndaj Kubës në orët e para të mëngjesit të së hënës shkaktuan një ndjesi déjà vu në Venezuelë. Operacioni kundër Kubës, në të cilin u goditën një strukturë ushtarake dhe një kantier detar në Havana, erdhi pothuajse saktësisht një vit pasi forcat amerikane bastisën kryeqytetin e Venez",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-30T07:36:36+00:00",
+      "dateStr": "30 Dec, 07:36",
+      "isNew": true,
+      "id": "abc41798616196"
+    },
+    {
+      "title": "Trump: Irani mund të ketë furnizuar me armë Kubën",
+      "link": "https://abcnews.al/trump-irani-mund-te-kete-furnizuar-me-arme-kuben/",
+      "description": "Donald Trump ka sugjeruar se Irani mund të ketë furnizuar disa nga armët që u shënjestruan në sulmet ajrore të SHBA-së kundër Kubës. Duke kërkuar të justifikojë bombardimin e së hënës të një kantieri detar në Havanë, pasi SHBA-të u përballën me kritika të ashpra në OKB, presidenti amerikan tha se ek",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-30T07:23:02+00:00",
+      "dateStr": "30 Dec, 07:23",
+      "isNew": true,
+      "id": "abc51798615382"
+    },
+    {
+      "title": "Horoskopi 30 dhjetor 2026, zbuloni parashikimet e yjeve",
+      "link": "https://abcnews.al/horoskopi-30-dhjetor-2026-zbuloni-parashikimet-e-yjeve/",
+      "description": "Dashi Në punë, situatat mund të ndërlikohen më shumë se zakonisht, veçanërisht nëse kushtet ndryshojnë në çastin e fundit ose ju tërhiqet vëmendja për një vonesë. Përpiquni të qëndroni të qetë. Hëna sjell një zgjim të këndshëm në dashuri dhe një mbrëmje në harmoni me partnerin. Demi Ju pret një ditë",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2026-12-30T07:10:05+00:00",
+      "dateStr": "30 Dec, 07:10",
+      "isNew": true,
+      "id": "abc61798614605"
     },
     {
       "title": "Biznesi dhe qytetarët kundër dhunës/ Bledar Kurti: Protesta prodhoi vetëm dhunë, opozita nuk pati mbështetje!",
@@ -122,7 +199,7 @@
       "date": "2026-12-29T22:35:15+00:00",
       "dateStr": "29 Dec, 22:35",
       "isNew": true,
-      "id": "abc01798583715"
+      "id": "abc71798583715"
     },
     {
       "title": "Ofendoi Uzunin, karton të kuq Mziut/ Demokrati fyeu yllin kuqezi, mori pjesë në Asamblenë e PS në Berat",
@@ -133,7 +210,7 @@
       "date": "2026-12-29T22:27:56+00:00",
       "dateStr": "29 Dec, 22:27",
       "isNew": true,
-      "id": "abc11798583276"
+      "id": "abc81798583276"
     },
     {
       "title": "Rama në Fier: Fitojmë 4 bashkitë! Kryeministri mbyll turin e reflektimeve nga kryeqyteti i socialistëve",
@@ -144,84 +221,7 @@
       "date": "2026-12-29T22:14:24+00:00",
       "dateStr": "29 Dec, 22:14",
       "isNew": true,
-      "id": "abc21798582464"
-    },
-    {
-      "title": "“Toka Jonë” me Xhoana Çallaku, (29/10/2026)",
-      "link": "https://abcnews.al/toka-jone-me-xhoana-callaku-29-10-2026/",
-      "description": "[...]Read More...",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-29T21:55:49+00:00",
-      "dateStr": "29 Dec, 21:55",
-      "isNew": true,
-      "id": "abc31798581349"
-    },
-    {
-      "title": "Vera dhe tradita e festave/ E kuqe apo e bardhë, çfarë preferojnë shqiptarët?",
-      "link": "https://abcnews.al/vera-dhe-tradita-e-festave-e-kuqe-apo-e-bardhe-cfare-preferojne-shqiptaret/",
-      "description": "&#8220;Edhe këtë herë do të udhëtojmë përmes traditës, shijeve dhe njerëzve që i japin vlerë tokës shqiptare. Në këtë puntatë do të ndalemi te vera dhe bakllavaja, dy produkte të dashura që shoqërojnë festat, gëzimet dhe momentet tona më të bukura. Do të zbulojmë më shumë rreth kultivimit të rrushit",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-29T21:50:48+00:00",
-      "dateStr": "29 Dec, 21:50",
-      "isNew": true,
-      "id": "abc41798581048"
-    },
-    {
-      "title": "Tensionet SHBA-Kubë/ Vatikani rikthen në vëmendje rolin e tij si ndërmjetësues mes dy vendeve",
-      "link": "https://abcnews.al/tensionet-shba-kube-vatikani-rikthen-ne-vemendje-rolin-e-tij-si-ndermjetesues-mes-dy-vendeve/",
-      "description": "Vatikani ka theksuar rolin e tij në lehtësimin e dialogut mes Kubës dhe SHBA-së, duke kujtuar përpjekjet e mëparshme diplomatike dhe nismat e vazhdueshme humanitare mes tensioneve të ripërtërira ndërmjet dy vendeve. Siç raporton Vatican News, presidenti i atëhershëm amerikan, Barack Obama dhe presid",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-29T21:49:36+00:00",
-      "dateStr": "29 Dec, 21:49",
-      "isNew": true,
-      "id": "abc51798580976"
-    },
-    {
-      "title": "Sulm kibernetik ndaj bankës J&T në Sllovaki, hakerat vjedhin 1.3 milionë euro nga llogaritë e 51 klientëve",
-      "link": "https://abcnews.al/sulm-kibernetik-ndaj-bankes-jt-ne-sllovaki-hakerat-vjedhin-1-3-milione-euro-nga-llogarite-e-51-klienteve/",
-      "description": "Një sulm i rëndë kibernetik ka goditur bankën J&#038;T në Sllovaki, ku hakerat kanë arritur të depërtojnë në llogaritë bankare të klientëve dhe të tërheqin rreth 1.3 milionë euro. Sipas mediave sllovake, incidenti ka prekur gjithsej 51 klientë, ndërsa lajmi është konfirmuar edhe nga një përfaqësues ",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-29T21:42:33+00:00",
-      "dateStr": "29 Dec, 21:42",
-      "isNew": true,
-      "id": "abc61798580553"
-    },
-    {
-      "title": "Sulmet ruse në Zaporizhia, të paktën 4 të vrarë dhe 9 të plagosur në Ukrainë",
-      "link": "https://abcnews.al/sulmet-ruse-ne-zaporizhia-te-pakten-4-te-vrare-dhe-9-te-plagosur-ne-ukraine/",
-      "description": "Të paktën katër persona kanë humbur jetën dhe nëntë të tjerë janë plagosur si pasojë e sulmeve ajrore ruse në qytetin e Zaporizhias, në Ukrainë. Bilanci është bërë i ditur nga autoritetet lokale, të cilat raportojnë se mes viktimave është edhe një grua 70-vjeçare, e cila u gjet e pajetë nën rrënojat",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-29T21:00:34+00:00",
-      "dateStr": "29 Dec, 21:00",
-      "isNew": true,
-      "id": "abc71798578034"
-    },
-    {
-      "title": "Sulmi i SHBA ndaj Kubës/ Koloneli: U shkel karta e OKB-së! Gazetari: Po funksionon ‘ligji i të fortit’",
-      "link": "https://abcnews.al/sulmi-i-shba-ndaj-kubes-gjenerali-u-shkel-karta-e-okb-se-gazetari-po-funksionon-ligji-i-te-fortit/",
-      "description": "Sulmi i Shteteve të Bashkuara të Amerikës dhe Kubës është diskutuar në emisionin “War Report” në ABC News, ku koloneli Dede Prenga dhe gazetari Egon Loli kanë ndarë qëndrimet e tyre mbi zhvillimet dhe ndikimin e tyre në rendin ndërkombëtar. Koloneli Dede Prenga e konsideroi situatën delikate, duke t",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-29T20:29:23+00:00",
-      "dateStr": "29 Dec, 20:29",
-      "isNew": true,
-      "id": "abc81798576163"
-    },
-    {
-      "title": "Pas 181 vitesh, Lindt merr vendimin e papritur që habit punonjësit",
-      "link": "https://abcnews.al/2391618-2/",
-      "description": "Kompania e njohur zvicerane e çokollatave Lindt po përballet me një nga periudhat më të vështira të historisë së saj, e ndikuar nga rritja e kostove të kakaos, rënia e shitjeve dhe pakënaqësia e konsumatorëve për çmimet e larta. Për herë të parë në 181 vite aktivitet, kompania ka vendosur të anulojë",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2026-12-29T20:25:24+00:00",
-      "dateStr": "29 Dec, 20:25",
-      "isNew": true,
-      "id": "abc91798575924"
+      "id": "abc91798582464"
     },
     {
       "title": "Në Mardin të Turqisë nis edicioni i katërt i Festivalit Ndërkombëtar të Filmit “Mardin Film Festivali Telkari Odulleri”",
