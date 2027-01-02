@@ -1,117 +1,128 @@
 {
-  "lastUpdated": "2027-01-01T23:11:22.825302+00:00",
+  "lastUpdated": "2027-01-02T04:39:01.667406+00:00",
   "totalSources": 3,
   "totalNews": 30,
   "news": [
     {
-      "title": "Përgjimet në Greqi: Lidhja Helenike për të Drejtat e Njeriut dënon ndërhyrjen e Mitsotakisit, e quan goditje për shtetin e së drejtës",
-      "link": "https://24-ore.com/pergjimet-ne-greqi-lidhja-helenike-per-te-drejtat-e-njeriut-denon-nderhyrjen-e-mitsotakisit-e-quan-goditje-per-shtetin-e-se-drejtes/",
-      "description": "Në një demokraci kushtetuese nuk i takon kryeministrit t'i tregojë drejtësisë kufijtë e hetimit të saj, thekson Lidhja, duke i kërkuar qeverisë të respektojë ndarjen e pushteteve",
+      "title": "Re koronale me shpejtësi 813 kilometra në sekondë niset nga Dielli drejt Tokës, mbërritja pritet më 4 janar",
+      "link": "https://24-ore.com/re-koronale-me-shpejtesi-813-kilometra-ne-sekonde-niset-nga-dielli-drejt-tokes-mberritja-pritet-me-4-janar/",
+      "description": "Një ejeksion koronal i masës u regjistrua më 2 janar në orën 00:24 UTC nga rajoni aktiv 4602 i Diellit, pas një shpërthimi C8.5; modelet e NASA-s e vendosin Tokën brenda trajektores, por mbërritja dhe forca e stuhisë së mundshme gjeomagnetike mbeten parashikime ende të pamatura.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2027-01-01T23:03:29+00:00",
-      "dateStr": "01 Jan, 23:03",
+      "date": "2027-01-02T04:28:50+00:00",
+      "dateStr": "02 Jan, 04:28",
       "isNew": true,
-      "id": "24 01798844609"
+      "id": "24 01798864130"
     },
     {
-      "title": "Zjarr në një apartament në Pire, flakët vihen nën kontroll: një grua me probleme në frymëmarrje dërgohet në spital",
-      "link": "https://24-ore.com/zjarr-ne-nje-apartament-ne-pire-flaket-vihen-nen-kontroll-nje-grua-me-probleme-ne-frymemarrje-dergohet-ne-spital/",
-      "description": "Zjarri shpërtheu pasditen e Vitit të Ri në një apartament të katit të katërt në rrugën Mesologjiu në Pire; në shuarje morën pjesë 15 zjarrfikës me katër automjete",
+      "title": "NHLPA paraqet ankesë në mbrojtje të Kucherov pas pezullimit pa pagesë nga Lightning",
+      "link": "https://24-ore.com/nhlpa-paraqet-ankese-ne-mbrojtje-te-kucherov-pas-pezullimit-pa-pagese-nga-lightning/",
+      "description": "Shoqata e Lojtarëve të NHL-së paraqiti të premten një ankesë në emër të Nikita Kucherov, pasi Tampa Bay Lightning e pezulloi MVP-në në fuqi për një kohë të pacaktuar dhe pa pagesë, ndërsa lojtari kërkon shkëmbim.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2027-01-01T23:03:16+00:00",
-      "dateStr": "01 Jan, 23:03",
+      "date": "2027-01-02T04:26:57+00:00",
+      "dateStr": "02 Jan, 04:26",
       "isNew": true,
-      "id": "24 11798844596"
+      "id": "24 11798864017"
     },
     {
-      "title": "Shtëpia e Bardhë citon sondazhin: 57 për qind e amerikanëve mbështesin sulmet e kufizuara ajrore ndaj Kubës",
-      "link": "https://24-ore.com/shtepia-e-bardhe-sondazhi-57-per-qind-sulmet-kube/",
-      "description": "Në njoftimin e publikuar më 1 janar, Shtëpia e Bardhë thotë se 82 për qind duan që SHBA-ja të pengojë kundërshtarët të përdorin Kubën për sisteme armësh që mund të arrijnë qytetet amerikane dhe 65 për qind kundërshtojnë zhvillimin e dronëve sulmues nga Kuba.",
+      "title": "Hughes shënon dy herë dhe jep një asistim, Wild fitojnë 5-2 në Pittsburgh",
+      "link": "https://24-ore.com/hughes-shenon-dy-here-dhe-jep-nje-asistim-wild-fitojne-5-2-ne-pittsburgh/",
+      "description": "Quinn Hughes udhëhoqi Minnesota Wild me dy gola dhe një asistim në fitoren 5-2 ndaj Pittsburgh Penguins, ndërsa Erik Karlsson luajti ndeshjen e 1.200-të në NHL dhe Evgeni Malkin mungoi pas një takimi të humbur të ekipit.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2027-01-01T22:49:44+00:00",
-      "dateStr": "01 Jan, 22:49",
+      "date": "2027-01-02T04:26:47+00:00",
+      "dateStr": "02 Jan, 04:26",
       "isNew": true,
-      "id": "24 21798843784"
+      "id": "24 21798864007"
     },
     {
-      "title": "Pentagoni zhvendos pajisje sulmuese për një raund të dytë të mundshëm sulmesh ndaj Kubës, raporton WSJ",
-      "link": "https://24-ore.com/pentagoni-zhvendos-pajisje-sulmuese-raund-i-dyte-kube-wsj/",
-      "description": "Sipas zyrtarëve amerikanë të cituar nga The Wall Street Journal, Trump nuk ka marrë ende vendim përfundimtar dhe kërkon hapësirë për diplomaci, ndërsa Uashingtoni ka ripërsëritur kërkesat ndaj Havanës dhe u ka ofruar ekzil disa figurave të regjimit.",
+      "title": "VDA kërkon që subvencioni për makinat elektrike të varet nga data e blerjes, jo nga regjistrimi",
+      "link": "https://24-ore.com/vda-kerkon-qe-subvencioni-per-makinat-elektrike-te-varet-nga-data-e-blerjes-jo-nga-regjistrimi/",
+      "description": "Shoqata gjermane e industrisë së automobilave thotë se e drejta për mbështetje duhet të vendoset kur blihet automjeti, për shkak të afateve të gjata të dorëzimit; skema aktuale jep nga 1.500 deri në 6.000 euro dhe financohet me 3 miliardë euro deri në vitin 2029.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2027-01-01T22:49:39+00:00",
-      "dateStr": "01 Jan, 22:49",
+      "date": "2027-01-02T04:26:00+00:00",
+      "dateStr": "02 Jan, 04:26",
       "isNew": true,
-      "id": "24 31798843779"
+      "id": "24 31798863960"
     },
     {
-      "title": "Djalit 10-vjeçar nga Bori i shpërthen fishekzjarri në dorë, dërgohet me urgjencë në Qendrën Klinike të Nishit",
-      "link": "https://24-ore.com/djalit-10-vjecar-nga-bori-i-shperthen-fishekzjarri-ne-dore-dergohet-me-urgjence-ne-qendren-klinike-te-nishit/",
-      "description": "Një djalë 10-vjeçar nga Bori pësoi lëndime në dorën e majtë dhe në të gjithë gishtat pasi një mjet piroteknik i shpërtheu në dorë; ai u dërgua në Qendrën Klinike të Nishit, ku lëndimi kërkon ndërhyrje urgjente kirurgjikale.",
+      "title": "VDA kërkon reforma strukturore, 66 për qind e kompanive gjermane të automobilave kanë shtyrë ose zhvendosur investimet në vend",
+      "link": "https://24-ore.com/vda-kerkon-reforma-strukturore-66-per-qind-e-kompanive-gjermane-te-automobilave-kane-shtyre-ose-zhvendosur-investimet-ne-vend/",
+      "description": "Presidentja e shoqatës së industrisë së automobilave, Hildegard Müller, kërkon kosto më të ulëta energjie dhe pune, më pak burokraci dhe fleksibilitet në rregullat e motorëve, ndërsa anketimi i VDA-së tregon se 54 për qind e kompanive po shkurtojnë fuqinë punëtore në Gjermani.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2027-01-01T22:41:38+00:00",
-      "dateStr": "01 Jan, 22:41",
+      "date": "2027-01-02T04:25:49+00:00",
+      "dateStr": "02 Jan, 04:25",
       "isNew": true,
-      "id": "24 41798843298"
+      "id": "24 41798863949"
     },
     {
-      "title": "Rryma u rikthye për shumicën e përdoruesve në Novi Sad, punimet në nënstacionin Novi Sad 4 vazhdojnë ende",
-      "link": "https://24-ore.com/rryma-u-rikthye-per-shumicen-e-perdoruesve-ne-novi-sad-punimet-ne-nenstacionin-novi-sad-4-vazhdojne-ende/",
-      "description": "Elektrodistribucija e Serbisë njoftoi mbrëmjen e 1 janarit se furnizimi me energji elektrike u normalizua për numrin më të madh të përdoruesve të prekur nga defektet në dy nënstacionet e Novi Sadit, ndërsa pjesa e mbetur do të furnizohet nga një drejtim tjetër.",
+      "title": "Gjermania nis portofolin digjital d-you, identiteti në telefon bëhet vullnetar nga 2 janari",
+      "link": "https://24-ore.com/gjermania-nis-portofolin-digjital-d-you-identiteti-ne-telefon-behet-vullnetar-nga-2-janari/",
+      "description": "Aplikacioni shtetëror d-you u bë i disponueshëm të shtunën, më 2 janar, dhe lejon ruajtjen e identitetit digjital në telefon, por funksionet do të shtohen gradualisht dhe shqetësimet për sigurinë mbeten nën shqyrtim.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2027-01-01T22:41:23+00:00",
-      "dateStr": "01 Jan, 22:41",
+      "date": "2027-01-02T04:25:39+00:00",
+      "dateStr": "02 Jan, 04:25",
       "isNew": true,
-      "id": "24 51798843283"
+      "id": "24 51798863939"
     },
     {
-      "title": "Sindikatat paralajmërojnë Burnham-in: ndërprerjet e energjisë këtë dimër mund t’i kushtojnë planin dhjetëvjeçar",
-      "link": "https://24-ore.com/sindikatat-paralajmerojne-burnham-in-nderprerjet-e-energjise-kete-dimer-mund-ti-kushtojne-planin-dhjetevjecar/",
-      "description": "Drejtuesit e Unite dhe GMB paralajmërojnë se ndërprerjet e energjisë këtë dimër do të kishin kosto të rëndë politike për laburistët, ndërsa rregullat e reja emergjente i japin operatorit NESO pesë ditë për rikthimin e plotë të energjisë.",
+      "title": "Irani thotë se objekti bërthamor i Fordow-it u godit në sulmet e reja, pa rrezik rrezatimi",
+      "link": "https://24-ore.com/irani-thote-se-objekti-berthamor-i-fordow-it-u-godit-ne-sulmet-e-reja-pa-rrezik-rrezatimi/",
+      "description": "Organizata iraniane e Energjisë Atomike njoftoi se objekti nëntokësor i pasurimit të uraniumit në Fordow, pranë Qom-it, u sulmua në orët e para të së shtunës, por se kontrollet e qendrës kombëtare të sigurisë bërthamore nuk tregojnë asnjë rrezik ndotjeje radioaktive për banorët përreth; SHBA-ja dhe ",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2027-01-01T22:26:28+00:00",
-      "dateStr": "01 Jan, 22:26",
+      "date": "2027-01-02T04:22:53+00:00",
+      "dateStr": "02 Jan, 04:22",
       "isNew": true,
-      "id": "24 61798842388"
+      "id": "24 61798863773"
     },
     {
-      "title": "Flandra kufizon në 2 për qind shpenzimet e universiteteve dhe kolegjeve për reklama",
-      "link": "https://24-ore.com/flandra-kufizon-ne-2-per-qind-shpenzimet-e-universiteteve-dhe-kolegjeve-per-reklama/",
-      "description": "Universitetet dhe kolegjet në Flandër janë pajtuar të mos shpenzojnë më shumë se 2 për qind në vit të fondeve të tyre operative dhe të tarifave të studimit për marketing, reklama dhe sponsorizime.",
+      "title": "Zëvendësi i shefit të sigurisë kombëtare të Iranit, Ali Bagheri Kani, raportohet i vrarë në sulmet amerikano-izraelite",
+      "link": "https://24-ore.com/zevendesi-i-shefit-te-sigurise-kombetare-te-iranit-ali-bagheri-kani-raportohet-i-vrare-ne-sulmet-amerikano-izraelite/",
+      "description": "Ali Bagheri Kani, zëvendëssekretar i Këshillit Suprem të Sigurisë Kombëtare të Iranit dhe ish-kryenegociator bërthamor, është vrarë në sulmet amerikano-izraelite të së shtunës herët, sipas agjencive gjysmështetërore iraniane Tasnim dhe Mehr; ende nuk ka konfirmim zyrtar nga Teherani.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2027-01-01T22:26:19+00:00",
-      "dateStr": "01 Jan, 22:26",
+      "date": "2027-01-02T04:22:44+00:00",
+      "dateStr": "02 Jan, 04:22",
       "isNew": true,
-      "id": "24 71798842379"
+      "id": "24 71798863764"
     },
     {
-      "title": "Bel20 mbyll 2026-n me rritje 22.87 për qind, viti më i mirë i bursës së Brukselit që nga 2009",
-      "link": "https://24-ore.com/bel20-mbyll-2026-n-me-rritje-22-87-per-qind-viti-me-i-mire-i-burses-se-brukselit-qe-nga-2009/",
-      "description": "Indeksi Bel20 e mbylli vitin 2026 në 6.239,86 pikë, me një rritje vjetore prej 22.87 për qind, performanca më e mirë e bursës së Brukselit që nga viti 2009, e udhëhequr nga Lotus Bakeries dhe argenx.",
+      "title": "Nafta ngjitet mbi 6% në tregtimin jashtë burse pas sulmeve të reja ndaj Iranit, bitcoin bie nën 47 mijë dollarë",
+      "link": "https://24-ore.com/nafta-ngjitet-mbi-6-ne-tregtimin-jashte-burse-pas-sulmeve-te-reja-ndaj-iranit-bitcoin-bie-nen-47-mije-dollare/",
+      "description": "Me bursat amerikane të mbyllura për Vitin e Ri, tregtarët iu drejtuan platformës Hyperliquid: kontrata e naftës bruto u ngjit në rreth 85 dollarë për fuçi, ndërsa bitcoin ra më shumë se 4%.",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2027-01-01T22:26:07+00:00",
-      "dateStr": "01 Jan, 22:26",
+      "date": "2027-01-02T04:12:30+00:00",
+      "dateStr": "02 Jan, 04:12",
       "isNew": true,
-      "id": "24 81798842367"
+      "id": "24 81798863150"
     },
     {
-      "title": "Bullgaria nis 2027-n me pagë minimale 660 euro, prag TVSH-je 60 mijë euro dhe vlerësime pronash 30 për qind më të larta",
-      "link": "https://24-ore.com/bullgaria-nis-2027-n-me-page-minimale-660-euro-prag-tvsh-je-60-mije-euro-dhe-vleresime-pronash-30-per-qind-me-te-larta/",
-      "description": "Nga 1 janari në Bullgari hyri në fuqi buxheti i ri: paga minimale rritet nga 620.20 në 660 euro në muaj, të ardhurat maksimale të sigurueshme shkojnë në 2.400 euro dhe pragu i regjistrimit për TVSH rritet në 60 mijë euro.",
+      "title": "Flair kampione e re e Shteteve të Bashkuara, Priest mbron titullin, Shiloh Hill debuton me fitore: rezultatet e plota të SmackDown",
+      "link": "https://24-ore.com/flair-kampione-e-re-e-shteteve-te-bashkuara-priest-mbron-titullin-shiloh-hill-debuton-me-fitore-rezultatet-e-plota-te-smackdown/",
+      "description": "Rezultatet e plota të SmackDown të 1 janarit në Tampa: Charlotte Flair fitoi titullin Women's United States nga Jacy Jayne, Damian Priest mbrojti titullin e Shteteve të Bashkuara ndaj Rey Fenix, Shiloh Hill debutoi me fitore ndaj Kit Wilson dhe Street Profits u bënë sfiduesit numër një për titujt në",
       "source": "24 ORE",
       "category": "politike",
-      "date": "2027-01-01T22:25:57+00:00",
-      "dateStr": "01 Jan, 22:25",
+      "date": "2027-01-02T03:42:16+00:00",
+      "dateStr": "02 Jan, 03:42",
       "isNew": true,
-      "id": "24 91798842357"
+      "id": "24 91798861336"
+    },
+    {
+      "title": "Tani nuk po arrijnë të trembin dot as qytetarët!",
+      "link": "https://abcnews.al/tani-nuk-po-arrijne-te-trembin-dot-as-qytetaret/",
+      "description": "Nga Mero Baze I gjithë motivi pse u duhej “flamingove” protesta më 31 dhjetor kishte dy argumente. I pari, se në mungesë të pjesëmarrjes donin të përziheshin me qytetarët që festonin dhe i dyti, t’i prishnin festën kryeqytetit që nuk i mbështeti, por i ka braktisur prej gjashtë muajsh, që pas javës ",
+      "source": "ABC News",
+      "category": "politike",
+      "date": "2027-01-01T23:09:13+00:00",
+      "dateStr": "01 Jan, 23:09",
+      "isNew": true,
+      "id": "abc01798844953"
     },
     {
       "title": "Tragjedi në Mesdhe në orët e fundit të 2026-s: 25 emigrantë të vdekur, mes tyre gra dhe fëmijë",
@@ -122,7 +133,7 @@
       "date": "2027-01-01T21:54:29+00:00",
       "dateStr": "01 Jan, 21:54",
       "isNew": true,
-      "id": "abc01798840469"
+      "id": "abc11798840469"
     },
     {
       "title": "Franca në mëshirë të stuhisë “Eric”, 400 mijë familje pa energji elektrike, probleme serioze në transport",
@@ -133,7 +144,7 @@
       "date": "2027-01-01T21:00:47+00:00",
       "dateStr": "01 Jan, 21:00",
       "isNew": true,
-      "id": "abc11798837247"
+      "id": "abc21798837247"
     },
     {
       "title": "Doni të jetoni jashtë shtetit në 2027?/10 qytetet ku jetohet me më pak stres",
@@ -144,7 +155,7 @@
       "date": "2027-01-01T20:07:21+00:00",
       "dateStr": "01 Jan, 20:07",
       "isNew": true,
-      "id": "abc21798834041"
+      "id": "abc31798834041"
     },
     {
       "title": "Edicioni Qendror me Erisa Koxhaj, (01/01/2027)",
@@ -155,7 +166,7 @@
       "date": "2027-01-01T19:21:33+00:00",
       "dateStr": "01 Jan, 19:21",
       "isNew": true,
-      "id": "abc31798831293"
+      "id": "abc41798831293"
     },
     {
       "title": "Viti ndërkombetar i Shqipërisë/ Hapa të shpejtë drejt BE, progresraporti me i mirë nga Brukseli",
@@ -166,7 +177,7 @@
       "date": "2027-01-01T18:41:53+00:00",
       "dateStr": "01 Jan, 18:41",
       "isNew": true,
-      "id": "abc41798828913"
+      "id": "abc51798828913"
     },
     {
       "title": "Tirana Live me Erisa Koxhaj, (01/01/2027)",
@@ -177,7 +188,7 @@
       "date": "2027-01-01T18:23:20+00:00",
       "dateStr": "01 Jan, 18:23",
       "isNew": true,
-      "id": "abc51798827800"
+      "id": "abc61798827800"
     },
     {
       "title": "Aksident në Rrogozhinë-Lushnje/ Shkak, parakalimi i gabuar, një grua dërgohet në spital",
@@ -188,7 +199,7 @@
       "date": "2027-01-01T18:10:19+00:00",
       "dateStr": "01 Jan, 18:10",
       "isNew": true,
-      "id": "abc61798827019"
+      "id": "abc71798827019"
     },
     {
       "title": "Fatos Çoçoli: Gjoba për pikat që nuk ulin çmimin e naftës",
@@ -199,7 +210,7 @@
       "date": "2027-01-01T17:43:43+00:00",
       "dateStr": "01 Jan, 17:43",
       "isNew": true,
-      "id": "abc71798825423"
+      "id": "abc81798825423"
     },
     {
       "title": "Paketa Fiskale/ Ulen çmimet e karburanteve, “Kastrati Group” reflekton e para heqjen e taksës së qarkullimit",
@@ -210,18 +221,7 @@
       "date": "2027-01-01T17:19:39+00:00",
       "dateStr": "01 Jan, 17:19",
       "isNew": true,
-      "id": "abc81798823979"
-    },
-    {
-      "title": "Maqedonia e Veriut peng i Bullgarisë, Bosnja në ngërç institucional, Xhaxhiu analizon sfidat e integrimit në BE",
-      "link": "https://abcnews.al/maqedonia-e-veriut-peng-i-bullgarise-bosnja-ne-ngerc-institucional-xhaxhiu-analizon-sfidat-e-integrimit-ne-be/",
-      "description": "Maqedonia e Veriut vijon të mbetet në vendnumëro në procesin e integrimit europian, pavarësisht se ka marrë statusin e vendit kandidat 21 vite më parë. Pengesa kryesore mbeten mosmarrëveshjet me Bullgarinë, e cila kërkon përfshirjen e komunitetit bullgar në Kushtetutën e Maqedonisë së Veriut. Eksper",
-      "source": "ABC News",
-      "category": "politike",
-      "date": "2027-01-01T16:58:37+00:00",
-      "dateStr": "01 Jan, 16:58",
-      "isNew": true,
-      "id": "abc91798822717"
+      "id": "abc91798823979"
     },
     {
       "title": "Në Mardin të Turqisë nis edicioni i katërt i Festivalit Ndërkombëtar të Filmit “Mardin Film Festivali Telkari Odulleri”",
